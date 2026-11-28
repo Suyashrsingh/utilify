@@ -51,13 +51,6 @@ export default function RootLayout({ children }) {
         />
       </head>
       <body>
-        {/* Ambient Morphic Glow Mesh (Hardware Accelerated) */}
-        <div className="background-effects" aria-hidden="true">
-          <div className="blob-1"></div>
-          <div className="blob-2"></div>
-          <div className="blob-3"></div>
-        </div>
-
         <div className="app-container">
           {/* Global Frosted Glass Header / Navbar */}
           <header className="global-navbar">

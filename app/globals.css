@@ -1,44 +1,45 @@
-/* CSS Custom Properties & Core Themes */
+/* CSS Custom Properties & Core Themes - Clean 2-Color Palette */
 :root {
-    /* Brand Accent Gradients (Shared) */
-    --primary-gradient: linear-gradient(135deg, #6366f1 0%, #a855f7 50%, #ec4899 100%);
-    --indigo: #6366f1;
-    --indigo-glow: rgba(99, 102, 241, 0.18);
-    --violet: #8b5cf6;
+    /* 2-Color Clean Palette: Primary Indigo + Neutral Slate */
+    --primary-color: #4f46e5;
+    --primary-hover: #4338ca;
+    --primary-gradient: #4f46e5;
+    --indigo: #4f46e5;
+    --indigo-glow: rgba(79, 70, 229, 0.12);
     --emerald: #10b981;
     --amber: #f59e0b;
-    --rose: #f43f5e;
+    --rose: #ef4444;
     
     /* Typography */
     --font-heading: 'Outfit', sans-serif;
     --font-body: 'Plus Jakarta Sans', sans-serif;
-    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-smooth: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
-/* Dark Theme Variables (Default) */
+/* Dark Theme (Crisp Midnight Navy + Slate) */
 body.dark-theme {
-    --bg-dark: #070913;
-    --bg-navbar: rgba(11, 13, 25, 0.75);
-    --bg-sidebar: #0b0d19;
-    --bg-card: rgba(13, 17, 33, 0.65);
-    --text-color: #f1f5f9;
+    --bg-dark: #0b0f19;
+    --bg-navbar: #0b0f19;
+    --bg-sidebar: #0f172a;
+    --bg-card: #111827;
+    --text-color: #f8fafc;
     --text-muted: #94a3b8;
-    --border-color: rgba(255, 255, 255, 0.08);
-    --border-hover: rgba(255, 255, 255, 0.16);
-    --bg-hover: rgba(255, 255, 255, 0.04);
+    --border-color: #1e293b;
+    --border-hover: #4f46e5;
+    --bg-hover: #1f2937;
 }
 
-/* Light Theme Variables */
+/* Light Theme (Clean Crisp White + Slate) */
 body.light-theme {
-    --bg-dark: #f8fafc;
-    --bg-navbar: rgba(255, 255, 255, 0.8);
-    --bg-sidebar: #ffffff;
-    --bg-card: rgba(255, 255, 255, 0.85);
+    --bg-dark: #ffffff;
+    --bg-navbar: #ffffff;
+    --bg-sidebar: #f8fafc;
+    --bg-card: #ffffff;
     --text-color: #0f172a;
-    --text-muted: #475569;
-    --border-color: rgba(15, 23, 42, 0.08);
-    --border-hover: rgba(15, 23, 42, 0.16);
-    --bg-hover: rgba(15, 23, 42, 0.03);
+    --text-muted: #64748b;
+    --border-color: #e2e8f0;
+    --border-hover: #4f46e5;
+    --bg-hover: #f8fafc;
 }
 
 /* Base Styles & Core Resets */
@@ -94,60 +95,6 @@ body {
 .skip-link:focus {
     transform: translateY(80px);
     outline: none;
-}
-
-/* Background Blobs (Aesthetic Glows) */
-.background-effects {
-    position: fixed;
-    top: 0;
-    left: 0;
-    right: 0;
-    bottom: 0;
-    z-index: -1;
-    overflow: hidden;
-    pointer-events: none;
-}
-
-.blob-1 {
-    position: absolute;
-    top: -10%;
-    left: -5%;
-    width: 600px;
-    height: 600px;
-    border-radius: 50%;
-    background: radial-gradient(circle, rgba(99, 102, 241, 0.12) 0%, rgba(168, 85, 247, 0.04) 50%, transparent 100%);
-    filter: blur(85px);
-    animation: float-blob-1 25s infinite alternate ease-in-out;
-}
-
-.blob-2 {
-    position: absolute;
-    bottom: -10%;
-    right: -5%;
-    width: 650px;
-    height: 650px;
-    border-radius: 50%;
-    background: radial-gradient(circle, rgba(236, 72, 153, 0.1) 0%, rgba(99, 102, 241, 0.03) 50%, transparent 100%);
-    filter: blur(85px);
-    animation: float-blob-2 20s infinite alternate ease-in-out;
-}
-
-body.light-theme .blob-1 {
-    background: radial-gradient(circle, rgba(99, 102, 241, 0.06) 0%, rgba(168, 85, 247, 0.02) 50%, transparent 100%);
-}
-
-body.light-theme .blob-2 {
-    background: radial-gradient(circle, rgba(236, 72, 153, 0.05) 0%, rgba(99, 102, 241, 0.01) 50%, transparent 100%);
-}
-
-@keyframes float-blob-1 {
-    0% { transform: translate(0, 0) scale(1); }
-    100% { transform: translate(80px, 40px) scale(1.1); }
-}
-
-@keyframes float-blob-2 {
-    0% { transform: translate(0, 0) scale(1); }
-    100% { transform: translate(-100px, -50px) scale(1.1); }
 }
 
 /* Custom Scrollbars */
@@ -3550,119 +3497,82 @@ textarea:focus-visible,
 }
 
 /* ==========================================================================
-   GLOSSY & MORPHIC GLASS DESIGN SYSTEM TOKENS (HIGH-END EXECUTIVE)
+/* ==========================================================================
+   CLEAN 2-COLOR DESIGN SYSTEM: SOLID CARDS & PANELS
    ========================================================================== */
 
-/* Ambient Morphic Background Effects */
-.background-effects {
-    position: fixed;
-    top: 0;
-    left: 0;
-    right: 0;
-    bottom: 0;
-    z-index: -1;
-    overflow: hidden;
-    pointer-events: none;
-}
-
-.blob-1 {
-    position: absolute;
-    top: -12%;
-    left: 10%;
-    width: 650px;
-    height: 650px;
-    border-radius: 50%;
-    background: radial-gradient(circle, rgba(99, 102, 241, 0.15) 0%, rgba(139, 92, 246, 0.05) 50%, transparent 70%);
-    filter: blur(90px);
-    animation: float-blob-1 25s infinite alternate ease-in-out;
-}
-
-.blob-2 {
-    position: absolute;
-    top: 25%;
-    right: -8%;
-    width: 600px;
-    height: 600px;
-    border-radius: 50%;
-    background: radial-gradient(circle, rgba(6, 182, 212, 0.12) 0%, rgba(99, 102, 241, 0.04) 50%, transparent 70%);
-    filter: blur(95px);
-    animation: float-blob-2 22s infinite alternate ease-in-out;
-}
-
-.blob-3 {
-    position: absolute;
-    bottom: -10%;
-    left: 5%;
-    width: 550px;
-    height: 550px;
-    border-radius: 50%;
-    background: radial-gradient(circle, rgba(168, 85, 247, 0.10) 0%, rgba(236, 72, 153, 0.03) 50%, transparent 70%);
-    filter: blur(90px);
-}
-
-body.light-theme .blob-1 {
-    background: radial-gradient(circle, rgba(99, 102, 241, 0.08) 0%, rgba(139, 92, 246, 0.02) 60%, transparent 70%);
-}
-
-body.light-theme .blob-2 {
-    background: radial-gradient(circle, rgba(6, 182, 212, 0.07) 0%, rgba(99, 102, 241, 0.02) 60%, transparent 70%);
-}
-
-body.light-theme .blob-3 {
-    background: radial-gradient(circle, rgba(168, 85, 247, 0.06) 0%, rgba(236, 72, 153, 0.02) 60%, transparent 70%);
-}
-
-/* Glossy Glassmorphic Cards & Containers */
+/* Clean Elevated Panels & Workspace */
 .glass-panel, .tool-workspace-glass {
-    background: rgba(13, 17, 33, 0.72) !important;
-    border: 1px solid rgba(255, 255, 255, 0.11) !important;
-    border-radius: 18px !important;
-    backdrop-filter: blur(24px) saturate(180%) !important;
-    -webkit-backdrop-filter: blur(24px) saturate(180%) !important;
-    box-shadow: inset 0 1px 1px 0 rgba(255, 255, 255, 0.16), 0 24px 50px -12px rgba(0, 0, 0, 0.55) !important;
+    background: var(--bg-card) !important;
+    border: 1px solid var(--border-color) !important;
+    border-radius: 14px !important;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05) !important;
     position: relative;
     overflow: hidden;
 }
 
-.glass-panel::before, .tool-workspace-glass::before {
-    content: '';
-    position: absolute;
-    top: 0;
-    left: 0;
-    right: 0;
-    height: 1px;
-    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.35), transparent);
-    pointer-events: none;
+/* Proper Clean Tool Cards */
+.glass-card, .spotlight-card {
+    background: var(--bg-card) !important;
+    border: 1px solid var(--border-color) !important;
+    border-radius: 12px !important;
+    transition: border-color 0.15s ease, box-shadow 0.15s ease !important;
 }
 
-body.light-theme .glass-panel, body.light-theme .tool-workspace-glass {
-    background: rgba(255, 255, 255, 0.82) !important;
-    border: 1px solid rgba(15, 23, 42, 0.09) !important;
-    box-shadow: inset 0 1px 1px 0 rgba(255, 255, 255, 0.95), 0 16px 36px -10px rgba(15, 23, 42, 0.08) !important;
+.glass-card:hover, .spotlight-card:hover {
+    border-color: var(--indigo) !important;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.06) !important;
 }
 
-body.light-theme .glass-panel::before, body.light-theme .tool-workspace-glass::before {
-    background: linear-gradient(90deg, transparent, rgba(99, 102, 241, 0.3), transparent);
+.spotlight-card {
+    padding: 1.25rem;
+    text-decoration: none;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
 }
 
-/* Glossy Badges & Chips */
+/* Clean Chips & Badges */
 .glass-pill, .glass-badge {
     display: inline-flex;
     align-items: center;
     gap: 0.45rem;
     padding: 0.35rem 0.85rem;
     border-radius: 9999px;
-    background: rgba(255, 255, 255, 0.05);
-    border: 1px solid rgba(255, 255, 255, 0.12);
-    backdrop-filter: blur(14px);
-    -webkit-backdrop-filter: blur(14px);
-    box-shadow: inset 0 1px 0 0 rgba(255, 255, 255, 0.15);
+    background: var(--bg-hover);
+    border: 1px solid var(--border-color);
     font-size: 0.82rem;
     font-weight: 600;
+    color: var(--text-color);
 }
 
-body.light-theme .glass-pill, body.light-theme .glass-badge {
-    background: rgba(15, 23, 42, 0.04);
-    border: 1px solid rgba(15, 23, 42, 0.09);
-    box-shadow: inset 0 1px 0 0 rgba(255, 255, 255, 0.8);
+/* Primary and Secondary Buttons */
+.primary-btn {
+    background: var(--indigo) !important;
+    color: #ffffff !important;
+    border: 1px solid var(--indigo) !important;
+    border-radius: 8px !important;
+    font-weight: 600 !important;
+    cursor: pointer;
+    transition: background 0.15s ease, border-color 0.15s ease;
+}
+
+.primary-btn:hover {
+    background: var(--primary-hover) !important;
+    border-color: var(--primary-hover) !important;
+}
+
+.secondary-btn {
+    background: var(--bg-hover) !important;
+    color: var(--text-color) !important;
+    border: 1px solid var(--border-color) !important;
+    border-radius: 8px !important;
+    font-weight: 600 !important;
+    cursor: pointer;
+    transition: border-color 0.15s ease, background 0.15s ease;
+}
+
+.secondary-btn:hover {
+    border-color: var(--indigo) !important;
+    color: var(--indigo) !important;
 }

@@ -3,7 +3,7 @@ import BrandLogo from './components/BrandLogo';
 
 export const metadata = {
   title: 'Utilify | 80+ Free Client-Side Web Tools, PDF & Image Converters',
-  description: 'Utilify features 80+ free, client-side tools: code to image converter, tweet to image, sign PDF online, bionic reading, CSS glassmorphism, make PDF look scanned, keyboard tester, and image converters offline with zero uploads.',
+  description: 'Utilify features 80+ free, client-side tools: code to image, tweet to image, sign PDF online, bionic reading, CSS glassmorphism, make PDF look scanned, keyboard tester, and image converters offline with zero uploads.',
   alternates: {
     canonical: 'https://utilify.co.in/'
   }
@@ -63,245 +63,244 @@ export default function HomePage() {
       icon: '💻',
       name: 'Code to Image Converter',
       slug: 'code-to-image-converter',
-      badge: 'Trending 🔥',
-      desc: 'Turn source code into beautiful syntax-highlighted screenshot graphics with macOS window dots and gradients.'
+      category: 'Code & DevOps',
+      desc: 'Turn code into clean syntax screenshot images with macOS window dots and gradients.'
     },
     {
       icon: '🐦',
       name: 'Tweet to Image Converter',
       slug: 'tweet-to-image-converter',
-      badge: 'Viral 🚀',
-      desc: 'Generate realistic Twitter / X post mockups with custom avatar, verified badge, likes, and export as crisp PNG.'
+      category: 'Social Creator',
+      desc: 'Create realistic Twitter / X post mockups with custom avatar, verified badge, and likes.'
     },
     {
       icon: '✍️',
       name: 'Sign PDF Online Free',
       slug: 'sign-pdf',
-      badge: 'Most Popular',
-      desc: 'Draw, type, or upload digital signatures and place them anywhere on contracts. 100% private in local RAM.'
+      category: 'PDF & Docs',
+      desc: 'Draw, type, or upload digital signatures and place them anywhere on PDF contracts.'
     },
     {
       icon: '📖',
       name: 'Bionic Reading Converter',
       slug: 'bionic-reading-converter',
-      badge: 'Speed 3x',
-      desc: 'Convert plain text into bionic reading format by bolding fixation points to guide your eyes and speed up reading.'
+      category: 'Text & Content',
+      desc: 'Convert plain text into bionic reading format by bolding fixation letters to speed up reading.'
     },
     {
       icon: '🪟',
       name: 'CSS Glassmorphism Generator',
       slug: 'css-glassmorphism-generator',
-      badge: 'UI Design',
-      desc: 'Design frosted glass UI cards with real-time blur, transparency, border, and specular highlight controls.'
+      category: 'CSS & Design',
+      desc: 'Design frosted glass UI cards with real-time blur, opacity, border, and CSS export.'
     },
     {
       icon: '🖨️',
       name: 'Make PDF Look Scanned',
       slug: 'make-pdf-look-scanned',
-      badge: 'Authentic Scan',
-      desc: 'Simulate paper tilt angles, photocopier noise, grayscale jitter, and optical scanner artifacts without printing.'
-    },
-    {
-      icon: '⌨️',
-      name: 'Keyboard Tester Online',
-      slug: 'keyboard-tester',
-      badge: 'Diagnostic',
-      desc: 'Test mechanical and laptop keyboard keys, detect key chattering, N-key rollover, and key codes with instant feedback.'
-    },
-    {
-      icon: '⚡',
-      name: 'CPS Test (Clicks Per Second)',
-      slug: 'cps-test',
-      badge: 'Speed Test',
-      desc: 'Measure your mouse clicking speed with 1s, 5s, and 10s tests, track CPS scores, and earn skill ranking badges.'
+      category: 'PDF & Docs',
+      desc: 'Simulate paper tilt, photocopier noise, grayscale jitter, and scanner artifacts.'
     }
   ];
 
   return (
-    <div className="home-view-container" style={{ paddingBottom: '3.5rem' }}>
-      {/* 10015-Style All-In-One Hero Header */}
+    <div className="home-view-container" style={{ paddingBottom: '3rem' }}>
+      {/* Clean 2-Color Hero Header */}
       <section
-        className="hero-section glass-panel"
         style={{
-          padding: '4.5rem 1.75rem 3.5rem',
+          background: 'var(--bg-card)',
+          border: '1px solid var(--border-color)',
+          borderRadius: '16px',
+          padding: '3.5rem 1.75rem 3rem',
           textAlign: 'center',
-          borderRadius: '24px',
-          marginBottom: '3rem',
-          position: 'relative',
-          overflow: 'hidden'
+          marginBottom: '2.5rem'
         }}
       >
-        <div className="hero-content" style={{ maxWidth: '880px', margin: '0 auto', position: 'relative', zIndex: 1 }}>
-          <div className="badge-wrapper" style={{ marginBottom: '1.25rem' }}>
+        <div style={{ maxWidth: '820px', margin: '0 auto' }}>
+          <div style={{ display: 'inline-flex', alignItems: 'center', gap: '0.5rem', marginBottom: '1.25rem' }}>
             <span
-              className="glass-pill"
               style={{
+                display: 'inline-flex',
+                alignItems: 'center',
+                gap: '0.45rem',
+                padding: '0.35rem 0.85rem',
+                borderRadius: '9999px',
+                background: 'rgba(79, 70, 229, 0.08)',
+                border: '1px solid rgba(79, 70, 229, 0.2)',
                 color: 'var(--indigo)',
-                borderColor: 'rgba(99, 102, 241, 0.3)',
-                background: 'rgba(99, 102, 241, 0.1)',
-                padding: '0.45rem 1.25rem',
-                fontSize: '0.84rem',
+                fontSize: '0.8rem',
                 fontWeight: 700
               }}
             >
-              <BrandLogo size={18} showText={false} />
-              <span>ALL-IN-ONE CLIENT-SIDE TOOLBOX • 80+ TOOLS IN RAM</span>
+              <BrandLogo size={16} showText={false} />
+              <span>80+ FREE CLIENT-SIDE WEB UTILITIES</span>
             </span>
           </div>
 
           <h1
-            className="hero-title"
             style={{
               fontFamily: 'var(--font-heading)',
-              fontSize: 'clamp(2.2rem, 5vw, 3.8rem)',
+              fontSize: 'clamp(2rem, 4.5vw, 3.2rem)',
               fontWeight: 800,
-              lineHeight: 1.15,
+              lineHeight: 1.18,
               color: 'var(--text-color)',
-              letterSpacing: '-0.03em',
-              marginBottom: '1.25rem'
+              letterSpacing: '-0.025em',
+              marginBottom: '1rem'
             }}
           >
-            All Online Utilities in <br className="hidden-mobile" />
-            <span style={{ background: 'var(--primary-gradient)', WebkitBackgroundClip: 'text', WebkitTextFillColor: 'transparent' }}>
-              One Private Sandbox
-            </span>
+            All-in-One Online Toolbox for <br className="hidden-mobile" />
+            <span style={{ color: 'var(--indigo)' }}>Creators &amp; Developers</span>
           </h1>
 
           <p
-            className="hero-subtitle"
             style={{
-              fontSize: 'clamp(1.02rem, 1.8vw, 1.18rem)',
+              fontSize: 'clamp(0.98rem, 1.6vw, 1.1rem)',
               color: 'var(--text-muted)',
-              lineHeight: 1.65,
-              maxWidth: '750px',
-              margin: '0 auto 2.25rem'
+              lineHeight: 1.6,
+              maxWidth: '680px',
+              margin: '0 auto 2rem'
             }}
           >
-            Free, lightning-fast utilities for developers, designers, and creators. Convert code to images, sign PDFs, simulate scanned documents, format text, and calculate figures—all executed 100% in local browser memory with zero server uploads.
+            Free, fast tools for PDF conversion, image editing, code formatting, and social media. Everything runs 100% locally in your browser memory with zero file uploads.
           </p>
 
           <div
-            className="hero-actions"
             style={{
               display: 'flex',
-              gap: '1rem',
+              gap: '0.85rem',
               justifyContent: 'center',
               flexWrap: 'wrap',
-              marginBottom: '2.5rem'
+              marginBottom: '2.25rem'
             }}
           >
             <a
               href="#tools"
-              className="primary-btn hero-btn"
+              className="primary-btn"
               style={{
                 display: 'inline-flex',
                 alignItems: 'center',
-                gap: '0.5rem',
-                padding: '0.9rem 1.85rem',
-                fontSize: '1.02rem',
-                fontWeight: 700,
-                borderRadius: '12px',
+                gap: '0.45rem',
+                padding: '0.75rem 1.6rem',
+                fontSize: '0.96rem',
+                fontWeight: 600,
+                borderRadius: '8px',
                 textDecoration: 'none'
               }}
             >
-              <span>Explore All 80+ Tools</span>
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-                <line x1="5" y1="12" x2="19" y2="12"></line>
-                <polyline points="12 5 19 12 12 19"></polyline>
-              </svg>
+              <span>Explore All Tools</span>
+              <span>→</span>
             </a>
             <a
               href="/tools/code-to-image-converter/"
-              className="secondary-btn hero-btn"
+              className="secondary-btn"
               style={{
                 display: 'inline-flex',
                 alignItems: 'center',
-                gap: '0.5rem',
-                padding: '0.9rem 1.6rem',
-                fontSize: '1.02rem',
+                gap: '0.45rem',
+                padding: '0.75rem 1.4rem',
+                fontSize: '0.96rem',
                 fontWeight: 600,
-                borderRadius: '12px',
+                borderRadius: '8px',
                 textDecoration: 'none'
               }}
             >
-              💻 Code to Image ⚡
+              💻 Code to Image
             </a>
           </div>
 
-          {/* Trust Guarantees Bar */}
+          {/* Clean 4-Item Feature Grid */}
           <div
             style={{
               display: 'grid',
-              gridTemplateColumns: 'repeat(auto-fit, minmax(180px, 1fr))',
+              gridTemplateColumns: 'repeat(auto-fit, minmax(170px, 1fr))',
               gap: '1rem',
               paddingTop: '1.75rem',
-              borderTop: '1px solid rgba(255, 255, 255, 0.08)'
+              borderTop: '1px solid var(--border-color)',
+              textAlign: 'center'
             }}
           >
             <div>
-              <div style={{ fontWeight: 800, fontSize: '1.18rem', color: 'var(--text-color)' }}>🔒 Zero Uploads</div>
-              <div style={{ fontSize: '0.82rem', color: 'var(--text-muted)' }}>Executes 100% in local RAM</div>
+              <div style={{ fontWeight: 700, fontSize: '0.98rem', color: 'var(--text-color)' }}>🔒 Zero Uploads</div>
+              <div style={{ fontSize: '0.8rem', color: 'var(--text-muted)' }}>Executes in browser RAM</div>
             </div>
             <div>
-              <div style={{ fontWeight: 800, fontSize: '1.18rem', color: 'var(--text-color)' }}>⚡ Near-Native Speed</div>
-              <div style={{ fontSize: '0.82rem', color: 'var(--text-muted)' }}>Wasm &amp; HTML5 acceleration</div>
+              <div style={{ fontWeight: 700, fontSize: '0.98rem', color: 'var(--text-color)' }}>⚡ Instant Processing</div>
+              <div style={{ fontSize: '0.8rem', color: 'var(--text-muted)' }}>Near-native Wasm speed</div>
             </div>
             <div>
-              <div style={{ fontWeight: 800, fontSize: '1.18rem', color: 'var(--text-color)' }}>✨ 100% Free Forever</div>
-              <div style={{ fontSize: '0.82rem', color: 'var(--text-muted)' }}>No credit card, no paywalls</div>
+              <div style={{ fontWeight: 700, fontSize: '0.98rem', color: 'var(--text-color)' }}>✨ 100% Free Forever</div>
+              <div style={{ fontSize: '0.8rem', color: 'var(--text-muted)' }}>No credit card or paywalls</div>
             </div>
             <div>
-              <div style={{ fontWeight: 800, fontSize: '1.18rem', color: 'var(--text-color)' }}>🛡️ Zero Registration</div>
-              <div style={{ fontSize: '0.82rem', color: 'var(--text-muted)' }}>No accounts or tracking</div>
+              <div style={{ fontWeight: 700, fontSize: '0.98rem', color: 'var(--text-color)' }}>🛡️ Zero Registration</div>
+              <div style={{ fontSize: '0.8rem', color: 'var(--text-muted)' }}>No tracking or sign-up</div>
             </div>
           </div>
         </div>
       </section>
 
-      {/* Featured / Trending 10015-Style Spotlight Section */}
-      <section className="trending-spotlight-section" style={{ marginBottom: '3.5rem' }}>
-        <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '1.35rem', flexWrap: 'wrap', gap: '0.5rem' }}>
+      {/* Featured Spotlight Grid */}
+      <section style={{ marginBottom: '2.75rem' }}>
+        <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '1.15rem', flexWrap: 'wrap', gap: '0.5rem' }}>
           <div>
-            <h2 style={{ fontSize: '1.55rem', fontWeight: 800, margin: '0 0 0.25rem 0', color: 'var(--text-color)', letterSpacing: '-0.02em' }}>
-              🔥 Trending &amp; High-Demand Tools
+            <h2 style={{ fontSize: '1.35rem', fontWeight: 800, margin: '0 0 0.2rem 0', color: 'var(--text-color)' }}>
+              Featured Tools
             </h2>
-            <p style={{ margin: 0, fontSize: '0.9rem', color: 'var(--text-muted)' }}>
-              Top viral utilities searched daily by developers, content creators, and professionals.
+            <p style={{ margin: 0, fontSize: '0.88rem', color: 'var(--text-muted)' }}>
+              Popular utilities used daily by developers, designers, and creators.
             </p>
           </div>
-          <a href="#tools" style={{ color: 'var(--primary-color)', fontSize: '0.9rem', fontWeight: 600, textDecoration: 'none' }}>
-            View full catalog ({80}+) →
+          <a href="#tools" style={{ color: 'var(--indigo)', fontSize: '0.88rem', fontWeight: 600, textDecoration: 'none' }}>
+            View all 80+ tools →
           </a>
         </div>
 
-        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: '1.25rem' }}>
+        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(290px, 1fr))', gap: '1.25rem' }}>
           {trendingSpotlight.map((item) => (
             <a
               key={item.slug}
               href={`/tools/${item.slug}/`}
-              className="glass-card"
-              style={{
-                padding: '1.45rem',
-                borderRadius: '16px',
-                textDecoration: 'none',
-                display: 'flex',
-                flexDirection: 'column',
-                transition: 'transform 0.18s ease, border-color 0.18s ease'
-              }}
+              className="spotlight-card"
             >
-              <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '0.85rem' }}>
-                <span style={{ fontSize: '1.85rem' }}>{item.icon}</span>
-                <span className="glass-pill" style={{ color: 'var(--indigo)', fontSize: '0.72rem', padding: '0.2rem 0.55rem' }}>
-                  {item.badge}
-                </span>
+              <div>
+                <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '0.75rem' }}>
+                  <div
+                    style={{
+                      width: '38px',
+                      height: '38px',
+                      borderRadius: '8px',
+                      background: 'rgba(79, 70, 229, 0.08)',
+                      border: '1px solid rgba(79, 70, 229, 0.15)',
+                      display: 'flex',
+                      alignItems: 'center',
+                      justifyContent: 'center',
+                      fontSize: '1.35rem'
+                    }}
+                  >
+                    {item.icon}
+                  </div>
+                  <span
+                    style={{
+                      fontSize: '0.72rem',
+                      fontWeight: 600,
+                      color: 'var(--indigo)',
+                      textTransform: 'uppercase',
+                      background: 'rgba(79, 70, 229, 0.08)',
+                      padding: '0.15rem 0.5rem',
+                      borderRadius: '4px'
+                    }}
+                  >
+                    {item.category}
+                  </span>
+                </div>
+                <h3 style={{ fontSize: '1.05rem', fontWeight: 700, margin: '0 0 0.35rem 0', color: 'var(--text-color)' }}>
+                  {item.name}
+                </h3>
+                <p style={{ fontSize: '0.84rem', color: 'var(--text-muted)', margin: 0, lineHeight: 1.5 }}>
+                  {item.desc}
+                </p>
               </div>
-              <h3 style={{ fontSize: '1.1rem', fontWeight: 700, margin: '0 0 0.45rem 0', color: 'var(--text-color)' }}>
-                {item.name}
-              </h3>
-              <p style={{ fontSize: '0.86rem', color: 'var(--text-muted)', margin: 0, lineHeight: 1.55, flex: 1 }}>
-                {item.desc}
-              </p>
-              <div style={{ marginTop: '1rem', color: 'var(--primary-color)', fontWeight: 600, fontSize: '0.84rem', display: 'flex', alignItems: 'center', gap: '0.35rem' }}>
+              <div style={{ marginTop: '1rem', color: 'var(--indigo)', fontWeight: 600, fontSize: '0.84rem', display: 'flex', alignItems: 'center', gap: '0.3rem' }}>
                 <span>Launch Tool</span>
                 <span>→</span>
               </div>
@@ -310,64 +309,10 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* Main Tools Directory Component */}
+      {/* Main Tools Directory */}
       <ToolsShowcase />
 
-      {/* Structured Architecture & Technical Whitepaper Cards */}
-      <section className="architecture-cards" style={{ marginTop: '4rem', marginBottom: '3rem' }}>
-        <div style={{ textAlign: 'center', marginBottom: '2.5rem' }}>
-          <span className="glass-pill" style={{ color: 'var(--indigo)', padding: '0.35rem 0.95rem', fontSize: '0.8rem', fontWeight: 700, marginBottom: '0.5rem', display: 'inline-flex' }}>
-            ENGINEERED FOR SUPREMACY
-          </span>
-          <h2 style={{ fontSize: '1.85rem', fontWeight: 800, margin: '0.35rem 0', color: 'var(--text-color)' }}>
-            Why In-Browser Computing Defeats Cloud Services
-          </h2>
-          <p style={{ color: 'var(--text-muted)', fontSize: '0.94rem', maxWidth: '650px', margin: '0 auto' }}>
-            Comparing client-side WebAssembly against conventional file-upload converters (iLovePDF, Smallpdf, Canva).
-          </p>
-        </div>
-
-        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(260px, 1fr))', gap: '1.35rem' }}>
-          <div className="glass-card" style={{ padding: '1.75rem', borderRadius: '16px' }}>
-            <div style={{ fontSize: '2rem', marginBottom: '0.75rem' }}>🔒</div>
-            <h3 style={{ fontSize: '1.12rem', fontWeight: 700, margin: '0 0 0.5rem 0', color: 'var(--text-color)' }}>
-              1. Uncompromising Confidentiality
-            </h3>
-            <p style={{ fontSize: '0.88rem', color: 'var(--text-muted)', margin: 0, lineHeight: 1.6 }}>
-              Files uploaded to cloud converters sit on foreign hard drives where employees or hackers can access them. On Utilify, your files never touch a network cable.
-            </p>
-          </div>
-          <div className="glass-card" style={{ padding: '1.75rem', borderRadius: '16px' }}>
-            <div style={{ fontSize: '2rem', marginBottom: '0.75rem' }}>⚡</div>
-            <h3 style={{ fontSize: '1.12rem', fontWeight: 700, margin: '0 0 0.5rem 0', color: 'var(--text-color)' }}>
-              2. Zero Upload &amp; Queue Delays
-            </h3>
-            <p style={{ fontSize: '0.88rem', color: 'var(--text-muted)', margin: 0, lineHeight: 1.6 }}>
-              Why wait 45 seconds to upload a 50MB PDF across slow connections? Your device CPU processes files directly at gigabyte-per-second memory bandwidth speeds.
-            </p>
-          </div>
-          <div className="glass-card" style={{ padding: '1.75rem', borderRadius: '16px' }}>
-            <div style={{ fontSize: '2rem', marginBottom: '0.75rem' }}>✈️</div>
-            <h3 style={{ fontSize: '1.12rem', fontWeight: 700, margin: '0 0 0.5rem 0', color: 'var(--text-color)' }}>
-              3. Airplane &amp; Offline Ready
-            </h3>
-            <p style={{ fontSize: '0.88rem', color: 'var(--text-muted)', margin: 0, lineHeight: 1.6 }}>
-              Once loaded, you can disconnect from Wi-Fi completely. Sign contracts, convert images, and format code mid-flight with 100% operational fidelity.
-            </p>
-          </div>
-          <div className="glass-card" style={{ padding: '1.75rem', borderRadius: '16px' }}>
-            <div style={{ fontSize: '2rem', marginBottom: '0.75rem' }}>♾️</div>
-            <h3 style={{ fontSize: '1.12rem', fontWeight: 700, margin: '0 0 0.5rem 0', color: 'var(--text-color)' }}>
-              4. Infinite Free Usage
-            </h3>
-            <p style={{ fontSize: '0.88rem', color: 'var(--text-muted)', margin: 0, lineHeight: 1.6 }}>
-              Because cloud servers aren&apos;t burning electricity computing your files, we have zero cloud server bills to pass onto you. No paywalls, no subscriptions.
-            </p>
-          </div>
-        </div>
-      </section>
-
-      {/* JSON-LD Structured Data */}
+      {/* Structured Schema */}
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(homeSchema) }}
