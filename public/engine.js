@@ -589,8 +589,7 @@ function initUtilifyApp() {
     Object.assign(urlToToolKey, slugAliases);
 
     const navigate = (urlPath) => {
-        window.history.pushState(null, "", urlPath);
-        handleRouting(false);
+        window.location.href = urlPath;
     };
 
     const handleRouting = (isInitial = false) => {
@@ -654,71 +653,27 @@ function initUtilifyApp() {
 
     // Navigation item click bindings
     const scrollToToolsShowcase = () => {
-        navigate("/");
-        setTimeout(() => {
-            const showcaseSec = document.querySelector(".tools-showcase");
-            if (showcaseSec) {
-                showcaseSec.scrollIntoView({ behavior: "smooth", block: "start" });
-            }
-        }, 150);
+        const showcaseSec = document.querySelector(".tools-showcase") || document.getElementById("tools");
+        if (showcaseSec) {
+            showcaseSec.scrollIntoView({ behavior: "smooth", block: "start" });
+        } else {
+            window.location.href = "/#tools";
+        }
     };
 
-    navLinks.forEach(link => {
-        link.addEventListener("click", (e) => {
+    if (heroCtaBtn) {
+        heroCtaBtn.addEventListener("click", (e) => {
             e.preventDefault();
-            const targetView = link.getAttribute("data-view");
-            if (targetView === "tools") {
-                scrollToToolsShowcase();
-            } else if (targetView === "home") {
-                navigate("/");
-            } else {
-                navigate(`/${targetView}/`);
-            }
+            scrollToToolsShowcase();
         });
-    });
-
-    mobileNavLinks.forEach(link => {
-        link.addEventListener("click", (e) => {
-            e.preventDefault();
-            const targetView = link.getAttribute("data-view");
-            if (targetView === "tools") {
-                scrollToToolsShowcase();
-            } else if (targetView === "home") {
-                navigate("/");
-            } else {
-                navigate(`/${targetView}/`);
-            }
-        });
-    });
-
-    footerLinks.forEach(link => {
-        link.addEventListener("click", (e) => {
-            e.preventDefault();
-            const targetView = link.getAttribute("data-view");
-            const toolType = link.getAttribute("data-tool");
-            
-            if (targetView === "tools") {
-                if (toolType) {
-                    const seoSlug = seoToolUrls[toolType] || toolType;
-                    navigate(`/tools/${seoSlug}/`);
-                } else {
-                    scrollToToolsShowcase();
-                }
-            } else {
-                navigate(`/${targetView}/`);
-            }
-        });
-    });
-
-    navLogo.addEventListener("click", (e) => { e.preventDefault(); navigate("/"); });
-    heroCtaBtn.addEventListener("click", (e) => { e.preventDefault(); scrollToToolsShowcase(); });
+    }
     
     launchToolBtns.forEach(btn => {
         btn.addEventListener("click", (e) => {
             e.preventDefault();
             const tool = btn.getAttribute("data-tool");
             const seoSlug = seoToolUrls[tool] || tool;
-            navigate(`/tools/${seoSlug}/`);
+            window.location.href = `/tools/${seoSlug}/`;
         });
     });
 
@@ -728,21 +683,8 @@ function initUtilifyApp() {
             e.preventDefault();
             const tool = item.getAttribute("data-tool");
             const seoSlug = seoToolUrls[tool] || tool;
-            navigate(`/tools/${seoSlug}/`);
+            window.location.href = `/tools/${seoSlug}/`;
         });
-    });
-
-    // Global click listener to intercept all internal routing links (including sidebar tools)
-    document.addEventListener("click", (e) => {
-        const anchor = e.target.closest("a");
-        if (anchor) {
-            const href = anchor.getAttribute("href");
-            // Only intercept relative, local paths starting with /
-            if (href && href.startsWith("/") && !anchor.getAttribute("target") && !anchor.getAttribute("download")) {
-                e.preventDefault();
-                navigate(href);
-            }
-        }
     });
 
     // ================= CATEGORY FILTER TABS FOR HOME VIEW =================

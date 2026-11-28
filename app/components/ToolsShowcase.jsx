@@ -358,7 +358,16 @@ export default function ToolsShowcase() {
             const isFav = favorites.includes(tool.slug);
 
             return (
-              <div key={tool.slug} className="tool-card">
+              <div
+                key={tool.slug}
+                className="tool-card"
+                style={{ cursor: 'pointer' }}
+                onClick={(e) => {
+                  if (!e.target.closest('button') && !e.target.closest('a')) {
+                    window.location.href = `/tools/${tool.slug}/`;
+                  }
+                }}
+              >
                 <div>
                   {/* Top Bar: Clean SVG Icon + Category + Favorite */}
                   <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '0.85rem' }}>
@@ -395,7 +404,9 @@ export default function ToolsShowcase() {
 
                   {/* Tool Title */}
                   <h3 className="tool-card-title">
-                    {tool.name}
+                    <a href={`/tools/${tool.slug}/`} style={{ color: 'inherit', textDecoration: 'none' }}>
+                      {tool.name}
+                    </a>
                   </h3>
 
                   {/* Clean 2-Line Description */}
