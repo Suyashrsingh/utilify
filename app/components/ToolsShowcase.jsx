@@ -103,6 +103,14 @@ export default function ToolsShowcase() {
   const [activeCategory, setActiveCategory] = useState('all');
   const [favorites, setFavorites] = useState([]);
   const searchInputRef = useRef(null);
+  const observerRef = useRef(null);
+
+  const INITIAL_BATCH = 24;
+  const [visibleLimit, setVisibleLimit] = useState(INITIAL_BATCH);
+
+  useEffect(() => {
+    setVisibleLimit(INITIAL_BATCH);
+  }, [activeCategory, searchQuery]);
 
   useEffect(() => {
     try {
@@ -188,6 +196,26 @@ export default function ToolsShowcase() {
 
     return result;
   }, [searchQuery, activeCategory, favorites]);
+
+  // Progressive DOM rendering to maintain lean DOM size (<800 nodes) for optimal SEO & Google PageSpeed
+  const displayedTools = useMemo(() => {
+    if (searchQuery.trim() || activeCategory !== 'all') {
+      return filteredTools;
+    }
+    return filteredTools.slice(0, visibleLimit);
+  }, [filteredTools, searchQuery, activeCategory, visibleLimit]);
+
+  useEffect(() => {
+    if (!observerRef.current) return;
+    const observer = new IntersectionObserver((entries) => {
+      if (entries[0] && entries[0].isIntersecting) {
+        setVisibleLimit(prev => Math.min(prev + 24, tools.length));
+      }
+    }, { rootMargin: '400px' });
+
+    observer.observe(observerRef.current);
+    return () => observer.disconnect();
+  }, [filteredTools.length]);
 
   return (
     <section className="tools-showcase" id="tools" style={{ scrollMarginTop: '80px' }}>
@@ -353,77 +381,104 @@ export default function ToolsShowcase() {
           </button>
         </div>
       ) : (
-        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(290px, 1fr))', gap: '1.25rem' }}>
-          {filteredTools.map(tool => {
-            const isFav = favorites.includes(tool.slug);
+        <>
+          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(290px, 1fr))', gap: '1.25rem' }}>
+            {displayedTools.map(tool => {
+              const isFav = favorites.includes(tool.slug);
 
-            return (
-              <div
-                key={tool.slug}
-                className="tool-card"
-                style={{ cursor: 'pointer' }}
-                onClick={(e) => {
-                  if (!e.target.closest('button') && !e.target.closest('a')) {
-                    window.location.href = `/tools/${tool.slug}/`;
-                  }
-                }}
-              >
-                <div>
-                  {/* Top Bar: Clean SVG Icon + Category + Favorite */}
-                  <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '0.85rem' }}>
-                    <div className="tool-card-icon-box">
-                      {getCategoryIcon(tool.category)}
+              return (
+                <div
+                  key={tool.slug}
+                  className="tool-card"
+                  style={{ cursor: 'pointer' }}
+                  onClick={(e) => {
+                    if (!e.target.closest('button') && !e.target.closest('a')) {
+                      window.location.href = `/tools/${tool.slug}/`;
+                    }
+                  }}
+                >
+                  <div>
+                    {/* Top Bar: Clean SVG Icon + Category + Favorite */}
+                    <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '0.85rem' }}>
+                      <div className="tool-card-icon-box">
+                        {getCategoryIcon(tool.category)}
+                      </div>
+
+                      <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
+                        <span className="tool-card-cat-badge">
+                          {tool.categoryName}
+                        </span>
+                        <button
+                          onClick={(e) => toggleFavorite(tool.slug, e)}
+                          title={isFav ? "Remove from Saved" : "Save Tool"}
+                          aria-label={isFav ? "Remove from Saved" : "Save Tool"}
+                          style={{
+                            background: 'none',
+                            border: 'none',
+                            cursor: 'pointer',
+                            padding: '0.2rem',
+                            display: 'flex',
+                            alignItems: 'center',
+                            justifyContent: 'center',
+                            color: isFav ? 'var(--indigo)' : 'var(--text-muted)',
+                            transition: 'color 0.15s ease'
+                          }}
+                        >
+                          <svg width="18" height="18" viewBox="0 0 24 24" fill={isFav ? "var(--indigo)" : "none"} stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                            <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+                          </svg>
+                        </button>
+                      </div>
                     </div>
 
-                    <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
-                      <span className="tool-card-cat-badge">
-                        {tool.categoryName}
-                      </span>
-                      <button
-                        onClick={(e) => toggleFavorite(tool.slug, e)}
-                        title={isFav ? "Remove from Saved" : "Save Tool"}
-                        aria-label={isFav ? "Remove from Saved" : "Save Tool"}
-                        style={{
-                          background: 'none',
-                          border: 'none',
-                          cursor: 'pointer',
-                          padding: '0.2rem',
-                          display: 'flex',
-                          alignItems: 'center',
-                          justifyContent: 'center',
-                          color: isFav ? 'var(--indigo)' : 'var(--text-muted)',
-                          transition: 'color 0.15s ease'
-                        }}
-                      >
-                        <svg width="18" height="18" viewBox="0 0 24 24" fill={isFav ? "var(--indigo)" : "none"} stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-                          <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
-                        </svg>
-                      </button>
-                    </div>
+                    {/* Tool Title */}
+                    <h3 className="tool-card-title">
+                      <a href={`/tools/${tool.slug}/`} style={{ color: 'inherit', textDecoration: 'none' }}>
+                        {tool.name}
+                      </a>
+                    </h3>
+
+                    {/* Clean 2-Line Description */}
+                    <p className="tool-card-desc">
+                      {tool.description.length > 110 ? tool.description.slice(0, 107) + '...' : tool.description}
+                    </p>
                   </div>
 
-                  {/* Tool Title */}
-                  <h3 className="tool-card-title">
-                    <a href={`/tools/${tool.slug}/`} style={{ color: 'inherit', textDecoration: 'none' }}>
-                      {tool.name}
-                    </a>
-                  </h3>
-
-                  {/* Clean 2-Line Description */}
-                  <p className="tool-card-desc">
-                    {tool.description.length > 110 ? tool.description.slice(0, 107) + '...' : tool.description}
-                  </p>
+                  {/* Bottom Launch Button */}
+                  <a href={`/tools/${tool.slug}/`} className="tool-card-btn">
+                    <span>Open Tool</span>
+                    <span className="arrow-icon">→</span>
+                  </a>
                 </div>
+              );
+            })}
+          </div>
 
-                {/* Bottom Launch Button */}
-                <a href={`/tools/${tool.slug}/`} className="tool-card-btn">
-                  <span>Open Tool</span>
-                  <span className="arrow-icon">→</span>
-                </a>
-              </div>
-            );
-          })}
-        </div>
+          {/* Progressive Infinite-Scroll Sentinel & Load More Trigger */}
+          {activeCategory === 'all' && !searchQuery.trim() && visibleLimit < filteredTools.length && (
+            <div style={{ marginTop: '2rem', textAlign: 'center' }}>
+              <div ref={observerRef} style={{ width: '100%', height: '10px' }} aria-hidden="true" />
+              <button
+                onClick={() => setVisibleLimit(filteredTools.length)}
+                className="secondary-btn"
+                style={{
+                  display: 'inline-flex',
+                  alignItems: 'center',
+                  gap: '0.45rem',
+                  padding: '0.65rem 1.6rem',
+                  fontSize: '0.88rem',
+                  fontWeight: 600,
+                  borderRadius: '8px',
+                  cursor: 'pointer'
+                }}
+              >
+                <span>Show All {filteredTools.length} Utilities</span>
+                <span style={{ opacity: 0.65, fontSize: '0.82rem' }}>({filteredTools.length - visibleLimit} more)</span>
+                <span>↓</span>
+              </button>
+            </div>
+          )}
+        </>
       )}
     </section>
   );

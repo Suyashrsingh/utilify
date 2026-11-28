@@ -56,9 +56,7 @@ export default function HomePage() {
         name: 'Utilify',
         description: '80+ client-side web utility tools for PDF, images, developers, and creators.',
         publisher: {
-          '@type': 'Organization',
-          name: 'Utilify',
-          url: 'https://utilify.co.in/'
+          '@id': 'https://utilify.co.in/#organization'
         },
         potentialAction: {
           '@type': 'SearchAction',
@@ -67,9 +65,80 @@ export default function HomePage() {
         }
       },
       {
+        '@type': 'Organization',
+        '@id': 'https://utilify.co.in/#organization',
+        name: 'Utilify',
+        url: 'https://utilify.co.in/',
+        logo: {
+          '@type': 'ImageObject',
+          url: 'https://utilify.co.in/favicon.svg',
+          width: 512,
+          height: 512
+        },
+        founders: [
+          {
+            '@type': 'Person',
+            name: 'Suyash Singh',
+            jobTitle: 'Lead Software Architect'
+          },
+          {
+            '@type': 'Person',
+            name: 'Rushikesh Wagh',
+            jobTitle: 'Co-Founder & Full Stack Engineer'
+          }
+        ],
+        knowsAbout: [
+          'Client-Side Computing',
+          'WebAssembly (Wasm)',
+          'Zero-Cloud Privacy Sandboxing',
+          'Client-Side PDF Processing',
+          'Lossless Image Compression',
+          'Web Cryptography API'
+        ],
+        sameAs: [
+          'https://github.com/Suyashrsingh/utilify'
+        ]
+      },
+      {
+        '@type': 'SoftwareApplication',
+        '@id': 'https://utilify.co.in/#software',
+        name: 'Utilify Web Toolbox',
+        applicationCategory: 'UtilitiesApplication',
+        operatingSystem: 'All Modern Web Browsers',
+        browserRequirements: 'Requires JavaScript. HTML5 Canvas, WebAssembly.',
+        offers: {
+          '@type': 'Offer',
+          price: '0',
+          priceCurrency: 'USD'
+        },
+        featureList: [
+          '80+ Free Client-Side Tools',
+          'Zero Remote Server File Uploads',
+          'Private In-Memory RAM Sandboxing',
+          'WebAssembly Accelerated Conversion',
+          'AdSense Certified and GDPR Compliant'
+        ]
+      },
+      {
         '@type': 'FAQPage',
         '@id': 'https://utilify.co.in/#faq',
         mainEntity: [
+          {
+            '@type': 'Question',
+            name: 'What is Utilify and how does it protect user privacy?',
+            acceptedAnswer: {
+              '@type': 'Answer',
+              text: 'Utilify is an offline-first, client-side web utility suite with over 80+ tools for PDF editing, image conversion, developer utilities, and social mockups. Unlike traditional online tools that upload your confidential files to remote cloud servers, Utilify executes 100% of operations inside your browser memory (RAM) via WebAssembly and HTML5 Canvas. Zero bytes of your documents ever leave your device.'
+            }
+          },
+          {
+            '@type': 'Question',
+            name: 'How do I sign a PDF online for free without uploading files?',
+            acceptedAnswer: {
+              '@type': 'Answer',
+              text: 'Visit https://utilify.co.in/tools/sign-pdf/ on Utilify. Drop your PDF contract into the workspace, draw or upload your signature, place and scale it anywhere on the document, and click Save & Download. The entire digital signing process happens locally in your browser memory with zero server uploads and full ESIGN and eIDAS compliance.'
+            }
+          },
           {
             '@type': 'Question',
             name: 'Are my files and documents uploaded to any remote server on Utilify?',
@@ -88,7 +157,7 @@ export default function HomePage() {
           },
           {
             '@type': 'Question',
-            name: 'Can I use Utilify tools offline?',
+            name: 'Can I use Utilify tools offline without an internet connection?',
             acceptedAnswer: {
               '@type': 'Answer',
               text: 'Yes. Once loaded in your browser, all processing takes place locally. PDF conversions, image compression, formatting, and calculations continue to function without network dependencies.'

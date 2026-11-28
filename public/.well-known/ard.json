@@ -1,23 +1,356 @@
 {
-  "$schema": "https://agenticresourcediscovery.org/schema/v1/ard.json",
-  "@context": "https://agenticresourcediscovery.org/context/v1",
-  "name": "Utilify",
-  "version": "2.0.0",
-  "description": "70+ free, private, offline-first client-side web utilities for developers, creators, and professionals. All operations execute 100% in local browser memory with zero server uploads.",
-  "url": "https://utilify.co.in",
-  "documentation": "https://utilify.co.in/llms-full.txt",
+  "$schema": "https://agentresource.discovery/schema/v1.json",
+  "version": "1.0",
+  "platform": "Utilify",
+  "canonical_url": "https://utilify.co.in",
   "llms_txt": "https://utilify.co.in/llms.txt",
   "publisher": {
-    "name": "Rushikesh Wagh",
+    "name": "Suyash Singh & Rushikesh Wagh",
     "url": "https://utilify.co.in/about"
   },
   "entries": [
     {
+      "identifier": "urn:air:utilify.co.in:tools:social-media-text-formatter",
+      "displayName": "Social Text Formatter",
+      "type": "text/html",
+      "url": "https://utilify.co.in/tools/social-media-text-formatter/",
+      "description": "Convert standard text to bold, italics, cursive script, and gothic Unicode symbols for LinkedIn, X (Twitter), and Instagram captions.",
+      "representativeQueries": [
+        "bold text for linkedin",
+        "italic text generator",
+        "fancy font converter",
+        "social media fonts"
+      ],
+      "tags": [
+        "creator",
+        "social-media-text-formatter",
+        "utility",
+        "client-side",
+        "offline-first",
+        "wasm"
+      ]
+    },
+    {
+      "identifier": "urn:air:utilify.co.in:tools:rich-text-editor",
+      "displayName": "Rich Text Editor",
+      "type": "text/html",
+      "url": "https://utilify.co.in/tools/rich-text-editor/",
+      "description": "WYSIWYG document editor to apply sizes, text colors, and highlights. Copy styled text directly to Gmail, Outlook, Word, and Notion.",
+      "representativeQueries": [
+        "online rich text editor",
+        "wysiwyg web editor",
+        "format text online",
+        "html rich text builder"
+      ],
+      "tags": [
+        "text",
+        "rich-text-editor",
+        "utility",
+        "client-side",
+        "offline-first",
+        "wasm"
+      ]
+    },
+    {
+      "identifier": "urn:air:utilify.co.in:tools:word-counter-readability-analyzer",
+      "displayName": "Advanced Word Counter & Readability Level Analyzer",
+      "type": "text/html",
+      "url": "https://utilify.co.in/tools/word-counter-readability-analyzer/",
+      "description": "Calculate word and character metrics, estimates speaking/reading times, keyword density, and Flesch reading ease scores.",
+      "representativeQueries": [
+        "word counter online",
+        "character count tool",
+        "flesch reading ease score",
+        "readability checker"
+      ],
+      "tags": [
+        "text",
+        "word-counter-readability-analyzer",
+        "utility",
+        "client-side",
+        "offline-first",
+        "wasm"
+      ]
+    },
+    {
+      "identifier": "urn:air:utilify.co.in:tools:smart-case-converter",
+      "displayName": "Case Converter",
+      "type": "text/html",
+      "url": "https://utilify.co.in/tools/smart-case-converter/",
+      "description": "Quickly convert text capitalization styles between sentence case, Title Case, camelCase, snake_case, kebab-case, and toggleCase.",
+      "representativeQueries": [
+        "case converter online",
+        "title case converter",
+        "camelCase converter",
+        "snake_case to camelCase"
+      ],
+      "tags": [
+        "text",
+        "smart-case-converter",
+        "utility",
+        "client-side",
+        "offline-first",
+        "wasm"
+      ]
+    },
+    {
+      "identifier": "urn:air:utilify.co.in:tools:seo-url-slug-generator",
+      "displayName": "SEO URL Slug Generator",
+      "type": "text/html",
+      "url": "https://utilify.co.in/tools/seo-url-slug-generator/",
+      "description": "Convert titles and headlines into clean, SEO-optimized, hyphenated URL slugs online free. Boost search engine rankings with URL-safe strings.",
+      "representativeQueries": [
+        "url slug generator",
+        "seo slug creator",
+        "clean url builder",
+        "generate slug from title"
+      ],
+      "tags": [
+        "developer",
+        "seo-url-slug-generator",
+        "utility",
+        "client-side",
+        "offline-first",
+        "wasm"
+      ]
+    },
+    {
+      "identifier": "urn:air:utilify.co.in:tools:custom-qr-code-generator",
+      "displayName": "Custom QR Code Generator",
+      "type": "text/html",
+      "url": "https://utilify.co.in/tools/custom-qr-code-generator/",
+      "description": "Generate custom vector QR codes online free with custom colors, size selection, and Reed-Solomon error correction presets for high scan reliability.",
+      "representativeQueries": [
+        "custom qr code generator",
+        "qr code creator online free",
+        "high resolution qr code",
+        "vector qr generator"
+      ],
+      "tags": [
+        "creator",
+        "custom-qr-code-generator",
+        "utility",
+        "client-side",
+        "offline-first",
+        "wasm"
+      ]
+    },
+    {
+      "identifier": "urn:air:utilify.co.in:tools:image-compressor",
+      "displayName": "Image Compressor",
+      "type": "text/html",
+      "url": "https://utilify.co.in/tools/image-compressor/",
+      "description": "Optimize, compress, and resize JPEG, PNG, and WebP images client-side directly in your browser. Maintain aspect ratio, choose formats, and compare visual savings.",
+      "representativeQueries": [
+        "compress image online free",
+        "reduce photo size",
+        "image optimizer",
+        "compress png jpg"
+      ],
+      "tags": [
+        "image",
+        "image-compressor",
+        "utility",
+        "client-side",
+        "offline-first",
+        "wasm"
+      ]
+    },
+    {
+      "identifier": "urn:air:utilify.co.in:tools:merge-pdf",
+      "displayName": "Merge PDF Online Free",
+      "type": "text/html",
+      "url": "https://utilify.co.in/tools/merge-pdf/",
+      "description": "Merge PDF files online free. Combine multiple PDF documents into a single file quickly, securely, and 100% in your browser without uploading to any server.",
+      "representativeQueries": [
+        "merge pdf online free",
+        "combine pdf files",
+        "merge pdf without upload",
+        "pdf joiner"
+      ],
+      "tags": [
+        "pdf",
+        "merge-pdf",
+        "utility",
+        "client-side",
+        "offline-first",
+        "wasm"
+      ]
+    },
+    {
+      "identifier": "urn:air:utilify.co.in:tools:split-pdf",
+      "displayName": "Split PDF Online Free",
+      "type": "text/html",
+      "url": "https://utilify.co.in/tools/split-pdf/",
+      "description": "Split PDF files online free. Extract custom page ranges or separate individual PDF pages instantly and securely inside your browser memory with zero uploads.",
+      "representativeQueries": [
+        "split pdf online free",
+        "extract pages from pdf",
+        "separate pdf pages",
+        "pdf cutter"
+      ],
+      "tags": [
+        "pdf",
+        "split-pdf",
+        "utility",
+        "client-side",
+        "offline-first",
+        "wasm"
+      ]
+    },
+    {
+      "identifier": "urn:air:utilify.co.in:tools:rotate-pdf",
+      "displayName": "Rotate PDF Pages Online Free",
+      "type": "text/html",
+      "url": "https://utilify.co.in/tools/rotate-pdf/",
+      "description": "Rotate PDF pages online free. Permanently rotate individual or all pages of your PDF document 90, 180, or 270 degrees client-side with no uploads.",
+      "representativeQueries": [
+        "rotate pdf online free",
+        "turn pdf pages",
+        "fix pdf orientation",
+        "rotate pdf permanently"
+      ],
+      "tags": [
+        "pdf",
+        "rotate-pdf",
+        "utility",
+        "client-side",
+        "offline-first",
+        "wasm"
+      ]
+    },
+    {
+      "identifier": "urn:air:utilify.co.in:tools:image-to-pdf",
+      "displayName": "Image to PDF Converter Free",
+      "type": "text/html",
+      "url": "https://utilify.co.in/tools/image-to-pdf/",
+      "description": "Convert images to PDF online free. Fast JPG and PNG to PDF converter with custom page orientation, margins, and zero file uploads. 100% free with no limits.",
+      "representativeQueries": [
+        "image to pdf",
+        "jpg to pdf converter online",
+        "image to pdf converter free",
+        "jpg to pdf"
+      ],
+      "tags": [
+        "pdf",
+        "image-to-pdf",
+        "utility",
+        "client-side",
+        "offline-first",
+        "wasm"
+      ]
+    },
+    {
+      "identifier": "urn:air:utilify.co.in:tools:pdf-to-image",
+      "displayName": "PDF to Image Converter Free",
+      "type": "text/html",
+      "url": "https://utilify.co.in/tools/pdf-to-image/",
+      "description": "Convert PDF to image online free. Extract high-resolution JPG and PNG pages from any PDF document client-side without size limits or server storage.",
+      "representativeQueries": [
+        "pdf to image",
+        "pdf to image converter",
+        "pdf to jpg",
+        "convert pdf to png free"
+      ],
+      "tags": [
+        "pdf",
+        "pdf-to-image",
+        "utility",
+        "client-side",
+        "offline-first",
+        "wasm"
+      ]
+    },
+    {
+      "identifier": "urn:air:utilify.co.in:tools:compress-pdf",
+      "displayName": "Compress PDF Online Free",
+      "type": "text/html",
+      "url": "https://utilify.co.in/tools/compress-pdf/",
+      "description": "Compress PDF files online free. Reduce PDF document file size with high visual quality using smart client-side compression without uploading.",
+      "representativeQueries": [
+        "compress pdf online free",
+        "reduce pdf size",
+        "shrink pdf file",
+        "pdf size reducer"
+      ],
+      "tags": [
+        "pdf",
+        "compress-pdf",
+        "utility",
+        "client-side",
+        "offline-first",
+        "wasm"
+      ]
+    },
+    {
+      "identifier": "urn:air:utilify.co.in:tools:protect-pdf",
+      "displayName": "Protect PDF Online Free",
+      "type": "text/html",
+      "url": "https://utilify.co.in/tools/protect-pdf/",
+      "description": "Protect PDF files online free. Encrypt confidential PDF documents with strong client-side passwords before sharing. No cloud uploads, 100% private.",
+      "representativeQueries": [
+        "protect pdf",
+        "protect pdf online",
+        "add password to pdf",
+        "encrypt pdf free"
+      ],
+      "tags": [
+        "pdf",
+        "protect-pdf",
+        "utility",
+        "client-side",
+        "offline-first",
+        "wasm"
+      ]
+    },
+    {
+      "identifier": "urn:air:utilify.co.in:tools:unlock-pdf",
+      "displayName": "Unlock PDF",
+      "type": "text/html",
+      "url": "https://utilify.co.in/tools/unlock-pdf/",
+      "description": "Unlock PDF files online free. Remove passwords, permissions, and security restrictions from protected PDF documents client-side instantly.",
+      "representativeQueries": [
+        "unlock pdf online free",
+        "remove password from pdf",
+        "decrypt pdf",
+        "pdf password remover"
+      ],
+      "tags": [
+        "pdf",
+        "unlock-pdf",
+        "utility",
+        "client-side",
+        "offline-first",
+        "wasm"
+      ]
+    },
+    {
+      "identifier": "urn:air:utilify.co.in:tools:remove-pdf-pages",
+      "displayName": "Remove PDF Pages",
+      "type": "text/html",
+      "url": "https://utilify.co.in/tools/remove-pdf-pages/",
+      "description": "Remove pages from PDF online free. Delete unwanted pages or custom page ranges from your PDF documents securely in your browser.",
+      "representativeQueries": [
+        "remove pages from pdf",
+        "delete pdf pages online",
+        "discard pdf pages",
+        "clean pdf document"
+      ],
+      "tags": [
+        "pdf",
+        "remove-pdf-pages",
+        "utility",
+        "client-side",
+        "offline-first",
+        "wasm"
+      ]
+    },
+    {
       "identifier": "urn:air:utilify.co.in:tools:sign-pdf",
-      "displayName": "Sign PDF Online Free",
+      "displayName": "Sign PDF Online Free (100% Secure & Private) – No Sign-Up",
       "type": "text/html",
       "url": "https://utilify.co.in/tools/sign-pdf/",
-      "description": "Sign PDF documents online free with zero signup or file uploads. Draw, type, or upload digital signatures and edit signed PDFs in private browser memory.",
+      "description": "Sign PDF documents online 100% free with no sign-up or registration. Draw, type, or upload digital signatures and edit signed PDFs directly in browser memory. Zero server uploads.",
       "representativeQueries": [
         "sign pdf online free",
         "pdf signature creator",
@@ -30,207 +363,62 @@
         "sign-pdf",
         "utility",
         "client-side",
-        "offline-first"
+        "offline-first",
+        "wasm"
       ]
     },
     {
-      "identifier": "urn:air:utilify.co.in:tools:merge-pdf",
-      "displayName": "Merge PDF",
+      "identifier": "urn:air:utilify.co.in:tools:image-watermark-tool",
+      "displayName": "Watermark Image",
       "type": "text/html",
-      "url": "https://utilify.co.in/tools/merge-pdf/",
-      "description": "Combine multiple PDF documents into a single organized file in local browser memory without server uploads.",
+      "url": "https://utilify.co.in/tools/image-watermark-tool/",
+      "description": "Add watermark to photos online free. Protect copyright with custom text or logo image watermarks, opacity sliders, and position controls.",
       "representativeQueries": [
-        "merge pdf online free",
-        "combine pdf files",
-        "merge pdf without upload",
-        "pdf joiner"
-      ],
-      "tags": [
-        "pdf",
-        "merge-pdf",
-        "utility",
-        "client-side",
-        "offline-first"
-      ]
-    },
-    {
-      "identifier": "urn:air:utilify.co.in:tools:compress-pdf",
-      "displayName": "Compress PDF",
-      "type": "text/html",
-      "url": "https://utilify.co.in/tools/compress-pdf/",
-      "description": "Reduce PDF document file size with high visual quality in local browser memory without privacy leaks.",
-      "representativeQueries": [
-        "compress pdf online free",
-        "reduce pdf size",
-        "shrink pdf file",
-        "pdf size reducer"
-      ],
-      "tags": [
-        "pdf",
-        "compress-pdf",
-        "utility",
-        "client-side",
-        "offline-first"
-      ]
-    },
-    {
-      "identifier": "urn:air:utilify.co.in:tools:pdf-to-image",
-      "displayName": "PDF to Image Converter",
-      "type": "text/html",
-      "url": "https://utilify.co.in/tools/pdf-to-image/",
-      "description": "Extract and convert PDF pages into high-resolution JPG or PNG images client-side with 100% data privacy.",
-      "representativeQueries": [
-        "pdf to image",
-        "pdf to image converter",
-        "pdf to jpg",
-        "convert pdf to png free"
-      ],
-      "tags": [
-        "pdf",
-        "pdf-to-image",
-        "utility",
-        "client-side",
-        "offline-first"
-      ]
-    },
-    {
-      "identifier": "urn:air:utilify.co.in:tools:image-to-pdf",
-      "displayName": "Image to PDF Converter",
-      "type": "text/html",
-      "url": "https://utilify.co.in/tools/image-to-pdf/",
-      "description": "Convert JPG, PNG, and WebP images to a clean, paginated PDF document directly in browser memory.",
-      "representativeQueries": [
-        "image to pdf",
-        "jpg to pdf converter online",
-        "image to pdf converter free",
-        "jpg to pdf"
-      ],
-      "tags": [
-        "pdf",
-        "image-to-pdf",
-        "utility",
-        "client-side",
-        "offline-first"
-      ]
-    },
-    {
-      "identifier": "urn:air:utilify.co.in:tools:split-pdf",
-      "displayName": "Split PDF",
-      "type": "text/html",
-      "url": "https://utilify.co.in/tools/split-pdf/",
-      "description": "Extract specific page ranges or split individual pages from PDF documents securely client-side.",
-      "representativeQueries": [
-        "split pdf online free",
-        "extract pages from pdf",
-        "separate pdf pages",
-        "pdf cutter"
-      ],
-      "tags": [
-        "pdf",
-        "split-pdf",
-        "utility",
-        "client-side",
-        "offline-first"
-      ]
-    },
-    {
-      "identifier": "urn:air:utilify.co.in:tools:rotate-pdf",
-      "displayName": "Rotate PDF",
-      "type": "text/html",
-      "url": "https://utilify.co.in/tools/rotate-pdf/",
-      "description": "Permanently rotate individual pages or entire PDF files 90, 180, or 270 degrees client-side.",
-      "representativeQueries": [
-        "rotate pdf online free",
-        "turn pdf pages",
-        "fix pdf orientation",
-        "rotate pdf permanently"
-      ],
-      "tags": [
-        "pdf",
-        "rotate-pdf",
-        "utility",
-        "client-side",
-        "offline-first"
-      ]
-    },
-    {
-      "identifier": "urn:air:utilify.co.in:tools:protect-pdf",
-      "displayName": "Protect PDF Online",
-      "type": "text/html",
-      "url": "https://utilify.co.in/tools/protect-pdf/",
-      "description": "Encrypt and password protect confidential PDF documents client-side using strong local cryptography.",
-      "representativeQueries": [
-        "protect pdf",
-        "protect pdf online",
-        "add password to pdf",
-        "encrypt pdf free"
-      ],
-      "tags": [
-        "pdf",
-        "protect-pdf",
-        "utility",
-        "client-side",
-        "offline-first"
-      ]
-    },
-    {
-      "identifier": "urn:air:utilify.co.in:tools:unlock-pdf",
-      "displayName": "Unlock PDF",
-      "type": "text/html",
-      "url": "https://utilify.co.in/tools/unlock-pdf/",
-      "description": "Remove passwords and security restrictions from encrypted PDF documents client-side.",
-      "representativeQueries": [
-        "unlock pdf online free",
-        "remove password from pdf",
-        "decrypt pdf",
-        "pdf password remover"
-      ],
-      "tags": [
-        "pdf",
-        "unlock-pdf",
-        "utility",
-        "client-side",
-        "offline-first"
-      ]
-    },
-    {
-      "identifier": "urn:air:utilify.co.in:tools:remove-pdf-pages",
-      "displayName": "Remove PDF Pages",
-      "type": "text/html",
-      "url": "https://utilify.co.in/tools/remove-pdf-pages/",
-      "description": "Delete unwanted pages or blank sheets from any PDF document client-side without re-uploading.",
-      "representativeQueries": [
-        "remove pages from pdf",
-        "delete pdf pages online",
-        "discard pdf pages",
-        "clean pdf document"
-      ],
-      "tags": [
-        "pdf",
-        "remove-pdf-pages",
-        "utility",
-        "client-side",
-        "offline-first"
-      ]
-    },
-    {
-      "identifier": "urn:air:utilify.co.in:tools:image-compressor",
-      "displayName": "Image Compressor",
-      "type": "text/html",
-      "url": "https://utilify.co.in/tools/image-compressor/",
-      "description": "Compress and optimize JPEG, PNG, and WebP images client-side directly in browser memory.",
-      "representativeQueries": [
-        "compress image online free",
-        "reduce photo size",
-        "image optimizer",
-        "compress png jpg"
+        "image watermark tool"
       ],
       "tags": [
         "image",
-        "image-compressor",
+        "image-watermark-tool",
         "utility",
         "client-side",
-        "offline-first"
+        "offline-first",
+        "wasm"
+      ]
+    },
+    {
+      "identifier": "urn:air:utilify.co.in:tools:html-to-pdf-converter",
+      "displayName": "HTML to PDF",
+      "type": "text/html",
+      "url": "https://utilify.co.in/tools/html-to-pdf-converter/",
+      "description": "Convert HTML to PDF online free. Render raw HTML/CSS code or documents into clean, paginated PDF files with custom page formatting offline.",
+      "representativeQueries": [
+        "html to pdf converter"
+      ],
+      "tags": [
+        "pdf",
+        "html-to-pdf-converter",
+        "utility",
+        "client-side",
+        "offline-first",
+        "wasm"
+      ]
+    },
+    {
+      "identifier": "urn:air:utilify.co.in:tools:html-to-image-converter",
+      "displayName": "HTML to Image",
+      "type": "text/html",
+      "url": "https://utilify.co.in/tools/html-to-image-converter/",
+      "description": "Convert HTML to image online free. Render and compile HTML and CSS code blocks into high-resolution PNG or JPG screenshots client-side.",
+      "representativeQueries": [
+        "html to image converter"
+      ],
+      "tags": [
+        "image",
+        "html-to-image-converter",
+        "utility",
+        "client-side",
+        "offline-first",
+        "wasm"
       ]
     },
     {
@@ -238,7 +426,7 @@
       "displayName": "Image Resizer",
       "type": "text/html",
       "url": "https://utilify.co.in/tools/image-resizer/",
-      "description": "Resize photos and image dimensions to custom pixels or percentages with aspect ratio lock.",
+      "description": "Free online image resizer. Scale JPG, PNG, and WebP dimensions to exact custom pixels or percentages with aspect ratio lock client-side.",
       "representativeQueries": [
         "resize image online",
         "photo dimension resizer",
@@ -250,7 +438,8 @@
         "image-resizer",
         "utility",
         "client-side",
-        "offline-first"
+        "offline-first",
+        "wasm"
       ]
     },
     {
@@ -258,7 +447,7 @@
       "displayName": "Image Cropper",
       "type": "text/html",
       "url": "https://utilify.co.in/tools/image-cropper/",
-      "description": "Crop pictures and graphics with custom aspect ratios (1:1, 16:9, 4:3) and visual preview controls.",
+      "description": "Free online image cropper. Crop photos visually with custom aspect ratios, circular masks, and instant high-res PNG or JPG download.",
       "representativeQueries": [
         "crop image online free",
         "photo cropper",
@@ -270,15 +459,16 @@
         "image-cropper",
         "utility",
         "client-side",
-        "offline-first"
+        "offline-first",
+        "wasm"
       ]
     },
     {
       "identifier": "urn:air:utilify.co.in:tools:image-format-converter",
-      "displayName": "Image Format Converter",
+      "displayName": "Image Converter",
       "type": "text/html",
       "url": "https://utilify.co.in/tools/image-format-converter/",
-      "description": "Convert images seamlessly between PNG, JPG, WebP, GIF, and BMP formats in browser canvas.",
+      "description": "Convert image formats online free. Convert between JPG, PNG, WebP, GIF, and BMP locally in your browser memory without server uploads.",
       "representativeQueries": [
         "convert image format",
         "png to jpg converter",
@@ -290,15 +480,16 @@
         "image-format-converter",
         "utility",
         "client-side",
-        "offline-first"
+        "offline-first",
+        "wasm"
       ]
     },
     {
       "identifier": "urn:air:utilify.co.in:tools:svg-to-png-converter",
-      "displayName": "SVG to PNG Converter",
+      "displayName": "SVG to PNG",
       "type": "text/html",
       "url": "https://utilify.co.in/tools/svg-to-png-converter/",
-      "description": "Convert vector SVG graphics into high-resolution raster PNG images with custom DPI scaling.",
+      "description": "Convert SVG to PNG online free. Rasterize vector SVG graphics into high-resolution PNG images with transparent backgrounds client-side.",
       "representativeQueries": [
         "svg to png converter",
         "convert svg to raster",
@@ -310,15 +501,16 @@
         "svg-to-png-converter",
         "utility",
         "client-side",
-        "offline-first"
+        "offline-first",
+        "wasm"
       ]
     },
     {
       "identifier": "urn:air:utilify.co.in:tools:png-to-svg-converter",
-      "displayName": "PNG to SVG Converter",
+      "displayName": "PNG to SVG",
       "type": "text/html",
       "url": "https://utilify.co.in/tools/png-to-svg-converter/",
-      "description": "Vectorize PNG and JPG images into scalable SVG vector paths with auto-tracing.",
+      "description": "Convert PNG to SVG online free. Wrap and vectorize raster images into clean, scalable SVG vector graphics directly in your browser.",
       "representativeQueries": [
         "png to svg converter",
         "vectorize image free",
@@ -330,15 +522,16 @@
         "png-to-svg-converter",
         "utility",
         "client-side",
-        "offline-first"
+        "offline-first",
+        "wasm"
       ]
     },
     {
       "identifier": "urn:air:utilify.co.in:tools:image-to-base64-converter",
-      "displayName": "Image to Base64 Converter",
+      "displayName": "Image to Base64",
       "type": "text/html",
       "url": "https://utilify.co.in/tools/image-to-base64-converter/",
-      "description": "Convert image files into Base64 data URI strings for CSS, HTML, and web applications.",
+      "description": "Convert images to Base64 data URI strings online free. Embed JPG, PNG, and WebP images directly into HTML and CSS stylesheets locally.",
       "representativeQueries": [
         "image to base64",
         "convert photo to base64 uri",
@@ -350,15 +543,16 @@
         "image-to-base64-converter",
         "utility",
         "client-side",
-        "offline-first"
+        "offline-first",
+        "wasm"
       ]
     },
     {
       "identifier": "urn:air:utilify.co.in:tools:exif-data-viewer-remover",
-      "displayName": "EXIF Data Viewer & Remover",
+      "displayName": "EXIF Viewer",
       "type": "text/html",
       "url": "https://utilify.co.in/tools/exif-data-viewer-remover/",
-      "description": "View and strip GPS location, camera settings, and privacy metadata from photos before sharing.",
+      "description": "View and remove EXIF metadata from photos online free. Inspect camera settings, GPS location, and strip metadata for privacy protection.",
       "representativeQueries": [
         "view exif data online",
         "remove photo gps metadata",
@@ -370,15 +564,16 @@
         "exif-data-viewer-remover",
         "utility",
         "client-side",
-        "offline-first"
+        "offline-first",
+        "wasm"
       ]
     },
     {
       "identifier": "urn:air:utilify.co.in:tools:image-merger-stitcher",
-      "displayName": "Image Merger & Stitcher",
+      "displayName": "Image Merger",
       "type": "text/html",
       "url": "https://utilify.co.in/tools/image-merger-stitcher/",
-      "description": "Combine two or more images side-by-side (horizontally) or stacked (vertically) into a single picture.",
+      "description": "Merge two images horizontally or vertically with custom scaling, padding, and alignments completely offline in your browser.",
       "representativeQueries": [
         "merge two images online",
         "stitch photos side by side",
@@ -390,547 +585,8 @@
         "image-merger-stitcher",
         "utility",
         "client-side",
-        "offline-first"
-      ]
-    },
-    {
-      "identifier": "urn:air:utilify.co.in:tools:social-media-text-formatter",
-      "displayName": "Social Media Text Formatter",
-      "type": "text/html",
-      "url": "https://utilify.co.in/tools/social-media-text-formatter/",
-      "description": "Convert plain text into bold, italic, gothic, and cursive Unicode fonts for LinkedIn, X, and Instagram.",
-      "representativeQueries": [
-        "bold text for linkedin",
-        "italic text generator",
-        "fancy font converter",
-        "social media fonts"
-      ],
-      "tags": [
-        "text",
-        "social-media-text-formatter",
-        "utility",
-        "client-side",
-        "offline-first"
-      ]
-    },
-    {
-      "identifier": "urn:air:utilify.co.in:tools:rich-text-editor",
-      "displayName": "Rich Text Editor",
-      "type": "text/html",
-      "url": "https://utilify.co.in/tools/rich-text-editor/",
-      "description": "Browser-based WYSIWYG rich text editor with HTML, Markdown, and formatted clipboard export.",
-      "representativeQueries": [
-        "online rich text editor",
-        "wysiwyg web editor",
-        "format text online",
-        "html rich text builder"
-      ],
-      "tags": [
-        "text",
-        "rich-text-editor",
-        "utility",
-        "client-side",
-        "offline-first"
-      ]
-    },
-    {
-      "identifier": "urn:air:utilify.co.in:tools:word-counter-readability-analyzer",
-      "displayName": "Word Counter & Readability Analyzer",
-      "type": "text/html",
-      "url": "https://utilify.co.in/tools/word-counter-readability-analyzer/",
-      "description": "Calculate words, characters, sentences, reading time, and Flesch Reading Ease scores in real-time.",
-      "representativeQueries": [
-        "word counter online",
-        "character count tool",
-        "flesch reading ease score",
-        "readability checker"
-      ],
-      "tags": [
-        "text",
-        "word-counter-readability-analyzer",
-        "utility",
-        "client-side",
-        "offline-first"
-      ]
-    },
-    {
-      "identifier": "urn:air:utilify.co.in:tools:smart-case-converter",
-      "displayName": "Smart Case Converter",
-      "type": "text/html",
-      "url": "https://utilify.co.in/tools/smart-case-converter/",
-      "description": "Convert text capitalization between UPPERCASE, lowercase, Title Case, camelCase, snake_case, and kebab-case.",
-      "representativeQueries": [
-        "case converter online",
-        "title case converter",
-        "camelCase converter",
-        "snake_case to camelCase"
-      ],
-      "tags": [
-        "text",
-        "smart-case-converter",
-        "utility",
-        "client-side",
-        "offline-first"
-      ]
-    },
-    {
-      "identifier": "urn:air:utilify.co.in:tools:seo-url-slug-generator",
-      "displayName": "SEO URL Slug Generator",
-      "type": "text/html",
-      "url": "https://utilify.co.in/tools/seo-url-slug-generator/",
-      "description": "Convert titles and article headlines into clean, URL-safe, hyphenated slugs for web optimization.",
-      "representativeQueries": [
-        "url slug generator",
-        "seo slug creator",
-        "clean url builder",
-        "generate slug from title"
-      ],
-      "tags": [
-        "text",
-        "seo-url-slug-generator",
-        "utility",
-        "client-side",
-        "offline-first"
-      ]
-    },
-    {
-      "identifier": "urn:air:utilify.co.in:tools:lorem-ipsum-text-generator",
-      "displayName": "Lorem Ipsum Text Generator",
-      "type": "text/html",
-      "url": "https://utilify.co.in/tools/lorem-ipsum-text-generator/",
-      "description": "Generate customizable placeholder text paragraphs, sentences, words, and list items for mockups.",
-      "representativeQueries": [
-        "lorem ipsum generator",
-        "placeholder text builder",
-        "dummy text generator",
-        "latin filler text"
-      ],
-      "tags": [
-        "text",
-        "lorem-ipsum-text-generator",
-        "utility",
-        "client-side",
-        "offline-first"
-      ]
-    },
-    {
-      "identifier": "urn:air:utilify.co.in:tools:regex-search-replace-text-cleaner",
-      "displayName": "Regex Search & Replace Text Cleaner",
-      "type": "text/html",
-      "url": "https://utilify.co.in/tools/regex-search-replace-text-cleaner/",
-      "description": "Powerful regular expression pattern tester, bulk replacement, and text sanitization utility.",
-      "representativeQueries": [
-        "regex tester online",
-        "regular expression replace",
-        "regex string cleaner",
-        "text regex search"
-      ],
-      "tags": [
-        "text",
-        "regex-search-replace-text-cleaner",
-        "utility",
-        "client-side",
-        "offline-first"
-      ]
-    },
-    {
-      "identifier": "urn:air:utilify.co.in:tools:json-prettifier-validator",
-      "displayName": "JSON Prettifier & Validator",
-      "type": "text/html",
-      "url": "https://utilify.co.in/tools/json-prettifier-validator/",
-      "description": "Prettify, validate, format, and minify JSON data structures with syntax highlighting and tree view.",
-      "representativeQueries": [
-        "json prettifier online",
-        "json validator free",
-        "format json payload",
-        "json lint validator"
-      ],
-      "tags": [
-        "developer",
-        "json-prettifier-validator",
-        "utility",
-        "client-side",
-        "offline-first"
-      ]
-    },
-    {
-      "identifier": "urn:air:utilify.co.in:tools:yaml-to-json-converter",
-      "displayName": "YAML to JSON Converter",
-      "type": "text/html",
-      "url": "https://utilify.co.in/tools/yaml-to-json-converter/",
-      "description": "Bi-directional conversion between YAML and JSON formatted documents client-side.",
-      "representativeQueries": [
-        "yaml to json converter",
-        "json to yaml online",
-        "convert yaml to json",
-        "yaml parser"
-      ],
-      "tags": [
-        "developer",
-        "yaml-to-json-converter",
-        "utility",
-        "client-side",
-        "offline-first"
-      ]
-    },
-    {
-      "identifier": "urn:air:utilify.co.in:tools:jwt-debugger-decoder-encoder",
-      "displayName": "JWT Debugger & Decoder",
-      "type": "text/html",
-      "url": "https://utilify.co.in/tools/jwt-debugger-decoder-encoder/",
-      "description": "Decode and inspect JSON Web Tokens (JWT) headers, claims, expiration timestamps, and payloads locally.",
-      "representativeQueries": [
-        "jwt decoder online",
-        "jwt debugger free",
-        "decode json web token",
-        "inspect jwt claims"
-      ],
-      "tags": [
-        "developer",
-        "jwt-debugger-decoder-encoder",
-        "utility",
-        "client-side",
-        "offline-first"
-      ]
-    },
-    {
-      "identifier": "urn:air:utilify.co.in:tools:base64-encoder-decoder",
-      "displayName": "Base64 Encoder & Decoder",
-      "type": "text/html",
-      "url": "https://utilify.co.in/tools/base64-encoder-decoder/",
-      "description": "Encode and decode UTF-8 text strings and binary data into Base64 representations securely.",
-      "representativeQueries": [
-        "base64 encoder online",
-        "base64 decoder free",
-        "convert string to base64",
-        "decode base64 text"
-      ],
-      "tags": [
-        "developer",
-        "base64-encoder-decoder",
-        "utility",
-        "client-side",
-        "offline-first"
-      ]
-    },
-    {
-      "identifier": "urn:air:utilify.co.in:tools:url-encoder-decoder",
-      "displayName": "URL Encoder & Decoder",
-      "type": "text/html",
-      "url": "https://utilify.co.in/tools/url-encoder-decoder/",
-      "description": "Encode URI components and decode percent-encoded URLs according to RFC 3986 standards.",
-      "representativeQueries": [
-        "url encoder online",
-        "url decoder tool",
-        "percent encode url",
-        "decode uri component"
-      ],
-      "tags": [
-        "developer",
-        "url-encoder-decoder",
-        "utility",
-        "client-side",
-        "offline-first"
-      ]
-    },
-    {
-      "identifier": "urn:air:utilify.co.in:tools:cryptographic-hash-generator",
-      "displayName": "Cryptographic Hash Generator",
-      "type": "text/html",
-      "url": "https://utilify.co.in/tools/cryptographic-hash-generator/",
-      "description": "Compute MD5, SHA-1, SHA-256, and SHA-512 cryptographic digests using the native Web Crypto API.",
-      "representativeQueries": [
-        "sha256 hash generator",
-        "md5 generator online",
-        "sha512 checksum tool",
-        "cryptographic hash online"
-      ],
-      "tags": [
-        "security",
-        "cryptographic-hash-generator",
-        "utility",
-        "client-side",
-        "offline-first"
-      ]
-    },
-    {
-      "identifier": "urn:air:utilify.co.in:tools:text-diff-checker-comparison",
-      "displayName": "Text Diff Checker & Comparison",
-      "type": "text/html",
-      "url": "https://utilify.co.in/tools/text-diff-checker-comparison/",
-      "description": "Side-by-side text and code difference viewer with line-by-line and word-by-word visual highlighting.",
-      "representativeQueries": [
-        "text diff checker",
-        "compare two texts online",
-        "code diff comparison",
-        "diff viewer free"
-      ],
-      "tags": [
-        "developer",
-        "text-diff-checker-comparison",
-        "utility",
-        "client-side",
-        "offline-first"
-      ]
-    },
-    {
-      "identifier": "urn:air:utilify.co.in:tools:dockerfile-generator-builder",
-      "displayName": "Dockerfile Generator & Builder",
-      "type": "text/html",
-      "url": "https://utilify.co.in/tools/dockerfile-generator-builder/",
-      "description": "Generate multi-stage production-ready Dockerfiles for Node.js, Python, Go, Rust, Java, and PHP.",
-      "representativeQueries": [
-        "dockerfile generator",
-        "build dockerfile online",
-        "docker container config builder",
-        "dockerfile template"
-      ],
-      "tags": [
-        "developer",
-        "dockerfile-generator-builder",
-        "utility",
-        "client-side",
-        "offline-first"
-      ]
-    },
-    {
-      "identifier": "urn:air:utilify.co.in:tools:docker-compose-generator-builder",
-      "displayName": "Docker Compose Generator",
-      "type": "text/html",
-      "url": "https://utilify.co.in/tools/docker-compose-generator-builder/",
-      "description": "Interactive visual builder for multi-service docker-compose.yml files with databases and caching.",
-      "representativeQueries": [
-        "docker compose generator",
-        "docker compose builder",
-        "generate docker-compose.yml",
-        "docker compose template"
-      ],
-      "tags": [
-        "developer",
-        "docker-compose-generator-builder",
-        "utility",
-        "client-side",
-        "offline-first"
-      ]
-    },
-    {
-      "identifier": "urn:air:utilify.co.in:tools:github-actions-workflow-generator",
-      "displayName": "GitHub Actions Workflow Generator",
-      "type": "text/html",
-      "url": "https://utilify.co.in/tools/github-actions-workflow-generator/",
-      "description": "Create CI/CD workflow YAML pipelines for automated testing, linting, building, and deployment.",
-      "representativeQueries": [
-        "github actions generator",
-        "ci cd workflow builder",
-        "github workflow yaml creator",
-        "actions template"
-      ],
-      "tags": [
-        "developer",
-        "github-actions-workflow-generator",
-        "utility",
-        "client-side",
-        "offline-first"
-      ]
-    },
-    {
-      "identifier": "urn:air:utilify.co.in:tools:nginx-config-generator-builder",
-      "displayName": "Nginx Config Generator",
-      "type": "text/html",
-      "url": "https://utilify.co.in/tools/nginx-config-generator-builder/",
-      "description": "Generate secure, high-performance Nginx server blocks with reverse proxy, SSL, and gzip caching.",
-      "representativeQueries": [
-        "nginx config generator",
-        "nginx reverse proxy builder",
-        "nginx configuration generator",
-        "nginx conf template"
-      ],
-      "tags": [
-        "developer",
-        "nginx-config-generator-builder",
-        "utility",
-        "client-side",
-        "offline-first"
-      ]
-    },
-    {
-      "identifier": "urn:air:utilify.co.in:tools:aws-iam-policy-generator-builder",
-      "displayName": "AWS IAM Policy Generator",
-      "type": "text/html",
-      "url": "https://utilify.co.in/tools/aws-iam-policy-generator-builder/",
-      "description": "Generate and validate least-privilege AWS IAM JSON policy documents for S3, EC2, Lambda, and DynamoDB.",
-      "representativeQueries": [
-        "aws iam policy generator",
-        "iam policy builder",
-        "s3 bucket policy generator",
-        "aws json policy creator"
-      ],
-      "tags": [
-        "security",
-        "aws-iam-policy-generator-builder",
-        "utility",
-        "client-side",
-        "offline-first"
-      ]
-    },
-    {
-      "identifier": "urn:air:utilify.co.in:tools:crontab-schedule-generator-helper",
-      "displayName": "Crontab Schedule Generator",
-      "type": "text/html",
-      "url": "https://utilify.co.in/tools/crontab-schedule-generator-helper/",
-      "description": "Generate, visualize, and translate 5-part cron schedule expressions into plain English schedules.",
-      "representativeQueries": [
-        "crontab generator",
-        "cron expression generator",
-        "cron schedule builder",
-        "cron syntax translator"
-      ],
-      "tags": [
-        "developer",
-        "crontab-schedule-generator-helper",
-        "utility",
-        "client-side",
-        "offline-first"
-      ]
-    },
-    {
-      "identifier": "urn:air:utilify.co.in:tools:linux-command-helper-reference",
-      "displayName": "Linux Command Helper & Reference",
-      "type": "text/html",
-      "url": "https://utilify.co.in/tools/linux-command-helper-reference/",
-      "description": "Comprehensive cheat-sheet and search engine for everyday Linux bash commands, flags, and examples.",
-      "representativeQueries": [
-        "linux command cheat sheet",
-        "linux bash reference",
-        "ubuntu commands list",
-        "linux terminal helper"
-      ],
-      "tags": [
-        "developer",
-        "linux-command-helper-reference",
-        "utility",
-        "client-side",
-        "offline-first"
-      ]
-    },
-    {
-      "identifier": "urn:air:utilify.co.in:tools:color-converter-hex-rgb-hsl",
-      "displayName": "Color Converter (HEX, RGB, HSL)",
-      "type": "text/html",
-      "url": "https://utilify.co.in/tools/color-converter-hex-rgb-hsl/",
-      "description": "Interactive color palette picker and instant converter between HEX, RGB, RGBA, HSL, and HSV formats.",
-      "representativeQueries": [
-        "hex to rgb converter",
-        "color code converter",
-        "rgb to hsl converter",
-        "color palette picker"
-      ],
-      "tags": [
-        "design",
-        "color-converter-hex-rgb-hsl",
-        "utility",
-        "client-side",
-        "offline-first"
-      ]
-    },
-    {
-      "identifier": "urn:air:utilify.co.in:tools:css-box-shadow-generator-builder",
-      "displayName": "CSS Box Shadow Generator",
-      "type": "text/html",
-      "url": "https://utilify.co.in/tools/css-box-shadow-generator-builder/",
-      "description": "Design layered, smooth CSS box-shadows visually with blur, spread, elevation, and CSS export.",
-      "representativeQueries": [
-        "css box shadow generator",
-        "smooth shadow generator",
-        "box shadow builder",
-        "css shadow effect"
-      ],
-      "tags": [
-        "design",
-        "css-box-shadow-generator-builder",
-        "utility",
-        "client-side",
-        "offline-first"
-      ]
-    },
-    {
-      "identifier": "urn:air:utilify.co.in:tools:css-gradient-background-generator",
-      "displayName": "CSS Gradient Background Generator",
-      "type": "text/html",
-      "url": "https://utilify.co.in/tools/css-gradient-background-generator/",
-      "description": "Create beautiful linear and radial CSS gradients with multi-stop color pickers and CSS output.",
-      "representativeQueries": [
-        "css gradient generator",
-        "linear gradient builder",
-        "radial gradient creator",
-        "css background gradient"
-      ],
-      "tags": [
-        "design",
-        "css-gradient-background-generator",
-        "utility",
-        "client-side",
-        "offline-first"
-      ]
-    },
-    {
-      "identifier": "urn:air:utilify.co.in:tools:custom-qr-code-generator",
-      "displayName": "Custom QR Code Generator",
-      "type": "text/html",
-      "url": "https://utilify.co.in/tools/custom-qr-code-generator/",
-      "description": "Create high-resolution vector SVG and PNG QR codes with custom error correction levels and colors.",
-      "representativeQueries": [
-        "custom qr code generator",
-        "qr code creator online free",
-        "high resolution qr code",
-        "vector qr generator"
-      ],
-      "tags": [
-        "marketing",
-        "custom-qr-code-generator",
-        "utility",
-        "client-side",
-        "offline-first"
-      ]
-    },
-    {
-      "identifier": "urn:air:utilify.co.in:tools:meta-tags-seo-generator",
-      "displayName": "Meta Tags SEO Generator",
-      "type": "text/html",
-      "url": "https://utilify.co.in/tools/meta-tags-seo-generator/",
-      "description": "Generate complete OpenGraph, Twitter Card, and Google Search meta tags with live snippet previews.",
-      "representativeQueries": [
-        "meta tag generator",
-        "open graph generator",
-        "twitter card generator",
-        "seo meta builder"
-      ],
-      "tags": [
-        "marketing",
-        "meta-tags-seo-generator",
-        "utility",
-        "client-side",
-        "offline-first"
-      ]
-    },
-    {
-      "identifier": "urn:air:utilify.co.in:tools:robots-txt-generator",
-      "displayName": "Robots.txt Generator",
-      "type": "text/html",
-      "url": "https://utilify.co.in/tools/robots-txt-generator/",
-      "description": "Build clean, crawlable robots.txt directives for Googlebot, Bingbot, and AI agent web crawlers.",
-      "representativeQueries": [
-        "robots.txt generator",
-        "create robots.txt online",
-        "googlebot robots.txt builder",
-        "robots directive creator"
-      ],
-      "tags": [
-        "marketing",
-        "robots-txt-generator",
-        "utility",
-        "client-side",
-        "offline-first"
+        "offline-first",
+        "wasm"
       ]
     },
     {
@@ -938,7 +594,7 @@
       "displayName": "Scientific Calculator",
       "type": "text/html",
       "url": "https://utilify.co.in/tools/scientific-calculator/",
-      "description": "Full-featured client-side scientific calculator supporting trigonometric functions, logarithms, and powers.",
+      "description": "Free online scientific calculator. Calculate complex math expressions, trigonometry, logarithms, powers, and roots directly in your browser.",
       "representativeQueries": [
         "scientific calculator online",
         "online math calculator",
@@ -950,7 +606,8 @@
         "scientific-calculator",
         "utility",
         "client-side",
-        "offline-first"
+        "offline-first",
+        "wasm"
       ]
     },
     {
@@ -958,7 +615,7 @@
       "displayName": "CGPA Calculator",
       "type": "text/html",
       "url": "https://utilify.co.in/tools/cgpa-calculator/",
-      "description": "Calculate semester GPA and cumulative CGPA across university grading scales (10-point, 4-point).",
+      "description": "Free CGPA to percentage calculator. Calculate semester grade point averages, credit weights, and cumulative GPA for college students.",
       "representativeQueries": [
         "cgpa calculator online",
         "gpa calculator university",
@@ -970,7 +627,8 @@
         "cgpa-calculator",
         "utility",
         "client-side",
-        "offline-first"
+        "offline-first",
+        "wasm"
       ]
     },
     {
@@ -978,7 +636,7 @@
       "displayName": "Percentage Calculator",
       "type": "text/html",
       "url": "https://utilify.co.in/tools/percentage-calculator/",
-      "description": "Calculate percentage increases, percentage discounts, difference between values, and markups.",
+      "description": "Free percentage calculator online. Calculate percentage increase, decrease, discounts, tips, and fractional differences instantly.",
       "representativeQueries": [
         "percentage calculator online",
         "percent increase calculator",
@@ -990,15 +648,16 @@
         "percentage-calculator",
         "utility",
         "client-side",
-        "offline-first"
+        "offline-first",
+        "wasm"
       ]
     },
     {
       "identifier": "urn:air:utilify.co.in:tools:attendance-calculator",
-      "displayName": "Attendance Target Calculator",
+      "displayName": "Attendance Calculator",
       "type": "text/html",
       "url": "https://utilify.co.in/tools/attendance-calculator/",
-      "description": "Calculate how many classes you must attend or can safely miss to maintain 75% or 80% college attendance.",
+      "description": "Free student attendance calculator. Calculate how many classes you can skip or need to attend to maintain your target attendance percentage.",
       "representativeQueries": [
         "attendance calculator college",
         "75 percent attendance calculator",
@@ -1010,15 +669,16 @@
         "attendance-calculator",
         "utility",
         "client-side",
-        "offline-first"
+        "offline-first",
+        "wasm"
       ]
     },
     {
       "identifier": "urn:air:utilify.co.in:tools:emi-loan-calculator",
-      "displayName": "EMI Loan Calculator",
+      "displayName": "EMI Calculator",
       "type": "text/html",
       "url": "https://utilify.co.in/tools/emi-loan-calculator/",
-      "description": "Calculate monthly Equated Monthly Installment (EMI), total interest payable, and amortization schedules.",
+      "description": "Free EMI loan calculator online. Calculate monthly loan installments, total interest payable, and mortgage amortization breakdown instantly.",
       "representativeQueries": [
         "emi calculator online",
         "home loan emi calculator",
@@ -1030,15 +690,16 @@
         "emi-loan-calculator",
         "utility",
         "client-side",
-        "offline-first"
+        "offline-first",
+        "wasm"
       ]
     },
     {
       "identifier": "urn:air:utilify.co.in:tools:gst-tax-calculator",
-      "displayName": "GST Tax Calculator",
+      "displayName": "GST Calculator",
       "type": "text/html",
       "url": "https://utilify.co.in/tools/gst-tax-calculator/",
-      "description": "Calculate inclusive and exclusive Goods and Services Tax (GST) across 5%, 12%, 18%, and 28% tax slabs.",
+      "description": "Free GST calculator online. Calculate inclusive and exclusive GST tax amounts with detailed CGST and SGST splits for invoices and billing.",
       "representativeQueries": [
         "gst calculator online",
         "calculate gst 18 percent",
@@ -1050,15 +711,16 @@
         "gst-tax-calculator",
         "utility",
         "client-side",
-        "offline-first"
+        "offline-first",
+        "wasm"
       ]
     },
     {
       "identifier": "urn:air:utilify.co.in:tools:simple-loan-calculator",
-      "displayName": "Simple Loan Calculator",
+      "displayName": "Loan Calculator",
       "type": "text/html",
       "url": "https://utilify.co.in/tools/simple-loan-calculator/",
-      "description": "Compare total cost of loans, principal payback schedules, and interest rates for personal finances.",
+      "description": "Free loan calculator with amortization schedule. Calculate monthly payments, interest rates, and loan payoffs for personal and home loans.",
       "representativeQueries": [
         "loan calculator online",
         "personal loan calculator",
@@ -1070,15 +732,16 @@
         "simple-loan-calculator",
         "utility",
         "client-side",
-        "offline-first"
+        "offline-first",
+        "wasm"
       ]
     },
     {
       "identifier": "urn:air:utilify.co.in:tools:age-date-of-birth-calculator",
-      "displayName": "Age & Date of Birth Calculator",
+      "displayName": "Age Calculator",
       "type": "text/html",
       "url": "https://utilify.co.in/tools/age-date-of-birth-calculator/",
-      "description": "Calculate exact chronological age in years, months, weeks, days, hours, and minutes from birthdate.",
+      "description": "Free age calculator online. Calculate your exact age in years, months, weeks, days, hours, and minutes from your date of birth accurately.",
       "representativeQueries": [
         "age calculator online",
         "calculate exact age from date of birth",
@@ -1090,15 +753,16 @@
         "age-date-of-birth-calculator",
         "utility",
         "client-side",
-        "offline-first"
+        "offline-first",
+        "wasm"
       ]
     },
     {
       "identifier": "urn:air:utilify.co.in:tools:date-difference-calculator",
-      "displayName": "Date Difference Calculator",
+      "displayName": "Date Difference",
       "type": "text/html",
       "url": "https://utilify.co.in/tools/date-difference-calculator/",
-      "description": "Calculate exact number of days, weeks, months, and business working days between two dates.",
+      "description": "Calculate date difference online free. Count exact business days, calendar days, weeks, and months between two selected calendar dates.",
       "representativeQueries": [
         "date difference calculator",
         "days between two dates",
@@ -1110,15 +774,16 @@
         "date-difference-calculator",
         "utility",
         "client-side",
-        "offline-first"
+        "offline-first",
+        "wasm"
       ]
     },
     {
       "identifier": "urn:air:utilify.co.in:tools:universal-unit-converter",
-      "displayName": "Universal Unit Converter",
+      "displayName": "Unit Converter",
       "type": "text/html",
       "url": "https://utilify.co.in/tools/universal-unit-converter/",
-      "description": "Instant converter for length, mass, temperature, area, volume, digital storage, and time units.",
+      "description": "Universal unit converter online free. Instantly convert length, weight, temperature, speed, area, volume, and digital data storage units.",
       "representativeQueries": [
         "unit converter online",
         "length converter cm to inches",
@@ -1130,15 +795,16 @@
         "universal-unit-converter",
         "utility",
         "client-side",
-        "offline-first"
+        "offline-first",
+        "wasm"
       ]
     },
     {
       "identifier": "urn:air:utilify.co.in:tools:uuid-v4-guid-generator",
-      "displayName": "UUID v4 & GUID Generator",
+      "displayName": "UUID v4 Generator",
       "type": "text/html",
       "url": "https://utilify.co.in/tools/uuid-v4-guid-generator/",
-      "description": "Generate cryptographically secure Version 4 UUIDs (Universally Unique Identifiers) in bulk.",
+      "description": "Generate cryptographically secure UUID v4 strings using the browser's native crypto.randomUUID() API — single or bulk batches.",
       "representativeQueries": [
         "uuid generator online",
         "guid generator free",
@@ -1150,15 +816,16 @@
         "uuid-v4-guid-generator",
         "utility",
         "client-side",
-        "offline-first"
+        "offline-first",
+        "wasm"
       ]
     },
     {
       "identifier": "urn:air:utilify.co.in:tools:secure-random-password-generator",
-      "displayName": "Secure Random Password Generator",
+      "displayName": "Password Generator",
       "type": "text/html",
       "url": "https://utilify.co.in/tools/secure-random-password-generator/",
-      "description": "Generate cryptographically secure random passwords and passphrases with entropy scores in browser memory.",
+      "description": "Generate strong, random passwords with custom length and character set controls — uppercase, lowercase, numbers, and symbols.",
       "representativeQueries": [
         "secure password generator",
         "random password creator",
@@ -1170,15 +837,457 @@
         "secure-random-password-generator",
         "utility",
         "client-side",
-        "offline-first"
+        "offline-first",
+        "wasm"
+      ]
+    },
+    {
+      "identifier": "urn:air:utilify.co.in:tools:lorem-ipsum-text-generator",
+      "displayName": "Lorem Ipsum Generator",
+      "type": "text/html",
+      "url": "https://utilify.co.in/tools/lorem-ipsum-text-generator/",
+      "description": "Generate placeholder filler text by paragraph, word, or sentence count for UI mockups, wireframes, and design prototypes.",
+      "representativeQueries": [
+        "lorem ipsum generator",
+        "placeholder text builder",
+        "dummy text generator",
+        "latin filler text"
+      ],
+      "tags": [
+        "text",
+        "lorem-ipsum-text-generator",
+        "utility",
+        "client-side",
+        "offline-first",
+        "wasm"
+      ]
+    },
+    {
+      "identifier": "urn:air:utilify.co.in:tools:regex-search-replace-text-cleaner",
+      "displayName": "Text Utilities",
+      "type": "text/html",
+      "url": "https://utilify.co.in/tools/regex-search-replace-text-cleaner/",
+      "description": "Quick-action text processing: sort lines alphabetically, remove duplicates, reverse text, strip empty lines, trim spaces, and convert to CSV.",
+      "representativeQueries": [
+        "regex tester online",
+        "regular expression replace",
+        "regex string cleaner",
+        "text regex search"
+      ],
+      "tags": [
+        "text",
+        "regex-search-replace-text-cleaner",
+        "utility",
+        "client-side",
+        "offline-first",
+        "wasm"
+      ]
+    },
+    {
+      "identifier": "urn:air:utilify.co.in:tools:meta-tags-seo-generator",
+      "displayName": "SEO Meta Tag Generator",
+      "type": "text/html",
+      "url": "https://utilify.co.in/tools/meta-tags-seo-generator/",
+      "description": "Generate complete HTML meta tags including Open Graph, Twitter Card, canonical URL, and author tags to maximize Google search rankings.",
+      "representativeQueries": [
+        "meta tag generator",
+        "open graph generator",
+        "twitter card generator",
+        "seo meta builder"
+      ],
+      "tags": [
+        "developer",
+        "meta-tags-seo-generator",
+        "utility",
+        "client-side",
+        "offline-first",
+        "wasm"
+      ]
+    },
+    {
+      "identifier": "urn:air:utilify.co.in:tools:robots-txt-generator",
+      "displayName": "Robots.txt Generator",
+      "type": "text/html",
+      "url": "https://utilify.co.in/tools/robots-txt-generator/",
+      "description": "Generate a valid robots.txt file with custom crawler allow/disallow rules and sitemap location for Google, Bing, and other web bots.",
+      "representativeQueries": [
+        "robots.txt generator",
+        "create robots.txt online",
+        "googlebot robots.txt builder",
+        "robots directive creator"
+      ],
+      "tags": [
+        "developer",
+        "robots-txt-generator",
+        "utility",
+        "client-side",
+        "offline-first",
+        "wasm"
+      ]
+    },
+    {
+      "identifier": "urn:air:utilify.co.in:tools:json-prettifier-validator",
+      "displayName": "JSON Formatter, Prettifier, Parser & Validator",
+      "type": "text/html",
+      "url": "https://utilify.co.in/tools/json-prettifier-validator/",
+      "description": "Prettify nested JSON objects with indentations, validate syntax schemas, minify strings, and diagnostic parser error highlights.",
+      "representativeQueries": [
+        "json prettifier online",
+        "json validator free",
+        "format json payload",
+        "json lint validator"
+      ],
+      "tags": [
+        "developer",
+        "json-prettifier-validator",
+        "utility",
+        "client-side",
+        "offline-first",
+        "wasm"
+      ]
+    },
+    {
+      "identifier": "urn:air:utilify.co.in:tools:yaml-to-json-converter",
+      "displayName": "YAML to JSON Converter",
+      "type": "text/html",
+      "url": "https://utilify.co.in/tools/yaml-to-json-converter/",
+      "description": "Convert YAML configuration files to JSON and back instantly, client-side. No uploads, no server processing — supports nested structures.",
+      "representativeQueries": [
+        "yaml to json converter",
+        "json to yaml online",
+        "convert yaml to json",
+        "yaml parser"
+      ],
+      "tags": [
+        "developer",
+        "yaml-to-json-converter",
+        "utility",
+        "client-side",
+        "offline-first",
+        "wasm"
+      ]
+    },
+    {
+      "identifier": "urn:air:utilify.co.in:tools:jwt-debugger-decoder-encoder",
+      "displayName": "JWT Decoder & Inspector",
+      "type": "text/html",
+      "url": "https://utilify.co.in/tools/jwt-debugger-decoder-encoder/",
+      "description": "Decode and inspect JWT token headers, payload claims, expiry, and signature algorithms online free. Safe and 100% offline in your browser.",
+      "representativeQueries": [
+        "jwt decoder online",
+        "jwt debugger free",
+        "decode json web token",
+        "inspect jwt claims"
+      ],
+      "tags": [
+        "developer",
+        "jwt-debugger-decoder-encoder",
+        "utility",
+        "client-side",
+        "offline-first",
+        "wasm"
+      ]
+    },
+    {
+      "identifier": "urn:air:utilify.co.in:tools:base64-encoder-decoder",
+      "displayName": "Base64 Encoder & Decoder",
+      "type": "text/html",
+      "url": "https://utilify.co.in/tools/base64-encoder-decoder/",
+      "description": "Encode text and files to Base64 format or decode Base64 data blocks to UTF-8 characters online free. 100% private in browser memory.",
+      "representativeQueries": [
+        "base64 encoder online",
+        "base64 decoder free",
+        "convert string to base64",
+        "decode base64 text"
+      ],
+      "tags": [
+        "developer",
+        "base64-encoder-decoder",
+        "utility",
+        "client-side",
+        "offline-first",
+        "wasm"
+      ]
+    },
+    {
+      "identifier": "urn:air:utilify.co.in:tools:url-encoder-decoder",
+      "displayName": "URL Encoder & Decoder",
+      "type": "text/html",
+      "url": "https://utilify.co.in/tools/url-encoder-decoder/",
+      "description": "Encode or decode URLs and query string parameters online free. Compliant with RFC 3986 percent-encoding standards for web developers.",
+      "representativeQueries": [
+        "url encoder online",
+        "url decoder tool",
+        "percent encode url",
+        "decode uri component"
+      ],
+      "tags": [
+        "developer",
+        "url-encoder-decoder",
+        "utility",
+        "client-side",
+        "offline-first",
+        "wasm"
+      ]
+    },
+    {
+      "identifier": "urn:air:utilify.co.in:tools:cryptographic-hash-generator",
+      "displayName": "Hash Generator",
+      "type": "text/html",
+      "url": "https://utilify.co.in/tools/cryptographic-hash-generator/",
+      "description": "Generate MD5, SHA-1, SHA-256, and SHA-512 cryptographic checksum hashes online free using native browser Web Crypto API digest interfaces.",
+      "representativeQueries": [
+        "sha256 hash generator",
+        "md5 generator online",
+        "sha512 checksum tool",
+        "cryptographic hash online"
+      ],
+      "tags": [
+        "developer",
+        "cryptographic-hash-generator",
+        "utility",
+        "client-side",
+        "offline-first",
+        "wasm"
+      ]
+    },
+    {
+      "identifier": "urn:air:utilify.co.in:tools:text-diff-checker-comparison",
+      "displayName": "Text Diff Checker",
+      "type": "text/html",
+      "url": "https://utilify.co.in/tools/text-diff-checker-comparison/",
+      "description": "Compare two text snippets or source code files side-by-side online free. Highlight character, word, and line additions and deletion differences.",
+      "representativeQueries": [
+        "text diff checker",
+        "compare two texts online",
+        "code diff comparison",
+        "diff viewer free"
+      ],
+      "tags": [
+        "developer",
+        "text-diff-checker-comparison",
+        "utility",
+        "client-side",
+        "offline-first",
+        "wasm"
+      ]
+    },
+    {
+      "identifier": "urn:air:utilify.co.in:tools:dockerfile-generator-builder",
+      "displayName": "Dockerfile Generator",
+      "type": "text/html",
+      "url": "https://utilify.co.in/tools/dockerfile-generator-builder/",
+      "description": "Generate optimized, production-ready multi-stage Dockerfiles for Node.js, Python, Go, Java, PHP, and Nginx with best-practice layer caching.",
+      "representativeQueries": [
+        "dockerfile generator",
+        "build dockerfile online",
+        "docker container config builder",
+        "dockerfile template"
+      ],
+      "tags": [
+        "developer",
+        "dockerfile-generator-builder",
+        "utility",
+        "client-side",
+        "offline-first",
+        "wasm"
+      ]
+    },
+    {
+      "identifier": "urn:air:utilify.co.in:tools:docker-compose-generator-builder",
+      "displayName": "Docker Compose Builder",
+      "type": "text/html",
+      "url": "https://utilify.co.in/tools/docker-compose-generator-builder/",
+      "description": "Generate docker-compose.yml with Node.js, PostgreSQL, MySQL, Redis, MongoDB, and Nginx services in one click — fully client-side.",
+      "representativeQueries": [
+        "docker compose generator",
+        "docker compose builder",
+        "generate docker-compose.yml",
+        "docker compose template"
+      ],
+      "tags": [
+        "developer",
+        "docker-compose-generator-builder",
+        "utility",
+        "client-side",
+        "offline-first",
+        "wasm"
+      ]
+    },
+    {
+      "identifier": "urn:air:utilify.co.in:tools:github-actions-workflow-generator",
+      "displayName": "GitHub Actions Generator",
+      "type": "text/html",
+      "url": "https://utilify.co.in/tools/github-actions-workflow-generator/",
+      "description": "Generate production-ready GitHub Actions CI/CD pipeline YAML files for Node.js, Python, Go, Java, and Docker deployments.",
+      "representativeQueries": [
+        "github actions generator",
+        "ci cd workflow builder",
+        "github workflow yaml creator",
+        "actions template"
+      ],
+      "tags": [
+        "developer",
+        "github-actions-workflow-generator",
+        "utility",
+        "client-side",
+        "offline-first",
+        "wasm"
+      ]
+    },
+    {
+      "identifier": "urn:air:utilify.co.in:tools:nginx-config-generator-builder",
+      "displayName": "Nginx Config Generator",
+      "type": "text/html",
+      "url": "https://utilify.co.in/tools/nginx-config-generator-builder/",
+      "description": "Generate production-ready Nginx server block configurations for static sites, reverse proxies, HTTPS with SSL certificates, and SPAs.",
+      "representativeQueries": [
+        "nginx config generator",
+        "nginx reverse proxy builder",
+        "nginx configuration generator",
+        "nginx conf template"
+      ],
+      "tags": [
+        "developer",
+        "nginx-config-generator-builder",
+        "utility",
+        "client-side",
+        "offline-first",
+        "wasm"
+      ]
+    },
+    {
+      "identifier": "urn:air:utilify.co.in:tools:aws-iam-policy-generator-builder",
+      "displayName": "AWS IAM Policy Generator",
+      "type": "text/html",
+      "url": "https://utilify.co.in/tools/aws-iam-policy-generator-builder/",
+      "description": "Generate valid AWS IAM JSON policy documents for S3, EC2, Lambda, DynamoDB, CloudWatch, SNS, and SQS with read/write/full access.",
+      "representativeQueries": [
+        "aws iam policy generator",
+        "iam policy builder",
+        "s3 bucket policy generator",
+        "aws json policy creator"
+      ],
+      "tags": [
+        "developer",
+        "aws-iam-policy-generator-builder",
+        "utility",
+        "client-side",
+        "offline-first",
+        "wasm"
+      ]
+    },
+    {
+      "identifier": "urn:air:utilify.co.in:tools:crontab-schedule-generator-helper",
+      "displayName": "Cron Schedule Generator & Visual Crontab Builder",
+      "type": "text/html",
+      "url": "https://utilify.co.in/tools/crontab-schedule-generator-helper/",
+      "description": "Build and explain cron schedule expressions visually for Linux crontab, GitHub Actions, AWS CloudWatch, Kubernetes CronJobs, and node-cron.",
+      "representativeQueries": [
+        "crontab generator",
+        "cron expression generator",
+        "cron schedule builder",
+        "cron syntax translator"
+      ],
+      "tags": [
+        "developer",
+        "crontab-schedule-generator-helper",
+        "utility",
+        "client-side",
+        "offline-first",
+        "wasm"
+      ]
+    },
+    {
+      "identifier": "urn:air:utilify.co.in:tools:linux-command-helper-reference",
+      "displayName": "Linux Command Builder",
+      "type": "text/html",
+      "url": "https://utilify.co.in/tools/linux-command-helper-reference/",
+      "description": "Build common Linux and Bash commands visually with options and syntax help — find, grep, tar, chmod, curl, rsync, ssh, scp, ps, and du.",
+      "representativeQueries": [
+        "linux command cheat sheet",
+        "linux bash reference",
+        "ubuntu commands list",
+        "linux terminal helper"
+      ],
+      "tags": [
+        "developer",
+        "linux-command-helper-reference",
+        "utility",
+        "client-side",
+        "offline-first",
+        "wasm"
+      ]
+    },
+    {
+      "identifier": "urn:air:utilify.co.in:tools:color-converter-hex-rgb-hsl",
+      "displayName": "HEX to RGB to HSL Color Converter",
+      "type": "text/html",
+      "url": "https://utilify.co.in/tools/color-converter-hex-rgb-hsl/",
+      "description": "Convert color codes between HEX, RGB, HSL, and CMYK formats online free with live preview, alpha opacity, and one-click copy buttons.",
+      "representativeQueries": [
+        "hex to rgb converter",
+        "color code converter",
+        "rgb to hsl converter",
+        "color palette picker"
+      ],
+      "tags": [
+        "css",
+        "color-converter-hex-rgb-hsl",
+        "utility",
+        "client-side",
+        "offline-first",
+        "wasm"
+      ]
+    },
+    {
+      "identifier": "urn:air:utilify.co.in:tools:css-box-shadow-generator-builder",
+      "displayName": "CSS Box Shadow Generator",
+      "type": "text/html",
+      "url": "https://utilify.co.in/tools/css-box-shadow-generator-builder/",
+      "description": "Visually design CSS box shadows with real-time live preview. Control horizontal offset, vertical offset, blur, spread, color, and opacity.",
+      "representativeQueries": [
+        "css box shadow generator",
+        "smooth shadow generator",
+        "box shadow builder",
+        "css shadow effect"
+      ],
+      "tags": [
+        "css",
+        "css-box-shadow-generator-builder",
+        "utility",
+        "client-side",
+        "offline-first",
+        "wasm"
+      ]
+    },
+    {
+      "identifier": "urn:air:utilify.co.in:tools:css-gradient-background-generator",
+      "displayName": "CSS Gradient Generator",
+      "type": "text/html",
+      "url": "https://utilify.co.in/tools/css-gradient-background-generator/",
+      "description": "Generate beautiful linear and radial CSS gradients with a live preview, angle controls, color pickers, and one-click CSS copy.",
+      "representativeQueries": [
+        "css gradient generator",
+        "linear gradient builder",
+        "radial gradient creator",
+        "css background gradient"
+      ],
+      "tags": [
+        "css",
+        "css-gradient-background-generator",
+        "utility",
+        "client-side",
+        "offline-first",
+        "wasm"
       ]
     },
     {
       "identifier": "urn:air:utilify.co.in:tools:caesar-rot13-vigenere-cipher",
-      "displayName": "AES & Classical Cipher Tool",
+      "displayName": "AES Text Encrypter & Decrypter",
       "type": "text/html",
       "url": "https://utilify.co.in/tools/caesar-rot13-vigenere-cipher/",
-      "description": "Encrypt and decrypt text messages with AES-GCM, Caesar shift, ROT13, and Vigenère ciphers locally.",
+      "description": "Locally encrypt and decrypt text messages using industry-standard Advanced Encryption Standard (AES-GCM/CBC) directly inside your browser memory.",
       "representativeQueries": [
         "caesar cipher online",
         "rot13 decoder",
@@ -1190,15 +1299,16 @@
         "caesar-rot13-vigenere-cipher",
         "utility",
         "client-side",
-        "offline-first"
+        "offline-first",
+        "wasm"
       ]
     },
     {
       "identifier": "urn:air:utilify.co.in:tools:password-strength-inspector-analyzer",
-      "displayName": "Password Strength Inspector",
+      "displayName": "Password Strength & Entropy Inspector",
       "type": "text/html",
       "url": "https://utilify.co.in/tools/password-strength-inspector-analyzer/",
-      "description": "Analyze password security, Shannon entropy, crack time estimations, and common dictionary vulnerabilities.",
+      "description": "Analyze password complexity, calculate Shannon entropy bits, check against dictionary patterns, and estimate brute-force crack times securely.",
       "representativeQueries": [
         "password strength checker",
         "test password security",
@@ -1210,15 +1320,16 @@
         "password-strength-inspector-analyzer",
         "utility",
         "client-side",
-        "offline-first"
+        "offline-first",
+        "wasm"
       ]
     },
     {
       "identifier": "urn:air:utilify.co.in:tools:jpg-to-pdf",
-      "displayName": "JPG to PDF Converter Free",
+      "displayName": "JPG to PDF Converter Free – Convert Images to PDF in Seconds",
       "type": "text/html",
       "url": "https://utilify.co.in/tools/jpg-to-pdf/",
-      "description": "Convert JPG and PNG images into clean PDF documents in seconds client-side with zero uploads.",
+      "description": "Convert JPG to PDF online 100% free with no file limits. Combine multiple JPG, PNG, and photos into a clean PDF document in seconds. 100% private in browser memory.",
       "representativeQueries": [
         "jpg to pdf",
         "convert jpg to pdf",
@@ -1230,15 +1341,16 @@
         "jpg-to-pdf",
         "utility",
         "client-side",
-        "offline-first"
+        "offline-first",
+        "wasm"
       ]
     },
     {
       "identifier": "urn:air:utilify.co.in:tools:pdf-to-jpg",
-      "displayName": "PDF to JPG Converter Free",
+      "displayName": "PDF to JPG Converter Free – Extract High Quality JPGs Online",
       "type": "text/html",
       "url": "https://utilify.co.in/tools/pdf-to-jpg/",
-      "description": "Extract high-resolution JPG images from each page of your PDF document directly inside your browser memory.",
+      "description": "Convert PDF to JPG online 100% free. Extract crystal-clear JPG and PNG images from each page of your PDF document directly inside your browser memory.",
       "representativeQueries": [
         "pdf to jpg",
         "convert pdf to jpg",
@@ -1250,15 +1362,16 @@
         "pdf-to-jpg",
         "utility",
         "client-side",
-        "offline-first"
+        "offline-first",
+        "wasm"
       ]
     },
     {
       "identifier": "urn:air:utilify.co.in:tools:pdf-to-text",
-      "displayName": "PDF to Text Converter Free",
+      "displayName": "PDF to Text Converter Free – Extract Text from PDF Online",
       "type": "text/html",
       "url": "https://utilify.co.in/tools/pdf-to-text/",
-      "description": "Extract text from PDF documents online 100% free with no sign-up. Fast in-browser text extraction with zero server uploads.",
+      "description": "Extract text from PDF documents online 100% free with no sign-up. Fast in-browser text extraction from all or selected pages. Zero server uploads.",
       "representativeQueries": [
         "pdf to text",
         "extract text from pdf",
@@ -1270,15 +1383,16 @@
         "pdf-to-text",
         "utility",
         "client-side",
-        "offline-first"
+        "offline-first",
+        "wasm"
       ]
     },
     {
       "identifier": "urn:air:utilify.co.in:tools:add-page-numbers-to-pdf",
-      "displayName": "Add Page Numbers to PDF",
+      "displayName": "Add Page Numbers to PDF Free – Number PDF Pages Online",
       "type": "text/html",
       "url": "https://utilify.co.in/tools/add-page-numbers-to-pdf/",
-      "description": "Add page numbers to PDF files online 100% free with custom position, format (Page X of Y), and font size in browser RAM.",
+      "description": "Add page numbers to PDF files online 100% free. Choose position, numbering format (Page X of Y), starting page, and font size in browser RAM.",
       "representativeQueries": [
         "add page numbers to pdf",
         "number pdf pages",
@@ -1290,15 +1404,16 @@
         "add-page-numbers-to-pdf",
         "utility",
         "client-side",
-        "offline-first"
+        "offline-first",
+        "wasm"
       ]
     },
     {
       "identifier": "urn:air:utilify.co.in:tools:watermark-pdf",
-      "displayName": "Watermark PDF Online Free",
+      "displayName": "Watermark PDF Online Free – Add Watermark to PDF Documents",
       "type": "text/html",
       "url": "https://utilify.co.in/tools/watermark-pdf/",
-      "description": "Add watermark to PDF documents online 100% free with custom diagonal or horizontal text, opacity, and color in browser RAM.",
+      "description": "Add watermark to PDF files online 100% free. Stamp text or logos diagonally or horizontally with custom opacity, color, and font size in browser RAM.",
       "representativeQueries": [
         "watermark pdf",
         "add watermark to pdf",
@@ -1310,15 +1425,16 @@
         "watermark-pdf",
         "utility",
         "client-side",
-        "offline-first"
+        "offline-first",
+        "wasm"
       ]
     },
     {
       "identifier": "urn:air:utilify.co.in:tools:text-to-pdf",
-      "displayName": "Text to PDF Converter Free",
+      "displayName": "Text to PDF Converter Free – Convert Notes & Text to PDF",
       "type": "text/html",
       "url": "https://utilify.co.in/tools/text-to-pdf/",
-      "description": "Convert plain text, notes, and code into formatted PDF documents online 100% free with instant in-browser generation.",
+      "description": "Convert plain text and notes to PDF documents online 100% free. Customize font, margin, and page size with instant in-browser export.",
       "representativeQueries": [
         "text to pdf",
         "convert text to pdf",
@@ -1330,15 +1446,16 @@
         "text-to-pdf",
         "utility",
         "client-side",
-        "offline-first"
+        "offline-first",
+        "wasm"
       ]
     },
     {
       "identifier": "urn:air:utilify.co.in:tools:youtube-thumbnail-downloader",
-      "displayName": "YouTube Thumbnail Downloader Free",
+      "displayName": "YouTube Thumbnail Downloader Free – Download 4K & HD Thumbnails",
       "type": "text/html",
       "url": "https://utilify.co.in/tools/youtube-thumbnail-downloader/",
-      "description": "Extract and download official original YouTube video and Shorts thumbnails in 4K, 1080p Full HD, and 720p with 1-click download.",
+      "description": "Download high-resolution YouTube video thumbnails in 4K, 1080p Full HD, 720p, and SD. Supports standard videos and Shorts. 1-click download with zero ads.",
       "representativeQueries": [
         "youtube thumbnail downloader",
         "download youtube thumbnail",
@@ -1351,15 +1468,16 @@
         "youtube-thumbnail-downloader",
         "utility",
         "client-side",
-        "offline-first"
+        "offline-first",
+        "wasm"
       ]
     },
     {
       "identifier": "urn:air:utilify.co.in:tools:instagram-font-generator",
-      "displayName": "Instagram Font Generator Free",
+      "displayName": "Instagram Font Generator Free – Fancy Fonts for Bio, Captions & Reels",
       "type": "text/html",
       "url": "https://utilify.co.in/tools/instagram-font-generator/",
-      "description": "Generate 35+ stylish aesthetic, cursive, bold, and gothic Unicode fonts for your Instagram Bio, reels, and captions with 1-click copy.",
+      "description": "Generate 35+ stylish fancy fonts for Instagram bio, reels, captions, and stories. Instant 1-click copy with bold, cursive, gothic, aesthetic, and symbol styles.",
       "representativeQueries": [
         "instagram fonts",
         "font generator for instagram",
@@ -1368,19 +1486,20 @@
         "aesthetic fonts instagram"
       ],
       "tags": [
-        "social",
+        "creator",
         "instagram-font-generator",
         "utility",
         "client-side",
-        "offline-first"
+        "offline-first",
+        "wasm"
       ]
     },
     {
       "identifier": "urn:air:utilify.co.in:tools:youtube-tag-extractor",
-      "displayName": "YouTube Tag Extractor Free",
+      "displayName": "YouTube Tag Extractor Free – Find & Copy Video Keywords Online",
       "type": "text/html",
       "url": "https://utilify.co.in/tools/youtube-tag-extractor/",
-      "description": "Discover and copy hidden SEO tags, keywords, and metadata from public YouTube videos for YouTube Studio.",
+      "description": "Extract YouTube video tags, keywords, and metadata online for free. Copy comma-separated tags for YouTube Studio with character counter and SEO analysis.",
       "representativeQueries": [
         "youtube tag extractor",
         "extract youtube tags",
@@ -1389,11 +1508,180 @@
         "youtube keywords extractor"
       ],
       "tags": [
-        "seo",
+        "creator",
         "youtube-tag-extractor",
         "utility",
         "client-side",
-        "offline-first"
+        "offline-first",
+        "wasm"
+      ]
+    },
+    {
+      "identifier": "urn:air:utilify.co.in:tools:code-to-image-converter",
+      "displayName": "Code to Image Converter",
+      "type": "text/html",
+      "url": "https://utilify.co.in/tools/code-to-image-converter/",
+      "description": "Convert source code snippets into beautiful, shareable image graphics with macOS window controls, customizable gradients, themes, and high-res PNG export.",
+      "representativeQueries": [
+        "code to image converter",
+        "carbon code to image",
+        "create image from code",
+        "source code screenshot generator"
+      ],
+      "tags": [
+        "developer",
+        "code-to-image-converter",
+        "utility",
+        "client-side",
+        "offline-first",
+        "wasm"
+      ]
+    },
+    {
+      "identifier": "urn:air:utilify.co.in:tools:tweet-to-image-converter",
+      "displayName": "Tweet to Image Converter",
+      "type": "text/html",
+      "url": "https://utilify.co.in/tools/tweet-to-image-converter/",
+      "description": "Generate realistic, high-resolution Twitter / X post mockups with custom avatar, verified badge, retweets, and likes. Export as crisp PNG.",
+      "representativeQueries": [
+        "tweet to image converter",
+        "fake tweet generator",
+        "twitter post mockup maker",
+        "tweet screenshot generator"
+      ],
+      "tags": [
+        "creator",
+        "tweet-to-image-converter",
+        "utility",
+        "client-side",
+        "offline-first",
+        "wasm"
+      ]
+    },
+    {
+      "identifier": "urn:air:utilify.co.in:tools:bionic-reading-converter",
+      "displayName": "Bionic Reading Converter",
+      "type": "text/html",
+      "url": "https://utilify.co.in/tools/bionic-reading-converter/",
+      "description": "Convert plain text into Bionic Reading format by bolding fixation points of words to guide your eyes and dramatically increase comprehension speed.",
+      "representativeQueries": [
+        "bionic reading converter",
+        "speed reading text converter",
+        "bold first letters speed read",
+        "fast reading text generator"
+      ],
+      "tags": [
+        "text",
+        "bionic-reading-converter",
+        "utility",
+        "client-side",
+        "offline-first",
+        "wasm"
+      ]
+    },
+    {
+      "identifier": "urn:air:utilify.co.in:tools:css-glassmorphism-generator",
+      "displayName": "CSS Glassmorphism Generator",
+      "type": "text/html",
+      "url": "https://utilify.co.in/tools/css-glassmorphism-generator/",
+      "description": "Design modern frosted glass UI cards with real-time blur, transparency, border, and specular highlight controls. Copy production-ready CSS with 1 click.",
+      "representativeQueries": [
+        "css glassmorphism generator",
+        "frosted glass css generator",
+        "backdrop filter blur css maker",
+        "glass effect generator"
+      ],
+      "tags": [
+        "css",
+        "css-glassmorphism-generator",
+        "utility",
+        "client-side",
+        "offline-first",
+        "wasm"
+      ]
+    },
+    {
+      "identifier": "urn:air:utilify.co.in:tools:make-pdf-look-scanned",
+      "displayName": "Make PDF Look Scanned",
+      "type": "text/html",
+      "url": "https://utilify.co.in/tools/make-pdf-look-scanned/",
+      "description": "Turn digital PDFs and images into authentic-looking physical scanned documents with simulated paper tilt, copier noise, grayscale jitter, and contrast.",
+      "representativeQueries": [
+        "make pdf look scanned",
+        "look scanned pdf generator",
+        "add scan effect to pdf",
+        "fake scanned document generator"
+      ],
+      "tags": [
+        "pdf",
+        "make-pdf-look-scanned",
+        "utility",
+        "client-side",
+        "offline-first",
+        "wasm"
+      ]
+    },
+    {
+      "identifier": "urn:air:utilify.co.in:tools:keyboard-tester",
+      "displayName": "Keyboard Tester Online",
+      "type": "text/html",
+      "url": "https://utilify.co.in/tools/keyboard-tester/",
+      "description": "Test mechanical and laptop keyboard keys in real-time. Detect stuck keys, key chattering, N-key rollover, and key codes with instant visual feedback.",
+      "representativeQueries": [
+        "keyboard tester online",
+        "test keyboard keys",
+        "mechanical keyboard test",
+        "keyboard rollover tester"
+      ],
+      "tags": [
+        "developer",
+        "keyboard-tester",
+        "utility",
+        "client-side",
+        "offline-first",
+        "wasm"
+      ]
+    },
+    {
+      "identifier": "urn:air:utilify.co.in:tools:cps-test",
+      "displayName": "CPS Test (Clicks Per Second)",
+      "type": "text/html",
+      "url": "https://utilify.co.in/tools/cps-test/",
+      "description": "Measure your mouse clicking speed with 1s, 5s, and 10s tests. Track clicks per second, jitter clicking records, and earn skill rank badges.",
+      "representativeQueries": [
+        "cps test online",
+        "clicks per second test",
+        "mouse click speed test",
+        "jitter click test"
+      ],
+      "tags": [
+        "creator",
+        "cps-test",
+        "utility",
+        "client-side",
+        "offline-first",
+        "wasm"
+      ]
+    },
+    {
+      "identifier": "urn:air:utilify.co.in:tools:image-to-ascii-art",
+      "displayName": "Image to ASCII Art Converter",
+      "type": "text/html",
+      "url": "https://utilify.co.in/tools/image-to-ascii-art/",
+      "description": "Convert photos and logos into high-resolution ASCII character art. Customize character width, contrast, inverted mode, and copy or download text.",
+      "representativeQueries": [
+        "image to ascii art converter",
+        "picture to text art generator",
+        "photo to ascii converter",
+        "ascii art maker"
+      ],
+      "tags": [
+        "image",
+        "image-to-ascii-art",
+        "utility",
+        "client-side",
+        "offline-first",
+        "wasm"
       ]
     }
   ]

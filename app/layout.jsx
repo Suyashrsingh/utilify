@@ -87,6 +87,15 @@ export default function RootLayout({ children }) {
             __html: `(function(){try{var t=localStorage.getItem('utilify-theme')||'light';if(t==='dark'){document.documentElement.classList.add('dark-theme');}else{document.documentElement.classList.add('light-theme');}}catch(e){}})();`
           }}
         />
+
+        {/* High-Performance DNS Prefetch & Preconnect for Fast Loading & AdSense */}
+        <link rel="preconnect" href="https://pagead2.googlesyndication.com" crossOrigin="anonymous" />
+        <link rel="dns-prefetch" href="https://pagead2.googlesyndication.com" />
+        <link rel="dns-prefetch" href="https://googleads.g.doubleclick.net" />
+        <link rel="dns-prefetch" href="https://tpc.googlesyndication.com" />
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
+
         {/* Google AdSense */}
         <script
           async
