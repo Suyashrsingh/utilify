@@ -6,3 +6,8 @@ dist/
 .gemini/
 service-account.json
 scratch/
+
+# wrangler
+.wrangler/
+.dev.vars*
+
