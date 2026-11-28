@@ -43,7 +43,7 @@ export default function PrivacyPage() {
           {/* Section 1 */}
           <div className="glass-card" style={{ padding: '1.75rem', borderRadius: '16px', borderLeft: '4px solid #10b981', marginBottom: '2.5rem' }}>
             <h2 style={{ fontSize: '1.35rem', fontWeight: 800, margin: '0 0 0.75rem 0', color: 'var(--text-color)', letterSpacing: '-0.02em' }}>
-              🔒 1. Groundbreaking Client-Side Sandboxing (Zero Server Uploads)
+              1. Groundbreaking Client-Side Sandboxing (Zero Server Uploads)
             </h2>
             <p style={{ color: 'var(--text-muted)', fontSize: '0.95rem', margin: '0 0 1rem 0' }}>
               Unlike conventional web utility platforms that upload your files, confidential documents, and sensitive payloads to remote cloud servers (such as AWS, Google Cloud, or Microsoft Azure), <strong>Utilify executes all utilities 100% locally inside your web browser&apos;s memory (RAM)</strong> using WebAssembly, HTML5 Canvas, and the W3C Web Cryptography API.
@@ -57,7 +57,7 @@ export default function PrivacyPage() {
 
           {/* Section 2 */}
           <h2 style={{ fontSize: '1.35rem', fontWeight: 800, marginTop: '2.5rem', marginBottom: '0.85rem', letterSpacing: '-0.02em' }}>
-            📢 2. Google AdSense &amp; Third-Party Advertising Partners
+            2. Google AdSense &amp; Third-Party Advertising Partners
           </h2>
           <p style={{ color: 'var(--text-muted)', fontSize: '0.95rem', marginBottom: '1rem' }}>
             To keep our suite of 70+ developer and creator utilities completely free forever without paywalls, subscriptions, or feature locks, Utilify partners with third-party advertising vendors, predominantly <strong>Google AdSense</strong> (Publisher ID: <code>ca-pub-7303951708201651</code>).
@@ -67,13 +67,13 @@ export default function PrivacyPage() {
           </p>
           <div className="glass-card" style={{ padding: '1.25rem', borderRadius: '12px', marginBottom: '2rem' }}>
             <p style={{ margin: 0, fontSize: '0.92rem', color: 'var(--text-color)', fontWeight: 600 }}>
-              🛡️ Pure Isolation Guarantee: Utilify has zero access to or control over third-party cookies. Furthermore, our client-side tools NEVER transmit document content, uploaded photos, or text inputs to Google AdSense or any external ad partner.
+              Pure Isolation Guarantee: Utilify has zero access to or control over third-party cookies. Furthermore, our client-side tools NEVER transmit document content, uploaded photos, or text inputs to Google AdSense or any external ad partner.
             </p>
           </div>
 
           {/* Section 3 */}
           <h2 style={{ fontSize: '1.35rem', fontWeight: 800, marginTop: '2.5rem', marginBottom: '0.85rem', letterSpacing: '-0.02em' }}>
-            🍪 3. The Google DoubleClick DART Cookie &amp; Opt-Out
+            3. The Google DoubleClick DART Cookie &amp; Opt-Out
           </h2>
           <p style={{ color: 'var(--text-muted)', fontSize: '0.95rem', marginBottom: '1rem' }}>
             Google is one of our third-party advertising partners. Google uses cookies, specifically the <strong>DoubleClick DART cookie</strong>, to serve ads to our site visitors based on their visit to <a href="https://utilify.co.in/">https://utilify.co.in/</a> and other sites on the internet.
@@ -90,7 +90,7 @@ export default function PrivacyPage() {
 
           {/* Section 4 */}
           <h2 style={{ fontSize: '1.35rem', fontWeight: 800, marginTop: '2.5rem', marginBottom: '0.85rem', letterSpacing: '-0.02em' }}>
-            💾 4. Minimal LocalStorage Usage &amp; Cookie Audit
+            4. Minimal LocalStorage Usage &amp; Cookie Audit
           </h2>
           <p style={{ color: 'var(--text-muted)', fontSize: '0.95rem', marginBottom: '1rem' }}>
             Utilify uses minimal browser storage mechanisms solely to deliver core user preferences:
@@ -108,7 +108,7 @@ export default function PrivacyPage() {
 
           {/* Section 5 */}
           <h2 style={{ fontSize: '1.35rem', fontWeight: 800, marginTop: '2.5rem', marginBottom: '0.85rem', letterSpacing: '-0.02em' }}>
-            🌐 5. Server Log Files &amp; Edge Network Infrastructure
+            5. Server Log Files &amp; Edge Network Infrastructure
           </h2>
           <p style={{ color: 'var(--text-muted)', fontSize: '0.95rem', marginBottom: '2rem' }}>
             Utilify follows industry-standard server logging procedures provided by our edge CDN hosting provider (Cloudflare). Information collected by CDN log files includes IP addresses, browser types, Internet Service Providers (ISP), date/time stamps, referring/exit pages, and routing telemetry. This data is strictly aggregated and never linked to personally identifiable information. It is utilized exclusively for DDoS mitigation, edge caching routing, and uptime monitoring.
@@ -116,7 +116,7 @@ export default function PrivacyPage() {
 
           {/* Section 6 */}
           <h2 style={{ fontSize: '1.35rem', fontWeight: 800, marginTop: '2.5rem', marginBottom: '0.85rem', letterSpacing: '-0.02em' }}>
-            🇪🇺 6. GDPR Data Protection Rights (European Users)
+            6. GDPR Data Protection Rights (European Users)
           </h2>
           <p style={{ color: 'var(--text-muted)', fontSize: '0.95rem', marginBottom: '1rem' }}>
             Under the European Union General Data Protection Regulation (GDPR), every user is entitled to specific fundamental data rights. Because Utilify operates on a zero-knowledge, client-side basis, we do not store your files or personally identifying data. Nevertheless, we uphold all GDPR entitlements:
@@ -131,27 +131,27 @@ export default function PrivacyPage() {
 
           {/* Section 7 */}
           <h2 style={{ fontSize: '1.35rem', fontWeight: 800, marginTop: '2.5rem', marginBottom: '0.85rem', letterSpacing: '-0.02em' }}>
-            🇺🇸 7. CCPA Rights (California Consumer Privacy Act)
+            7. CCPA Rights (California Consumer Privacy Act)
           </h2>
           <p style={{ color: 'var(--text-muted)', fontSize: '0.95rem', marginBottom: '1rem' }}>
             Under the California Consumer Privacy Act (CCPA), California consumers have the right to request disclosures regarding collected data categories, request data deletion, and opt out of data sales.
           </p>
           <div className="glass-card" style={{ padding: '1.25rem', borderRadius: '12px', marginBottom: '2rem' }}>
             <p style={{ margin: 0, fontSize: '0.92rem', color: 'var(--text-color)', fontWeight: 600 }}>
-              🚫 Zero Commercial Sale Policy: Utilify does NOT sell personal data, browsing telemetry, or user files under any circumstances.
+              Zero Commercial Sale Policy: Utilify does NOT sell personal data, browsing telemetry, or user files under any circumstances.
             </p>
           </div>
 
           {/* Section 8 & 9 */}
           <h2 style={{ fontSize: '1.35rem', fontWeight: 800, marginTop: '2.5rem', marginBottom: '0.85rem', letterSpacing: '-0.02em' }}>
-            👶 8. Children&apos;s Online Privacy Protection (COPPA)
+            8. Children&apos;s Online Privacy Protection (COPPA)
           </h2>
           <p style={{ color: 'var(--text-muted)', fontSize: '0.95rem', marginBottom: '2rem' }}>
             Utilify does not knowingly collect any personally identifiable information from children under the age of 13. If you believe your child has submitted personal information on our platform, please contact us immediately at <a href="mailto:support@utilify.co.in" style={{ color: 'var(--primary-color)' }}>support@utilify.co.in</a> and we will promptly remove such records.
           </p>
 
           <h2 style={{ fontSize: '1.35rem', fontWeight: 800, marginTop: '2.5rem', marginBottom: '0.85rem', letterSpacing: '-0.02em' }}>
-            ✅ 9. Consent &amp; Inquiries
+            9. Consent &amp; Inquiries
           </h2>
           <p style={{ color: 'var(--text-muted)', fontSize: '0.95rem', marginBottom: 0 }}>
             By using our website, you hereby consent to our Privacy Policy and agree to its terms. If you have questions regarding this policy, reach out anytime at <a href="mailto:support@utilify.co.in" style={{ color: 'var(--primary-color)', fontWeight: 600 }}>support@utilify.co.in</a>.

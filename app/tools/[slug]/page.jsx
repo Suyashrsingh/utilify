@@ -290,20 +290,10 @@ export default async function ToolPage({ params }) {
         </p>
       </div>
 
-      {/* Elevated Clean Tool Workspace Container */}
-      <div
-        className="tool-workspace-glass"
-        style={{
-          background: 'var(--bg-card)',
-          border: '1px solid var(--border-color)',
-          borderRadius: '16px',
-          boxShadow: 'var(--card-shadow)',
-          padding: '2rem 1.5rem',
-          marginBottom: '3rem'
-        }}
-      >
+      {/* Clean Tool Workspace */}
+      <div className="tool-workspace-wrapper" style={{ marginBottom: '3.5rem', width: '100%' }}>
         <div
-          className="isolated-workspace-container"
+          className="isolated-workspace-container workspace"
           dangerouslySetInnerHTML={{ __html: rawPanel }}
         />
       </div>

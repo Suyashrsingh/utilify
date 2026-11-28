@@ -61,7 +61,9 @@ export default function ContactPage() {
         {/* Left Column: Contact & Team Information */}
         <div style={{ display: 'flex', flexDirection: 'column', gap: '1.25rem' }}>
           <div className="glass-card" style={{ padding: '1.75rem', borderRadius: '16px' }}>
-            <div style={{ fontSize: '1.85rem', marginBottom: '0.5rem' }}>📧</div>
+            <div style={{ width: '38px', height: '38px', borderRadius: '10px', background: 'rgba(79, 70, 229, 0.08)', color: 'var(--indigo)', display: 'flex', alignItems: 'center', justifyContent: 'center', marginBottom: '0.75rem' }}>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"></rect><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path></svg>
+            </div>
             <h3 style={{ fontSize: '1.18rem', fontWeight: 700, margin: '0 0 0.35rem 0', color: 'var(--text-color)' }}>
               Direct Email Support
             </h3>
@@ -77,7 +79,9 @@ export default function ContactPage() {
           </div>
 
           <div className="glass-card" style={{ padding: '1.75rem', borderRadius: '16px' }}>
-            <div style={{ fontSize: '1.85rem', marginBottom: '0.5rem' }}>🔒</div>
+            <div style={{ width: '38px', height: '38px', borderRadius: '10px', background: 'rgba(79, 70, 229, 0.08)', color: 'var(--indigo)', display: 'flex', alignItems: 'center', justifyContent: 'center', marginBottom: '0.75rem' }}>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
+            </div>
             <h3 style={{ fontSize: '1.18rem', fontWeight: 700, margin: '0 0 0.35rem 0', color: 'var(--text-color)' }}>
               Security &amp; Vulnerability Disclosures
             </h3>
@@ -87,7 +91,9 @@ export default function ContactPage() {
           </div>
 
           <div className="glass-card" style={{ padding: '1.75rem', borderRadius: '16px' }}>
-            <div style={{ fontSize: '1.85rem', marginBottom: '0.5rem' }}>🏢</div>
+            <div style={{ width: '38px', height: '38px', borderRadius: '10px', background: 'rgba(79, 70, 229, 0.08)', color: 'var(--indigo)', display: 'flex', alignItems: 'center', justifyContent: 'center', marginBottom: '0.75rem' }}>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+            </div>
             <h3 style={{ fontSize: '1.18rem', fontWeight: 700, margin: '0 0 0.35rem 0', color: 'var(--text-color)' }}>
               Development &amp; Core Maintainers
             </h3>
@@ -96,7 +102,7 @@ export default function ContactPage() {
               <strong>Suyash Singh</strong> — Co-Designer &amp; UI/UX Director
             </p>
             <div style={{ fontSize: '0.85rem', color: 'var(--text-muted)' }}>
-              📍 Maharashtra, India • Serving a global community of developers &amp; creators
+              Maharashtra, India • Serving a global community of developers &amp; creators
             </div>
           </div>
         </div>
@@ -176,7 +182,7 @@ export default function ContactPage() {
               className="primary-btn"
               style={{ marginTop: '0.5rem', padding: '0.9rem 1.75rem', fontSize: '1rem', fontWeight: 700, cursor: 'pointer', borderRadius: '10px' }}
             >
-              Send Message ✉️
+              Send Message
             </button>
             <div style={{ fontSize: '0.8rem', color: 'var(--text-muted)', textAlign: 'center' }}>
               We strictly respect your privacy. We never share your email with third parties.

@@ -167,9 +167,18 @@ export default function RootLayout({ children }) {
                   The all-in-one privacy-first client-side computing suite. Over 80+ professional tools executing 100% locally in browser memory with zero server uploads and zero data logging.
                 </p>
                 <div className="footer-badges" style={{ display: 'flex', flexWrap: 'wrap', gap: '0.5rem', marginTop: '1.25rem' }}>
-                  <span className="glass-pill" style={{ fontSize: '0.76rem', color: '#10b981' }}>🔒 In-Memory RAM</span>
-                  <span className="glass-pill" style={{ fontSize: '0.76rem', color: '#0ea5e9' }}>⚡ Zero Cloud Storage</span>
-                  <span className="glass-pill" style={{ fontSize: '0.76rem', color: '#a855f7' }}>🛡️ Wasm Accelerated</span>
+                  <span className="glass-pill" style={{ fontSize: '0.76rem', color: '#10b981', display: 'inline-flex', alignItems: 'center', gap: '0.35rem' }}>
+                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
+                    <span>In-Memory RAM</span>
+                  </span>
+                  <span className="glass-pill" style={{ fontSize: '0.76rem', color: '#0ea5e9', display: 'inline-flex', alignItems: 'center', gap: '0.35rem' }}>
+                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"></path></svg>
+                    <span>Zero Cloud Storage</span>
+                  </span>
+                  <span className="glass-pill" style={{ fontSize: '0.76rem', color: '#4f46e5', display: 'inline-flex', alignItems: 'center', gap: '0.35rem' }}>
+                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+                    <span>Wasm Accelerated</span>
+                  </span>
                 </div>
               </div>
 
@@ -258,7 +267,9 @@ export default function RootLayout({ children }) {
           }}
         >
           <div style={{ display: 'flex', alignItems: 'flex-start', gap: '0.85rem' }}>
-            <span style={{ fontSize: '1.6rem', lineHeight: 1 }} aria-hidden="true">🍪</span>
+            <span style={{ display: 'inline-flex', padding: '0.45rem', borderRadius: '8px', background: 'rgba(79, 70, 229, 0.08)', color: 'var(--indigo)' }} aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><circle cx="12" cy="12" r="10"></circle><path d="M12 2a14.5 14.5 0 0 0 0 20 10 10 0 1 0-10-10"></path><path d="M12 6a2 2 0 1 0 0 4 2 2 0 0 0 0-4"></path><path d="M16 14a2 2 0 1 0 0 4 2 2 0 0 0 0-4"></path></svg>
+            </span>
             <div style={{ flex: 1 }}>
               <h4 style={{ margin: '0 0 0.35rem 0', fontSize: '0.95rem', fontWeight: 700, color: 'var(--text-color)' }}>
                 Cookie &amp; Advertising Notice

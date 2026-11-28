@@ -36,7 +36,7 @@ export default function DisclaimerPage() {
           {/* Section 1 */}
           <div className="glass-card" style={{ padding: '1.75rem', borderRadius: '16px', marginBottom: '2.5rem' }}>
             <h2 style={{ fontSize: '1.35rem', fontWeight: 800, margin: '0 0 0.75rem 0', color: 'var(--text-color)', letterSpacing: '-0.02em' }}>
-              📊 1. Informational &amp; Technical Utility Disclaimer
+              1. Informational &amp; Technical Utility Disclaimer
             </h2>
             <p style={{ color: 'var(--text-muted)', fontSize: '0.95rem', margin: 0 }}>
               The computational formulas, converters, and algorithms hosted on <strong>Utilify</strong> (<a href="https://utilify.co.in/" style={{ color: 'var(--primary-color)' }}>https://utilify.co.in/</a>) are provided for general educational, productivity, and developer utility purposes only. While our engineering team rigorously tests each tool for algorithmic accuracy across major browsers, we make no express guarantees regarding absolute perfection or fitness for specific legal filings.
@@ -45,33 +45,33 @@ export default function DisclaimerPage() {
 
           {/* Section 2 */}
           <h2 style={{ fontSize: '1.35rem', fontWeight: 800, marginTop: '2.5rem', marginBottom: '0.85rem', letterSpacing: '-0.02em' }}>
-            💰 2. Financial, Tax &amp; Academic Calculators Disclaimer
+            2. Financial, Tax &amp; Academic Calculators Disclaimer
           </h2>
           <p style={{ color: 'var(--text-muted)', fontSize: '0.95rem', marginBottom: '1.5rem' }}>
             Financial utilities on Utilify—including the <strong>GST Tax Calculator</strong>, <strong>EMI Loan Calculator</strong>, <strong>Simple Loan Calculator</strong>, and <strong>CGPA Calculator</strong>—produce mathematical estimates based on user-supplied variables.
           </p>
           <div className="glass-card" style={{ padding: '1.25rem', borderRadius: '12px', borderLeft: '4px solid #f59e0b', marginBottom: '2.5rem' }}>
             <p style={{ margin: 0, fontSize: '0.92rem', color: 'var(--text-color)', fontWeight: 600 }}>
-              ⚠️ Not Certified Financial Advice: These calculators are intended as planning aids. They do not substitute for certified chartered accountancy, formal banking loan appraisals, or institutional academic transcripts.
+              Notice: Not Certified Financial Advice — These calculators are intended as planning aids. They do not substitute for certified chartered accountancy, formal banking loan appraisals, or institutional academic transcripts.
             </p>
           </div>
 
           {/* Section 3 */}
           <h2 style={{ fontSize: '1.35rem', fontWeight: 800, marginTop: '2.5rem', marginBottom: '0.85rem', letterSpacing: '-0.02em' }}>
-            🔐 3. Cryptographic Safety &amp; Zero-Knowledge Keys
+            3. Cryptographic Safety &amp; Zero-Knowledge Keys
           </h2>
           <p style={{ color: 'var(--text-muted)', fontSize: '0.95rem', marginBottom: '1.5rem' }}>
             Utilify offers client-side cryptographic functions including AES-GCM file encryption, SHA-256 / SHA-512 cryptographic hashing, and secure password generation powered by the browser&apos;s native W3C Web Cryptography API.
           </p>
           <div className="glass-card" style={{ padding: '1.25rem', borderRadius: '12px', borderLeft: '4px solid #ef4444', marginBottom: '2.5rem' }}>
             <p style={{ margin: 0, fontSize: '0.92rem', color: 'var(--text-color)', fontWeight: 600 }}>
-              🛑 Irreversible Encryption Notice: Because Utilify retains zero server logs or secret keys, <strong>we cannot recover lost passwords or decrypt lost files under any circumstances</strong>. Always store your decryption keys securely.
+              Important: Irreversible Encryption Notice — Because Utilify retains zero server logs or secret keys, <strong>we cannot recover lost passwords or decrypt lost files under any circumstances</strong>. Always store your decryption keys securely.
             </p>
           </div>
 
           {/* Section 4 */}
           <h2 style={{ fontSize: '1.35rem', fontWeight: 800, marginTop: '2.5rem', marginBottom: '0.85rem', letterSpacing: '-0.02em' }}>
-            📢 4. Google AdSense Advertising Transparency
+            4. Google AdSense Advertising Transparency
           </h2>
           <p style={{ color: 'var(--text-muted)', fontSize: '0.95rem', marginBottom: '2rem' }}>
             Utilify is funded through non-intrusive advertisements served by <strong>Google AdSense</strong>. Google uses cookies to display ads relevant to previous web visits. Utilify strictly adheres to Google Publisher Policies, AdSense Terms, and Search Essentials guidelines.
@@ -79,7 +79,7 @@ export default function DisclaimerPage() {
 
           {/* Section 5: Cookie Breakdown Table */}
           <h2 style={{ fontSize: '1.35rem', fontWeight: 800, marginTop: '2.5rem', marginBottom: '0.85rem', letterSpacing: '-0.02em' }}>
-            🍪 5. Comprehensive Cookie &amp; Storage Audit
+            5. Comprehensive Cookie &amp; Storage Audit
           </h2>
           <p style={{ color: 'var(--text-muted)', fontSize: '0.95rem', marginBottom: '1.5rem' }}>
             Below is a complete, transparent audit of all cookies and browser storage keys utilized across Utilify:

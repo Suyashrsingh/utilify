@@ -1,4 +1,4 @@
-document.addEventListener("DOMContentLoaded", () => {
+function initUtilifyApp() {
     // ================= DOM SELECTORS =================
     
     // Global Navigation & Views
@@ -537,6 +537,12 @@ document.addEventListener("DOMContentLoaded", () => {
             const urlSlug = cleanPath.replace(/^tools\//, "");
             const toolKey = urlToToolKey[urlSlug] || urlSlug;
             
+            // If on Next.js static tool page (/tools/[slug]/), the workspace is already rendered!
+            if (document.querySelector(".tool-landing-page")) {
+                ensureToolAssets(toolKey);
+                return;
+            }
+
             if (toolRoutes[toolKey]) {
                 navigateToView("tools", shouldScroll);
                 switchToolPanel(toolKey, shouldScroll);
@@ -1048,8 +1054,10 @@ document.addEventListener("DOMContentLoaded", () => {
     let linkedinExpanded = false; // expansion toggle state for LinkedIn mock see-more
 
     const updateSimulatorPreview = () => {
+        if (!simulatorBody || !socialPlatformSelect) return;
         const platform = socialPlatformSelect.value;
-        const text = socialInput.value || "Your mock post preview content will render here in real-time...";
+        if (!platform) return;
+        const text = socialInput?.value || "Your mock post preview content will render here in real-time...";
         simulatorBody.innerHTML = "";
 
         if (platform === "twitter-post") {
@@ -1183,28 +1191,34 @@ document.addEventListener("DOMContentLoaded", () => {
 
     // Limits & counters
     const updateCounters = () => {
-        const text = socialInput.value;
+        if (!socialInput || !socialPlatformSelect) return;
+        const text = socialInput.value || "";
         const charCount = text.length;
         const words = text.trim() === "" ? 0 : text.trim().split(/\s+/).length;
-        socialWordCount.textContent = `${words} word${words !== 1 ? 's' : ''}`;
+        if (socialWordCount) {
+            socialWordCount.textContent = `${words} word${words !== 1 ? 's' : ''}`;
+        }
 
         // Get config for selected platform
         const currentPlatform = socialPlatformSelect.value;
-        const config = platformConfigs[currentPlatform];
+        const config = platformConfigs && platformConfigs[currentPlatform];
+        if (!config) return;
 
-        activeLimitLbl.textContent = config.name;
-        activeLimitVal.textContent = `${charCount}/${config.limit}`;
+        if (activeLimitLbl) activeLimitLbl.textContent = config.name;
+        if (activeLimitVal) activeLimitVal.textContent = `${charCount}/${config.limit}`;
         
         const percentage = Math.min((charCount / config.limit) * 100, 100);
-        activeLimitBar.style.width = `${percentage}%`;
+        if (activeLimitBar) activeLimitBar.style.width = `${percentage}%`;
 
         // Warnings check
         const chip = document.getElementById("active-limit-chip");
-        chip.classList.remove("warning", "exceeded");
-        if (charCount > config.limit) {
-            chip.classList.add("exceeded");
-        } else if (charCount >= config.warnAt) {
-            chip.classList.add("warning");
+        if (chip && chip.classList) {
+            chip.classList.remove("warning", "exceeded");
+            if (charCount > config.limit) {
+                chip.classList.add("exceeded");
+            } else if (charCount >= config.warnAt) {
+                chip.classList.add("warning");
+            }
         }
 
         // Trigger simulator updates
@@ -8032,9 +8046,9 @@ ${withHealth ? `    healthcheck:
     }
 
     // ================= INITIALIZE ON LOAD =================
-    updateSocialPreviews();
-    updateCounters();
-    handleRouting(true);
+    try { updateSocialPreviews(); } catch (e) {}
+    try { updateCounters(); } catch (e) {}
+    try { handleRouting(true); } catch (e) {}
 
 
 // ==========================================
@@ -9930,4 +9944,12 @@ if (texttopdfGenerateBtn) {
         });
     }
 
-});
+}
+
+if (typeof document !== "undefined") {
+    if (document.readyState === "loading") {
+        document.addEventListener("DOMContentLoaded", initUtilifyApp);
+    } else {
+        initUtilifyApp();
+    }
+}

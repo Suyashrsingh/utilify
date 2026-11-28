@@ -43,7 +43,7 @@ export default function TermsPage() {
           {/* Section 1 */}
           <div className="glass-card" style={{ padding: '1.75rem', borderRadius: '16px', marginBottom: '2.5rem' }}>
             <h2 style={{ fontSize: '1.35rem', fontWeight: 800, margin: '0 0 0.75rem 0', color: 'var(--text-color)', letterSpacing: '-0.02em' }}>
-              ⚖️ 1. Intellectual Property &amp; Platform Ownership
+              1. Intellectual Property &amp; Platform Ownership
             </h2>
             <p style={{ color: 'var(--text-muted)', fontSize: '0.95rem', margin: '0 0 1rem 0' }}>
               Unless otherwise indicated, the Site, its proprietary client-side source code, algorithms, visual styles, brand emblems, and graphics are owned and operated by Lead Systems Architect <strong>Rushikesh Wagh</strong> and UI/UX Director <strong>Suyash Singh</strong>, protected under intellectual property and copyright laws.
@@ -55,7 +55,7 @@ export default function TermsPage() {
 
           {/* Section 2 */}
           <h2 style={{ fontSize: '1.35rem', fontWeight: 800, marginTop: '2.5rem', marginBottom: '0.85rem', letterSpacing: '-0.02em' }}>
-            🚀 2. Permitted Commercial &amp; Personal Use
+            2. Permitted Commercial &amp; Personal Use
           </h2>
           <p style={{ color: 'var(--text-muted)', fontSize: '0.95rem', marginBottom: '1rem' }}>
             Utilify is designed to empower professionals, creators, and students with free, barrier-free tools. You are explicitly permitted to:
@@ -68,7 +68,7 @@ export default function TermsPage() {
 
           {/* Section 3 */}
           <h2 style={{ fontSize: '1.35rem', fontWeight: 800, marginTop: '2.5rem', marginBottom: '0.85rem', letterSpacing: '-0.02em' }}>
-            🚫 3. Prohibited Activities
+            3. Prohibited Activities
           </h2>
           <p style={{ color: 'var(--text-muted)', fontSize: '0.95rem', marginBottom: '1rem' }}>
             You may not access or use Utilify for any unauthorized or harmful purpose. Prohibited activities include:
@@ -81,7 +81,7 @@ export default function TermsPage() {
 
           {/* Section 4 */}
           <h2 style={{ fontSize: '1.35rem', fontWeight: 800, marginTop: '2.5rem', marginBottom: '0.85rem', letterSpacing: '-0.02em' }}>
-            📢 4. Google AdSense &amp; Third-Party Services
+            4. Google AdSense &amp; Third-Party Services
           </h2>
           <p style={{ color: 'var(--text-muted)', fontSize: '0.95rem', marginBottom: '2rem' }}>
             The platform displays advertisements served by Google AdSense to fund server infrastructure, domain registration, and ongoing maintenance. We do not endorse any third-party products advertised, and transactions with advertisers are solely between you and the respective vendor.
@@ -89,7 +89,7 @@ export default function TermsPage() {
 
           {/* Section 5 */}
           <h2 style={{ fontSize: '1.35rem', fontWeight: 800, marginTop: '2.5rem', marginBottom: '0.85rem', letterSpacing: '-0.02em' }}>
-            ⚠️ 5. Disclaimer of Warranties
+            5. Disclaimer of Warranties
           </h2>
           <div className="glass-card" style={{ padding: '1.5rem', borderRadius: '14px', borderLeft: '4px solid #f59e0b', marginBottom: '2rem' }}>
             <p style={{ margin: 0, fontSize: '0.9rem', color: 'var(--text-muted)', lineHeight: 1.65 }}>
@@ -99,7 +99,7 @@ export default function TermsPage() {
 
           {/* Section 6 */}
           <h2 style={{ fontSize: '1.35rem', fontWeight: 800, marginTop: '2.5rem', marginBottom: '0.85rem', letterSpacing: '-0.02em' }}>
-            🛡️ 6. Limitation of Liability
+            6. Limitation of Liability
           </h2>
           <p style={{ color: 'var(--text-muted)', fontSize: '0.95rem', marginBottom: '2rem' }}>
             IN NO EVENT SHALL UTILIFY, ITS FOUNDER RUSHIKESH WAGH, CO-DESIGNER SUYASH SINGH, OR AFFILIATES BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, CONSEQUENTIAL, OR PUNITIVE DAMAGES ARISING FROM THE USE OF OR INABILITY TO USE THE SITE, INCLUDING LOSS OF DATA, DECRYPTION ISSUES, OR BUSINESS INTERRUPTION.
@@ -107,7 +107,7 @@ export default function TermsPage() {
 
           {/* Section 7 */}
           <h2 style={{ fontSize: '1.35rem', fontWeight: 800, marginTop: '2.5rem', marginBottom: '0.85rem', letterSpacing: '-0.02em' }}>
-            🏛️ 7. Governing Law &amp; Jurisdiction
+            7. Governing Law &amp; Jurisdiction
           </h2>
           <p style={{ color: 'var(--text-muted)', fontSize: '0.95rem', marginBottom: '2rem' }}>
             These Terms shall be governed by and construed in accordance with the laws of India, applicable within the State of Maharashtra, without regard to conflict of law principles. Any legal disputes shall be submitted exclusively to the competent courts of Pune, Maharashtra, India.

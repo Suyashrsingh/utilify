@@ -34,7 +34,7 @@ export default function AboutPage() {
       <article className="glass-panel" style={{ padding: '3rem 2.25rem', borderRadius: '20px' }}>
         <div className="blog-content" style={{ lineHeight: 1.7, color: 'var(--text-color)' }}>
           <h2 style={{ fontSize: '1.45rem', fontWeight: 800, marginBottom: '0.85rem', letterSpacing: '-0.02em' }}>
-            🌟 The Privacy Crisis in Web Utilities &amp; Our Origin
+            The Privacy Crisis in Web Utilities &amp; Our Origin
           </h2>
           <p style={{ color: 'var(--text-muted)', fontSize: '0.96rem', marginBottom: '1.5rem', lineHeight: 1.65 }}>
             Every single day, millions of creators, software engineers, and remote professionals use online tools to perform everyday tasks: convert an image to a PDF, sign an NDA contract, inspect a JSON payload, format text for social media, or generate a secure password. Tragically, the overwhelming majority of traditional web utilities operate on an antiquated and hazardous model: <strong>they force users to upload their confidential files to remote third-party cloud servers</strong>.
@@ -49,7 +49,7 @@ export default function AboutPage() {
           </div>
 
           <h3 style={{ fontSize: '1.35rem', fontWeight: 800, marginTop: '2.5rem', marginBottom: '1rem', letterSpacing: '-0.02em' }}>
-            ⚡ The Technical Architecture Behind Utilify
+            The Technical Architecture Behind Utilify
           </h3>
           <p style={{ color: 'var(--text-muted)', fontSize: '0.96rem', marginBottom: '1.5rem', lineHeight: 1.65 }}>
             Building high-performance client-side utilities capable of handling large binary files and complex computations without a backend server requires bleeding-edge web technologies:
@@ -82,11 +82,13 @@ export default function AboutPage() {
           </div>
 
           <h3 style={{ fontSize: '1.35rem', fontWeight: 800, marginTop: '2.5rem', marginBottom: '1.25rem', letterSpacing: '-0.02em' }}>
-            👥 Engineering &amp; Design Leadership
+            Engineering &amp; Design Leadership
           </h3>
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: '1.5rem', margin: '1.5rem 0 2.5rem' }}>
             <div className="glass-card" style={{ padding: '1.75rem', borderRadius: '16px' }}>
-              <div style={{ fontSize: '2.2rem', marginBottom: '0.65rem' }}>👨‍💻</div>
+              <div style={{ width: '40px', height: '40px', borderRadius: '10px', background: 'rgba(79, 70, 229, 0.08)', color: 'var(--indigo)', display: 'flex', alignItems: 'center', justifyContent: 'center', marginBottom: '0.85rem' }}>
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
+              </div>
               <h4 style={{ margin: '0 0 0.25rem 0', fontSize: '1.2rem', fontWeight: 700, color: 'var(--text-color)' }}>Rushikesh Wagh</h4>
               <div style={{ fontSize: '0.85rem', color: 'var(--indigo)', fontWeight: 700, marginBottom: '0.85rem' }}>Founder, Lead Systems Architect &amp; Software Engineer</div>
               <p style={{ fontSize: '0.9rem', color: 'var(--text-muted)', lineHeight: 1.6, margin: 0 }}>
@@ -94,17 +96,19 @@ export default function AboutPage() {
               </p>
             </div>
             <div className="glass-card" style={{ padding: '1.75rem', borderRadius: '16px' }}>
-              <div style={{ fontSize: '2.2rem', marginBottom: '0.65rem' }}>🎨</div>
+              <div style={{ width: '40px', height: '40px', borderRadius: '10px', background: 'rgba(79, 70, 229, 0.08)', color: 'var(--indigo)', display: 'flex', alignItems: 'center', justifyContent: 'center', marginBottom: '0.85rem' }}>
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><circle cx="13.5" cy="6.5" r=".5"></circle><circle cx="17.5" cy="10.5" r=".5"></circle><circle cx="8.5" cy="7.5" r=".5"></circle><circle cx="6.5" cy="12.5" r=".5"></circle><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.926 0 1.648-.746 1.648-1.688 0-.437-.18-.835-.437-1.125-.29-.289-.438-.652-.438-1.125a1.64 1.64 0 0 1 1.668-1.668h1.996c3.051 0 5.555-2.503 5.555-5.554C21.965 6.012 17.461 2 12 2z"></path></svg>
+              </div>
               <h4 style={{ margin: '0 0 0.25rem 0', fontSize: '1.2rem', fontWeight: 700, color: 'var(--text-color)' }}>Suyash Singh</h4>
               <div style={{ fontSize: '0.85rem', color: 'var(--indigo)', fontWeight: 700, marginBottom: '0.85rem' }}>Co-Designer &amp; UI/UX Director</div>
               <p style={{ fontSize: '0.9rem', color: 'var(--text-muted)', lineHeight: 1.6, margin: 0 }}>
-                Passionate about ergonomic interface design, design tokens, and digital accessibility. Suyash engineered Utilify&apos;s Executive dark-mode aesthetics, responsive typography scales, and WCAG 2.1 AA accessibility standards for effortless multi-device usage.
+                Passionate about ergonomic interface design, design tokens, and digital accessibility. Suyash engineered Utilify&apos;s clean aesthetics, responsive typography scales, and WCAG 2.1 AA accessibility standards for effortless multi-device usage.
               </p>
             </div>
           </div>
 
           <h3 style={{ fontSize: '1.35rem', fontWeight: 800, marginTop: '2.5rem', marginBottom: '1rem', letterSpacing: '-0.02em' }}>
-            🛡️ Editorial Standards &amp; Quality Verification
+            Editorial Standards &amp; Quality Verification
           </h3>
           <p style={{ color: 'var(--text-muted)', fontSize: '0.96rem', lineHeight: 1.65 }}>
             Every tool on Utilify is subject to strict mathematical verification and ongoing structural maintenance. Cryptographic tools are verified against official NIST test vectors; financial calculators are audited against statutory formulas; and all tools are tested across Chromium, Gecko, and WebKit browser engines.
