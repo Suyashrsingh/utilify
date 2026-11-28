@@ -1,6 +1,10 @@
 /* CSS Custom Properties & Core Themes - Clean 2-Color Palette */
-:root {
-    /* 2-Color Clean Palette: Primary Indigo + Neutral Slate */
+:root,
+html,
+body,
+html.light-theme,
+body.light-theme {
+    /* 2-Color Clean Palette: Primary Indigo (#4f46e5) + Neutral Slate */
     --primary-color: #4f46e5;
     --primary-hover: #4338ca;
     --primary-gradient: #4f46e5;
@@ -10,13 +14,27 @@
     --amber: #f59e0b;
     --rose: #ef4444;
     
+    /* Light Theme (Clean Crisp Soft Slate Canvas + Pure White Cards) */
+    --bg-dark: #f8fafc;
+    --bg-navbar: #ffffff;
+    --bg-sidebar: #ffffff;
+    --bg-card: #ffffff;
+    --text-color: #0f172a;
+    --text-muted: #64748b;
+    --border-color: #e2e8f0;
+    --border-hover: #4f46e5;
+    --bg-hover: #f1f5f9;
+    --card-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.05), 0 1px 2px -1px rgba(0, 0, 0, 0.05);
+    --card-shadow-hover: 0 10px 25px -5px rgba(79, 70, 229, 0.12), 0 6px 10px -6px rgba(0, 0, 0, 0.04);
+    
     /* Typography */
     --font-heading: 'Outfit', sans-serif;
     --font-body: 'Plus Jakarta Sans', sans-serif;
     --transition-smooth: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
-/* Dark Theme (Crisp Midnight Navy + Slate) */
+/* Dark Theme (Crisp Midnight Navy + Slate 900 Cards) */
+html.dark-theme,
 body.dark-theme {
     --bg-dark: #0b0f19;
     --bg-navbar: #0b0f19;
@@ -27,19 +45,8 @@ body.dark-theme {
     --border-color: #1e293b;
     --border-hover: #4f46e5;
     --bg-hover: #1f2937;
-}
-
-/* Light Theme (Clean Crisp White + Slate) */
-body.light-theme {
-    --bg-dark: #ffffff;
-    --bg-navbar: #ffffff;
-    --bg-sidebar: #f8fafc;
-    --bg-card: #ffffff;
-    --text-color: #0f172a;
-    --text-muted: #64748b;
-    --border-color: #e2e8f0;
-    --border-hover: #4f46e5;
-    --bg-hover: #f8fafc;
+    --card-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.4);
+    --card-shadow-hover: 0 10px 25px -5px rgba(79, 70, 229, 0.25);
 }
 
 /* Base Styles & Core Resets */
@@ -120,7 +127,7 @@ body.light-theme ::-webkit-scrollbar-thumb {
     background: rgba(255, 255, 255, 0.2);
 }
 
-/* Global Navigation Header */
+/* Global Navigation Header - Clean 2-Color SaaS Style */
 .global-navbar {
     position: sticky;
     top: 0;
@@ -128,91 +135,92 @@ body.light-theme ::-webkit-scrollbar-thumb {
     right: 0;
     min-height: 64px;
     background-color: var(--bg-navbar);
-    backdrop-filter: blur(16px);
-    -webkit-backdrop-filter: blur(16px);
     border-bottom: 1px solid var(--border-color);
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.03);
     z-index: 1000;
-    transition: background-color 0.3s ease;
+    transition: background-color 0.2s ease, border-color 0.2s ease;
 }
 
 .nav-container {
-    max-width: 1200px;
+    max-width: 1240px;
     margin: 0 auto;
-    padding: 0.85rem 1.5rem;
+    padding: 0 1.5rem;
     display: flex;
     align-items: center;
     justify-content: space-between;
     height: 64px;
 }
 
-.logo-area {
+.nav-brand-group {
     display: flex;
     align-items: center;
-    gap: 0.5rem;
-    cursor: pointer;
+    gap: 0.75rem;
 }
 
-.logo-icon {
-    font-size: 1.5rem;
-    animation: spark 3s infinite alternate ease-in-out;
-}
-
-@keyframes spark {
-    0% { transform: scale(1) rotate(0deg); }
-    100% { transform: scale(1.15) rotate(8deg); }
-}
-
-.logo-text {
-    font-family: var(--font-heading);
-    font-size: 1.45rem;
-    font-weight: 800;
-    letter-spacing: -0.02em;
-    background: var(--primary-gradient);
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
+.creator-badge {
+    font-size: 0.72rem;
+    font-weight: 600;
+    padding: 0.2rem 0.6rem;
+    border-radius: 9999px;
+    background: rgba(79, 70, 229, 0.08);
+    color: var(--indigo);
+    border: 1px solid rgba(79, 70, 229, 0.18);
+    display: inline-flex;
+    align-items: center;
 }
 
 /* Desktop Navigation Menu Links */
 .desktop-nav {
     display: flex;
     align-items: center;
-    gap: 1.75rem;
+    gap: 0.35rem;
 }
 
 .nav-link {
-    color: var(--text-muted);
-    font-family: var(--font-heading);
-    font-size: 0.95rem;
+    color: var(--text-color);
+    font-size: 0.9rem;
     font-weight: 600;
     text-decoration: none;
-    padding: 0.4rem 0.2rem;
-    position: relative;
-    transition: color 0.2s ease;
+    padding: 0.45rem 0.85rem;
+    border-radius: 8px;
+    transition: all 0.15s ease;
 }
 
 .nav-link:hover {
+    background: var(--bg-hover);
+    color: var(--indigo);
+}
+
+.nav-search-trigger {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.65rem;
+    padding: 0.45rem 0.85rem;
+    border-radius: 8px;
+    font-size: 0.84rem;
+    color: var(--text-muted);
+    background: var(--bg-hover);
+    border: 1px solid var(--border-color);
+    text-decoration: none;
+    cursor: pointer;
+    transition: all 0.15s ease;
+}
+
+.nav-search-trigger:hover {
+    border-color: var(--indigo);
     color: var(--text-color);
+    background: var(--bg-card);
 }
 
-.nav-link::after {
-    content: '';
-    position: absolute;
-    bottom: 0;
-    left: 0;
-    right: 0;
-    height: 2px;
-    background: var(--primary-gradient);
-    border-radius: 2px;
-    transform: scaleX(0);
-    transition: transform 0.25s ease;
-}
-
-.nav-link.active {
-    color: var(--text-color);
-}
-
-.nav-link.active::after {
-    transform: scaleX(1);
+.nav-search-trigger kbd {
+    font-size: 0.72rem;
+    padding: 0.15rem 0.45rem;
+    border-radius: 4px;
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    font-family: inherit;
+    color: var(--text-muted);
+    font-weight: 600;
 }
 
 /* Theme Toggle Actions */
@@ -3575,4 +3583,161 @@ textarea:focus-visible,
 .secondary-btn:hover {
     border-color: var(--indigo) !important;
     color: var(--indigo) !important;
+}
+
+/* ==========================================================================
+   EXECUTIVE 2-COLOR DESIGN SYSTEM: TOOL CARDS & CATEGORY TABS
+   ========================================================================== */
+
+/* Category Filter Tabs Bar */
+.categories-filter-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.55rem;
+    justify-content: center;
+    margin: 1.5rem 0 0 0;
+}
+
+.category-tab-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    padding: 0.45rem 0.95rem;
+    border-radius: 9999px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    cursor: pointer;
+    border: 1px solid var(--border-color);
+    background: var(--bg-card);
+    color: var(--text-color);
+    box-shadow: var(--card-shadow);
+    transition: all 0.15s ease;
+    user-select: none;
+}
+
+.category-tab-btn:hover {
+    border-color: var(--indigo);
+    color: var(--indigo);
+    background: var(--bg-hover);
+}
+
+.category-tab-btn.active {
+    background: var(--indigo) !important;
+    border-color: var(--indigo) !important;
+    color: #ffffff !important;
+    box-shadow: 0 4px 14px rgba(79, 70, 229, 0.28) !important;
+}
+
+.category-tab-btn .tab-count {
+    font-size: 0.72rem;
+    font-weight: 700;
+    padding: 0.1rem 0.5rem;
+    border-radius: 9999px;
+    background: var(--bg-hover);
+    border: 1px solid var(--border-color);
+    color: var(--text-muted);
+}
+
+.category-tab-btn.active .tab-count {
+    background: rgba(255, 255, 255, 0.25) !important;
+    border-color: transparent !important;
+    color: #ffffff !important;
+}
+
+/* Proper Solid Tool Cards (Visible 1px Solid Border + Crisp White Card) */
+.tool-card {
+    background: var(--bg-card) !important;
+    border: 1px solid var(--border-color) !important;
+    border-radius: 14px !important;
+    padding: 1.35rem !important;
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: space-between !important;
+    box-shadow: var(--card-shadow) !important;
+    transition: transform 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease !important;
+    position: relative !important;
+    text-decoration: none !important;
+}
+
+.tool-card:hover {
+    border-color: var(--indigo) !important;
+    box-shadow: var(--card-shadow-hover) !important;
+    transform: translateY(-2px) !important;
+}
+
+.tool-card-icon-box {
+    width: 44px;
+    height: 44px;
+    border-radius: 10px;
+    background: rgba(79, 70, 229, 0.08);
+    border: 1px solid rgba(79, 70, 229, 0.18);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.35rem;
+    flex-shrink: 0;
+}
+
+.tool-card-cat-badge {
+    font-size: 0.72rem;
+    font-weight: 700;
+    color: var(--indigo);
+    text-transform: uppercase;
+    letter-spacing: 0.4px;
+    background: rgba(79, 70, 229, 0.08);
+    border: 1px solid rgba(79, 70, 229, 0.18);
+    padding: 0.2rem 0.55rem;
+    border-radius: 6px;
+}
+
+.tool-card-title {
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: var(--text-color);
+    margin: 0.85rem 0 0.35rem 0;
+    line-height: 1.35;
+    font-family: var(--font-heading);
+}
+
+.tool-card-desc {
+    font-size: 0.85rem;
+    color: var(--text-muted);
+    line-height: 1.55;
+    margin: 0 0 1.25rem 0;
+    min-height: 38px;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.tool-card-btn {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0.65rem 0.95rem;
+    border-radius: 8px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    background: var(--bg-hover);
+    border: 1px solid var(--border-color);
+    color: var(--text-color);
+    transition: all 0.15s ease;
+    text-decoration: none;
+}
+
+.tool-card:hover .tool-card-btn {
+    background: var(--indigo);
+    border-color: var(--indigo);
+    color: #ffffff;
+}
+
+.tool-card:hover .tool-card-btn .arrow-icon {
+    transform: translateX(4px);
+}
+
+/* Hide duplicate/unwanted blog cards and legacy seo boxes on tool landing pages */
+.tool-landing-page .blog-card,
+.tool-landing-page .seo-content-section {
+    display: none !important;
 }

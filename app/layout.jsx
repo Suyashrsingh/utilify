@@ -52,59 +52,39 @@ export default function RootLayout({ children }) {
       </head>
       <body>
         <div className="app-container">
-          {/* Global Frosted Glass Header / Navbar */}
+          {/* Global Executive Header / Navbar */}
           <header className="global-navbar">
             <div className="nav-container">
-              <div className="nav-brand-group" style={{ display: 'flex', alignItems: 'center', gap: '0.85rem' }}>
+              <div className="nav-brand-group">
                 <a href="/" className="nav-logo" id="nav-logo" style={{ textDecoration: 'none' }}>
                   <BrandLogo size={32} showText={true} />
                 </a>
-                <span
-                  className="creator-badge glass-pill"
-                  style={{
-                    fontSize: '0.72rem',
-                    padding: '0.2rem 0.6rem',
-                    color: 'var(--text-muted)',
-                    letterSpacing: '0.02em',
-                    fontWeight: 600
-                  }}
-                >
+                <span className="creator-badge">
                   by Suyash Singh
                 </span>
               </div>
 
               <nav className="desktop-nav" aria-label="Main Navigation">
                 <a href="/" className="nav-link">Home</a>
-                <a href="/#tools" className="nav-link">Tools Hub</a>
-                <a href="/tools/code-to-image-converter/" className="nav-link">Code to Img</a>
-                <a href="/tools/tweet-to-image-converter/" className="nav-link">Tweet to Img</a>
-                <a href="/tools/sign-pdf/" className="nav-link">Sign PDF</a>
-                <a href="/tools/bionic-reading-converter/" className="nav-link">Bionic Read</a>
+                <a href="/#tools" className="nav-link">All Tools</a>
+                <a href="/#trending" className="nav-link">Trending</a>
                 <a href="/about/" className="nav-link">About</a>
                 <a href="/contact/" className="nav-link">Contact</a>
               </nav>
 
               <div className="nav-actions" style={{ display: 'flex', alignItems: 'center', gap: '0.65rem' }}>
-                {/* 10015-Style Fast Search Pill Button */}
+                {/* 10015-Style Fast Search Command Pill */}
                 <a
                   href="/#tools"
-                  className="glass-pill hidden-mobile"
-                  style={{
-                    display: 'inline-flex',
-                    alignItems: 'center',
-                    gap: '0.45rem',
-                    padding: '0.45rem 0.85rem',
-                    fontSize: '0.82rem',
-                    color: 'var(--text-muted)',
-                    textDecoration: 'none',
-                    cursor: 'pointer'
-                  }}
-                  title="Press Ctrl+K to search"
+                  className="nav-search-trigger hidden-mobile"
+                  title="Press Ctrl+K to search all 80+ tools"
                 >
-                  <span>🔍 Search</span>
-                  <kbd style={{ fontSize: '0.72rem', padding: '0.1rem 0.4rem', borderRadius: '4px', background: 'var(--bg-hover)', border: '1px solid var(--border-color)', fontFamily: 'monospace' }}>
-                    ⌘K
-                  </kbd>
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                    <circle cx="11" cy="11" r="8"></circle>
+                    <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                  </svg>
+                  <span>Search tools...</span>
+                  <kbd>⌘K</kbd>
                 </a>
 
                 {/* Theme Mode Toggle */}

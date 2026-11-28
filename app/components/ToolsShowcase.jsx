@@ -209,46 +209,18 @@ export default function ToolsShowcase() {
       </div>
 
       {/* Category Filter Pills Tray */}
-      <div
-        style={{
-          display: 'flex',
-          flexWrap: 'wrap',
-          gap: '0.5rem',
-          marginBottom: '1.75rem'
-        }}
-      >
+      <div className="categories-filter-bar" style={{ marginBottom: '1.75rem' }}>
         {categories.map(cat => {
           const isActive = activeCategory === cat.id;
           return (
             <button
               key={cat.id}
               onClick={() => setActiveCategory(cat.id)}
-              style={{
-                display: 'inline-flex',
-                alignItems: 'center',
-                gap: '0.45rem',
-                padding: '0.5rem 0.95rem',
-                borderRadius: '8px',
-                fontSize: '0.84rem',
-                fontWeight: 600,
-                cursor: 'pointer',
-                border: isActive ? '1px solid var(--indigo)' : '1px solid var(--border-color)',
-                background: isActive ? 'var(--indigo)' : 'var(--bg-card)',
-                color: isActive ? '#ffffff' : 'var(--text-color)',
-                transition: 'background 0.15s ease, border-color 0.15s ease'
-              }}
+              className={`category-tab-btn ${isActive ? 'active' : ''}`}
             >
               <span>{cat.icon}</span>
               <span>{cat.label}</span>
-              <span
-                style={{
-                  fontSize: '0.75rem',
-                  padding: '0.1rem 0.45rem',
-                  borderRadius: '6px',
-                  background: isActive ? 'rgba(255,255,255,0.2)' : 'var(--bg-hover)',
-                  color: isActive ? '#ffffff' : 'var(--text-muted)'
-                }}
-              >
+              <span className="tab-count">
                 {cat.count}
               </span>
             </button>
@@ -275,7 +247,7 @@ export default function ToolsShowcase() {
 
       {/* Proper Tool Cards Grid */}
       {filteredTools.length === 0 ? (
-        <div style={{ padding: '3.5rem 1.5rem', textAlign: 'center', background: 'var(--bg-card)', border: '1px solid var(--border-color)', borderRadius: '12px' }}>
+        <div style={{ padding: '3.5rem 1.5rem', textAlign: 'center', background: 'var(--bg-card)', border: '1px solid var(--border-color)', borderRadius: '14px', boxShadow: 'var(--card-shadow)' }}>
           <span style={{ fontSize: '2.5rem', display: 'block', marginBottom: '0.5rem' }}>🔍</span>
           <h3 style={{ fontSize: '1.2rem', fontWeight: 700, margin: '0 0 0.35rem 0', color: 'var(--text-color)' }}>
             No tools found
@@ -299,61 +271,16 @@ export default function ToolsShowcase() {
             const isFav = favorites.includes(tool.slug);
 
             return (
-              <div
-                key={tool.slug}
-                className="tool-card-box"
-                style={{
-                  background: 'var(--bg-card)',
-                  border: '1px solid var(--border-color)',
-                  borderRadius: '12px',
-                  padding: '1.25rem',
-                  display: 'flex',
-                  flexDirection: 'column',
-                  justifyContent: 'space-between',
-                  transition: 'border-color 0.15s ease, box-shadow 0.15s ease'
-                }}
-                onMouseEnter={(e) => {
-                  e.currentTarget.style.borderColor = 'var(--indigo)';
-                  e.currentTarget.style.boxShadow = '0 4px 12px rgba(0,0,0,0.04)';
-                }}
-                onMouseLeave={(e) => {
-                  e.currentTarget.style.borderColor = 'var(--border-color)';
-                  e.currentTarget.style.boxShadow = 'none';
-                }}
-              >
+              <div key={tool.slug} className="tool-card">
                 <div>
                   {/* Top Bar: Icon + Category + Favorite */}
                   <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '0.85rem' }}>
-                    <div
-                      style={{
-                        width: '38px',
-                        height: '38px',
-                        borderRadius: '8px',
-                        background: 'rgba(79, 70, 229, 0.08)',
-                        border: '1px solid rgba(79, 70, 229, 0.15)',
-                        display: 'flex',
-                        alignItems: 'center',
-                        justifyContent: 'center',
-                        fontSize: '1.35rem',
-                        flexShrink: 0
-                      }}
-                    >
+                    <div className="tool-card-icon-box">
                       {tool.icon}
                     </div>
 
                     <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
-                      <span
-                        style={{
-                          fontSize: '0.72rem',
-                          fontWeight: 600,
-                          color: 'var(--indigo)',
-                          textTransform: 'uppercase',
-                          letterSpacing: '0.4px',
-                          background: 'rgba(79, 70, 229, 0.08)',
-                          padding: '0.15rem 0.5rem',
-                          borderRadius: '4px'
-                        }}
-                      >
+                      <span className="tool-card-cat-badge">
                         {tool.categoryName}
                       </span>
                       <button
@@ -363,12 +290,13 @@ export default function ToolsShowcase() {
                         style={{
                           background: 'none',
                           border: 'none',
-                          fontSize: '1rem',
+                          fontSize: '1.1rem',
                           cursor: 'pointer',
-                          padding: '0.1rem',
+                          padding: '0.15rem',
                           lineHeight: 1,
                           opacity: isFav ? 1 : 0.35,
-                          transition: 'opacity 0.15s ease'
+                          transition: 'all 0.15s ease',
+                          transform: isFav ? 'scale(1.15)' : 'scale(1)'
                         }}
                       >
                         ⭐
@@ -377,47 +305,20 @@ export default function ToolsShowcase() {
                   </div>
 
                   {/* Tool Title */}
-                  <h3 style={{ fontSize: '1.05rem', fontWeight: 700, margin: '0 0 0.35rem 0', color: 'var(--text-color)', lineHeight: 1.35 }}>
+                  <h3 className="tool-card-title">
                     {tool.name}
                   </h3>
 
                   {/* Clean 2-Line Description */}
-                  <p style={{ fontSize: '0.84rem', color: 'var(--text-muted)', margin: '0 0 1.25rem 0', lineHeight: 1.5 }}>
+                  <p className="tool-card-desc">
                     {tool.description.length > 110 ? tool.description.slice(0, 107) + '...' : tool.description}
                   </p>
                 </div>
 
                 {/* Bottom Launch Button */}
-                <a
-                  href={`/tools/${tool.slug}/`}
-                  style={{
-                    display: 'flex',
-                    alignItems: 'center',
-                    justifyContent: 'center',
-                    gap: '0.4rem',
-                    padding: '0.6rem 0.85rem',
-                    borderRadius: '8px',
-                    textDecoration: 'none',
-                    fontWeight: 600,
-                    fontSize: '0.86rem',
-                    background: 'var(--bg-hover)',
-                    color: 'var(--text-color)',
-                    border: '1px solid var(--border-color)',
-                    transition: 'all 0.15s ease'
-                  }}
-                  onMouseEnter={(e) => {
-                    e.currentTarget.style.background = 'var(--indigo)';
-                    e.currentTarget.style.color = '#ffffff';
-                    e.currentTarget.style.borderColor = 'var(--indigo)';
-                  }}
-                  onMouseLeave={(e) => {
-                    e.currentTarget.style.background = 'var(--bg-hover)';
-                    e.currentTarget.style.color = 'var(--text-color)';
-                    e.currentTarget.style.borderColor = 'var(--border-color)';
-                  }}
-                >
+                <a href={`/tools/${tool.slug}/`} className="tool-card-btn">
                   <span>Open Tool</span>
-                  <span>→</span>
+                  <span className="arrow-icon">→</span>
                 </a>
               </div>
             );

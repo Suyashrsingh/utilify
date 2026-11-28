@@ -217,8 +217,9 @@ export default async function ToolPage({ params }) {
         style={{
           background: 'var(--bg-card)',
           border: '1px solid var(--border-color)',
-          borderRadius: '14px',
-          padding: '1.75rem 1.25rem',
+          borderRadius: '16px',
+          boxShadow: 'var(--card-shadow)',
+          padding: '2rem 1.5rem',
           marginBottom: '3rem'
         }}
       >
@@ -234,7 +235,8 @@ export default async function ToolPage({ params }) {
           style={{
             background: 'var(--bg-card)',
             border: '1px solid var(--border-color)',
-            borderRadius: '14px',
+            borderRadius: '16px',
+            boxShadow: 'var(--card-shadow)',
             padding: '2rem 1.75rem',
             marginBottom: '3rem'
           }}
@@ -253,26 +255,26 @@ export default async function ToolPage({ params }) {
                 style={{
                   background: 'var(--bg-hover)',
                   border: '1px solid var(--border-color)',
-                  padding: '1.25rem',
-                  borderRadius: '10px'
+                  padding: '1.35rem',
+                  borderRadius: '12px'
                 }}
               >
-                <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', marginBottom: '0.5rem' }}>
+                <div style={{ display: 'flex', alignItems: 'center', gap: '0.65rem', marginBottom: '0.65rem' }}>
                   <span
                     style={{
                       display: 'inline-flex',
                       alignItems: 'center',
                       justifyContent: 'center',
-                      width: '26px',
-                      height: '26px',
-                      borderRadius: '6px',
+                      width: '28px',
+                      height: '28px',
+                      borderRadius: '8px',
                       background: 'var(--indigo)',
                       color: '#ffffff',
-                      fontSize: '0.78rem',
+                      fontSize: '0.82rem',
                       fontWeight: 800
                     }}
                   >
-                    {idx + 1}
+                    0{idx + 1}
                   </span>
                   <h4 style={{ margin: 0, fontSize: '0.98rem', fontWeight: 700, color: 'var(--text-color)' }}>
                     {step.name}
@@ -303,8 +305,9 @@ export default async function ToolPage({ params }) {
               style={{
                 background: 'var(--bg-card)',
                 border: '1px solid var(--border-color)',
-                padding: '1.25rem',
-                borderRadius: '10px'
+                boxShadow: 'var(--card-shadow)',
+                padding: '1.35rem',
+                borderRadius: '12px'
               }}
             >
               <div style={{ fontSize: '1.65rem', marginBottom: '0.5rem' }}>{f.icon}</div>
@@ -335,8 +338,9 @@ export default async function ToolPage({ params }) {
               style={{
                 background: 'var(--bg-card)',
                 border: '1px solid var(--border-color)',
-                padding: '1.25rem',
-                borderRadius: '10px'
+                boxShadow: 'var(--card-shadow)',
+                padding: '1.35rem',
+                borderRadius: '12px'
               }}
             >
               <h4 style={{ fontSize: '1.02rem', fontWeight: 700, margin: '0 0 0.4rem 0', color: 'var(--text-color)' }}>
@@ -353,44 +357,35 @@ export default async function ToolPage({ params }) {
       {/* Related Converters & Utilities */}
       {relatedTools.length > 0 && (
         <section style={{ marginTop: '3rem', borderTop: '1px solid var(--border-color)', paddingTop: '2.5rem' }}>
-          <h3 style={{ fontSize: '1.25rem', fontWeight: 800, marginBottom: '1rem', color: 'var(--text-color)' }}>
+          <h3 style={{ fontSize: '1.25rem', fontWeight: 800, marginBottom: '1.25rem', color: 'var(--text-color)' }}>
             Related {config.categoryName} Utilities
           </h3>
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(260px, 1fr))', gap: '1rem' }}>
+          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(260px, 1fr))', gap: '1.25rem' }}>
             {relatedTools.map(r => (
-              <div
+              <a
                 key={r.slug}
-                style={{
-                  background: 'var(--bg-card)',
-                  border: '1px solid var(--border-color)',
-                  padding: '1.15rem',
-                  borderRadius: '10px',
-                  display: 'flex',
-                  flexDirection: 'column',
-                  justifyContent: 'space-between'
-                }}
+                href={`/tools/${r.slug}/`}
+                className="tool-card"
               >
                 <div>
-                  <div style={{ fontSize: '1.5rem', marginBottom: '0.4rem' }}>{r.icon}</div>
-                  <h4 style={{ fontSize: '1rem', fontWeight: 700, margin: '0 0 0.25rem 0', color: 'var(--text-color)' }}>{r.name}</h4>
-                  <p style={{ fontSize: '0.84rem', color: 'var(--text-muted)', margin: '0 0 1rem 0', lineHeight: 1.5 }}>
+                  <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '0.85rem' }}>
+                    <div className="tool-card-icon-box">
+                      {r.icon}
+                    </div>
+                    <span className="tool-card-cat-badge">
+                      {config.categoryName}
+                    </span>
+                  </div>
+                  <h4 className="tool-card-title">{r.name}</h4>
+                  <p className="tool-card-desc">
                     {r.description.length > 90 ? r.description.slice(0, 87) + '...' : r.description}
                   </p>
                 </div>
-                <a
-                  href={`/tools/${r.slug}/`}
-                  className="secondary-btn"
-                  style={{
-                    fontSize: '0.84rem',
-                    padding: '0.45rem 0.85rem',
-                    textDecoration: 'none',
-                    textAlign: 'center',
-                    borderRadius: '6px'
-                  }}
-                >
-                  Open Tool →
-                </a>
-              </div>
+                <div className="tool-card-btn">
+                  <span>Open Tool</span>
+                  <span className="arrow-icon">→</span>
+                </div>
+              </a>
             ))}
           </div>
         </section>

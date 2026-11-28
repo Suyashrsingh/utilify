@@ -111,6 +111,7 @@ export default function HomePage() {
           background: 'var(--bg-card)',
           border: '1px solid var(--border-color)',
           borderRadius: '16px',
+          boxShadow: 'var(--card-shadow)',
           padding: '3.5rem 1.75rem 3rem',
           textAlign: 'center',
           marginBottom: '2.5rem'
@@ -260,49 +261,27 @@ export default function HomePage() {
             <a
               key={item.slug}
               href={`/tools/${item.slug}/`}
-              className="spotlight-card"
+              className="tool-card"
             >
               <div>
-                <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '0.75rem' }}>
-                  <div
-                    style={{
-                      width: '38px',
-                      height: '38px',
-                      borderRadius: '8px',
-                      background: 'rgba(79, 70, 229, 0.08)',
-                      border: '1px solid rgba(79, 70, 229, 0.15)',
-                      display: 'flex',
-                      alignItems: 'center',
-                      justifyContent: 'center',
-                      fontSize: '1.35rem'
-                    }}
-                  >
+                <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '0.85rem' }}>
+                  <div className="tool-card-icon-box">
                     {item.icon}
                   </div>
-                  <span
-                    style={{
-                      fontSize: '0.72rem',
-                      fontWeight: 600,
-                      color: 'var(--indigo)',
-                      textTransform: 'uppercase',
-                      background: 'rgba(79, 70, 229, 0.08)',
-                      padding: '0.15rem 0.5rem',
-                      borderRadius: '4px'
-                    }}
-                  >
+                  <span className="tool-card-cat-badge">
                     {item.category}
                   </span>
                 </div>
-                <h3 style={{ fontSize: '1.05rem', fontWeight: 700, margin: '0 0 0.35rem 0', color: 'var(--text-color)' }}>
+                <h3 className="tool-card-title">
                   {item.name}
                 </h3>
-                <p style={{ fontSize: '0.84rem', color: 'var(--text-muted)', margin: 0, lineHeight: 1.5 }}>
+                <p className="tool-card-desc">
                   {item.desc}
                 </p>
               </div>
-              <div style={{ marginTop: '1rem', color: 'var(--indigo)', fontWeight: 600, fontSize: '0.84rem', display: 'flex', alignItems: 'center', gap: '0.3rem' }}>
+              <div className="tool-card-btn">
                 <span>Launch Tool</span>
-                <span>→</span>
+                <span className="arrow-icon">→</span>
               </div>
             </a>
           ))}
