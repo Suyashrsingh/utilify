@@ -1,3 +1,5 @@
+import BrandLogo from '../components/BrandLogo';
+
 export const metadata = {
   title: "Terms of Service - Utilify Web Platform",
   description: "Terms of Service governing your use of Utilify's 70+ client-side browser utilities and developer tools.",
@@ -8,8 +10,120 @@ export const metadata = {
 
 export default function TermsPage() {
   return (
-    <div className="view-container" style={{ padding: '2rem 0' }}>
-      <div dangerouslySetInnerHTML={{ __html: "<section class=\"about-hero\" style=\"text-align: center; padding: 4rem 2rem; background: var(--bg-hover); border-radius: 12px; margin-bottom: 2rem;\">\n                <h2 style=\"font-family: var(--font-heading); font-size: 2.5rem; font-weight: 800; color: var(--text-color); margin-bottom: 1rem;\">Terms of Service</h2>\n                <p style=\"font-size: 1.1rem; color: var(--text-muted); max-width: 700px; margin: 0 auto;\">Legal agreement, acceptable use policies, intellectual property rights, and platform terms governing your use of Utilify.</p>\n                <div style=\"font-size:0.85rem; color:var(--text-muted); margin-top:1rem;\">Last Updated: November 19, 2026 • Effective Date: January 1, 2026</div>\n            </section>\n            <article class=\"blog-card\" style=\"margin-top: 0;\">\n                <div class=\"blog-content\">\n                    <p>These Terms of Service (\"Terms\") constitute a legally binding agreement made between you, whether personally or on behalf of an entity (\"you\") and <strong>Utilify</strong> (\"we\", \"us\", or \"our\"), concerning your access to and use of the <a href=\"https://utilify.co.in/\">https://utilify.co.in/</a> website as well as any other media form, channel, mobile website, or related utility application (collectively, the \"Site\").</p>\n                    <p>By accessing or using the Site, you acknowledge that you have read, understood, and agreed to be bound by all of these Terms of Service. If you do not agree with all of these terms, you are expressly prohibited from using the Site and must discontinue use immediately.</p>\n\n                    <h3>1. Intellectual Property &amp; Platform Ownership</h3>\n                    <p>Unless otherwise indicated, the Site, its proprietary software source code, algorithms, databases, functionality, web designs, audio, video, text, photographs, and graphics on the Site (collectively, the \"Content\") and the trademarks, service marks, and logos contained therein are owned or controlled by developer <strong>Rushikesh Wagh</strong> and co-designer <strong>Suyash Singh</strong>, and are protected by copyright and trademark laws.</p>\n                    <p>Provided that you are eligible to use the Site, you are granted a limited, non-exclusive, revocable license to access and use the Site and to process your personal or commercial files for non-commercial or commercial development purposes.</p>\n\n                    <h3>2. Permitted &amp; Fair Use</h3>\n                    <p>Utilify provides client-side utility tools free of charge for creators, software developers, students, and businesses. You are permitted to:</p>\n                    <ul>\n                        <li>Use any of the 63+ tools to format text, convert images, sign PDF documents, encrypt files, calculate financial figures, or inspect tokens for personal or corporate business workflows.</li>\n                        <li>Embed outputted graphics, signatures, formatted text, and converted PDFs in your own commercial publications, legal contracts, or websites without attributing Utilify.</li>\n                    </ul>\n\n                    <h3>3. Prohibited Activities</h3>\n                    <p>You may not access or use the Site for any purpose other than that for which we make the Site available. Prohibited activities include, but are not limited to:</p>\n                    <ul>\n                        <li>Attempting to bypass, disable, or interfere with security-related features of the Site or features that prevent or restrict the copying of Content.</li>\n                        <li>Using automated scripts, bots, spiders, or scrapers to overwhelm edge server infrastructure or generate malicious traffic.</li>\n                        <li>Using the platform to forge unauthorized signatures on fraudulent legal instruments or engage in deceptive practices.</li>\n                    </ul>\n\n                    <h3>4. Third-Party Advertisements &amp; Google AdSense</h3>\n                    <p>The Site displays third-party advertisements served by <strong>Google AdSense</strong> to support free ongoing operational costs. We do not endorse or make any representations regarding any third-party products, services, or websites linked in advertisements. Your interactions with advertisers are solely between you and the respective third party.</p>\n\n                    <h3>5. Disclaimer of Warranties</h3>\n                    <p>THE SITE AND ALL 70+ utilities ARE PROVIDED ON AN \"AS-IS\" AND \"AS-AVAILABLE\" BASIS. YOU AGREE THAT YOUR USE OF THE SITE AND OUR SERVICES WILL BE AT YOUR SOLE RISK. TO THE FULLEST EXTENT PERMITTED BY LAW, WE DISCLAIM ALL WARRANTIES, EXPRESS OR IMPLIED, IN CONNECTION WITH THE SITE AND YOUR USE THEREOF, INCLUDING, WITHOUT LIMITATION, THE IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, ACCURACY, AND NON-INFRINGEMENT.</p>\n\n                    <h3>6. Limitation of Liability</h3>\n                    <p>IN NO EVENT WILL UTILIFY, ITS FOUNDER RUSHIKESH WAGH, OR ITS CONTRIBUTORS BE LIABLE TO YOU OR ANY THIRD PARTY FOR ANY DIRECT, INDIRECT, CONSEQUENTIAL, EXEMPLARY, INCIDENTAL, SPECIAL, OR PUNITIVE DAMAGES, INCLUDING LOST PROFIT, LOST REVENUE, LOSS OF DATA, OR OTHER DAMAGES ARISING FROM YOUR USE OF THE SITE, EVEN IF WE HAVE BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.</p>\n\n                    <h3>7. Governing Law &amp; Jurisdiction</h3>\n                    <p>These Terms and your use of the Site are governed by and construed in accordance with the laws of India, applicable to agreements made and to be entirely performed within the State of Maharashtra, without regard to its conflict of law principles. Any legal action shall be brought exclusively in the courts located in Pune, Maharashtra, India.</p>\n                </div>\n            </article>" }} />
+    <div className="view-container" style={{ padding: '1rem 0 4.5rem 0' }}>
+      {/* Hero Header */}
+      <section className="about-hero glass-panel" style={{ textAlign: 'center', padding: '4rem 1.75rem', borderRadius: '20px', marginBottom: '3rem' }}>
+        <div style={{ display: 'inline-flex', alignItems: 'center', gap: '0.5rem', marginBottom: '1rem' }}>
+          <span className="glass-pill" style={{ color: 'var(--indigo)', borderColor: 'rgba(99, 102, 241, 0.3)', padding: '0.4rem 1rem' }}>
+            <BrandLogo size={16} showText={false} />
+            <span>PLATFORM AGREEMENT</span>
+          </span>
+        </div>
+        <h1 style={{ fontFamily: 'var(--font-heading)', fontSize: 'clamp(2.1rem, 4.2vw, 3rem)', fontWeight: 800, color: 'var(--text-color)', marginBottom: '0.85rem', letterSpacing: '-0.025em' }}>
+          Terms of Service
+        </h1>
+        <p style={{ fontSize: '1.05rem', color: 'var(--text-muted)', maxWidth: '750px', margin: '0 auto', lineHeight: 1.65 }}>
+          Legal terms, acceptable use policies, intellectual property rights, and platform guidelines governing your use of Utilify.
+        </p>
+        <div style={{ fontSize: '0.85rem', color: 'var(--text-muted)', marginTop: '1.25rem' }}>
+          Last Updated: November 2026 • Effective Date: January 1, 2026
+        </div>
+      </section>
+
+      {/* Main Content Article */}
+      <article className="glass-panel" style={{ padding: '3rem 2.25rem', borderRadius: '20px' }}>
+        <div className="blog-content" style={{ lineHeight: 1.75, color: 'var(--text-color)' }}>
+          <p style={{ color: 'var(--text-muted)', fontSize: '0.98rem', marginBottom: '1.75rem' }}>
+            These Terms of Service (&ldquo;Terms&rdquo;) constitute a legally binding agreement between you (&ldquo;you&rdquo; or &ldquo;user&rdquo;) and <strong>Utilify</strong> (&ldquo;we&rdquo;, &ldquo;us&rdquo;, or &ldquo;our&rdquo;), governing your access to and use of the <a href="https://utilify.co.in/" style={{ color: 'var(--primary-color)' }}>https://utilify.co.in/</a> website and all affiliated browser-based utilities.
+          </p>
+          <p style={{ color: 'var(--text-muted)', fontSize: '0.98rem', marginBottom: '2.5rem' }}>
+            By accessing or using Utilify, you confirm that you have read, understood, and agreed to be bound by all of these Terms. If you do not agree, you are expressly prohibited from using the platform and must discontinue use immediately.
+          </p>
+
+          {/* Section 1 */}
+          <div className="glass-card" style={{ padding: '1.75rem', borderRadius: '16px', marginBottom: '2.5rem' }}>
+            <h2 style={{ fontSize: '1.35rem', fontWeight: 800, margin: '0 0 0.75rem 0', color: 'var(--text-color)', letterSpacing: '-0.02em' }}>
+              ⚖️ 1. Intellectual Property &amp; Platform Ownership
+            </h2>
+            <p style={{ color: 'var(--text-muted)', fontSize: '0.95rem', margin: '0 0 1rem 0' }}>
+              Unless otherwise indicated, the Site, its proprietary client-side source code, algorithms, visual styles, brand emblems, and graphics are owned and operated by Lead Systems Architect <strong>Rushikesh Wagh</strong> and UI/UX Director <strong>Suyash Singh</strong>, protected under intellectual property and copyright laws.
+            </p>
+            <p style={{ color: 'var(--text-muted)', fontSize: '0.95rem', margin: 0 }}>
+              You are granted a limited, revocable, non-exclusive license to access and use Utilify for personal and commercial file processing workflows.
+            </p>
+          </div>
+
+          {/* Section 2 */}
+          <h2 style={{ fontSize: '1.35rem', fontWeight: 800, marginTop: '2.5rem', marginBottom: '0.85rem', letterSpacing: '-0.02em' }}>
+            🚀 2. Permitted Commercial &amp; Personal Use
+          </h2>
+          <p style={{ color: 'var(--text-muted)', fontSize: '0.95rem', marginBottom: '1rem' }}>
+            Utilify is designed to empower professionals, creators, and students with free, barrier-free tools. You are explicitly permitted to:
+          </p>
+          <ul style={{ paddingLeft: '1.25rem', marginBottom: '2rem', color: 'var(--text-muted)', fontSize: '0.93rem', display: 'flex', flexDirection: 'column', gap: '0.5rem' }}>
+            <li>Utilize all 70+ utilities for personal, educational, corporate, or commercial business tasks.</li>
+            <li>Incorporate generated signatures, converted PDFs, compressed images, formatted text, and cryptographic hashes into commercial products, legal contracts, and client projects without royalties or mandatory attribution.</li>
+            <li>Run the application in offline environments for confidential corporate operations.</li>
+          </ul>
+
+          {/* Section 3 */}
+          <h2 style={{ fontSize: '1.35rem', fontWeight: 800, marginTop: '2.5rem', marginBottom: '0.85rem', letterSpacing: '-0.02em' }}>
+            🚫 3. Prohibited Activities
+          </h2>
+          <p style={{ color: 'var(--text-muted)', fontSize: '0.95rem', marginBottom: '1rem' }}>
+            You may not access or use Utilify for any unauthorized or harmful purpose. Prohibited activities include:
+          </p>
+          <ul style={{ paddingLeft: '1.25rem', marginBottom: '2rem', color: 'var(--text-muted)', fontSize: '0.93rem', display: 'flex', flexDirection: 'column', gap: '0.5rem' }}>
+            <li>Executing automated bots, scraping scripts, or distributed stress tests that harm our edge CDN hosting.</li>
+            <li>Attempting to bypass security safeguards, reverse-engineer proprietary algorithms, or manipulate ads.</li>
+            <li>Using digital signature tools to forge fraudulent documents or commit identity theft.</li>
+          </ul>
+
+          {/* Section 4 */}
+          <h2 style={{ fontSize: '1.35rem', fontWeight: 800, marginTop: '2.5rem', marginBottom: '0.85rem', letterSpacing: '-0.02em' }}>
+            📢 4. Google AdSense &amp; Third-Party Services
+          </h2>
+          <p style={{ color: 'var(--text-muted)', fontSize: '0.95rem', marginBottom: '2rem' }}>
+            The platform displays advertisements served by Google AdSense to fund server infrastructure, domain registration, and ongoing maintenance. We do not endorse any third-party products advertised, and transactions with advertisers are solely between you and the respective vendor.
+          </p>
+
+          {/* Section 5 */}
+          <h2 style={{ fontSize: '1.35rem', fontWeight: 800, marginTop: '2.5rem', marginBottom: '0.85rem', letterSpacing: '-0.02em' }}>
+            ⚠️ 5. Disclaimer of Warranties
+          </h2>
+          <div className="glass-card" style={{ padding: '1.5rem', borderRadius: '14px', borderLeft: '4px solid #f59e0b', marginBottom: '2rem' }}>
+            <p style={{ margin: 0, fontSize: '0.9rem', color: 'var(--text-muted)', lineHeight: 1.65 }}>
+              UTILIFY AND ALL UTILITY TOOLS ARE PROVIDED ON AN &ldquo;AS-IS&rdquo; AND &ldquo;AS-AVAILABLE&rdquo; BASIS. TO THE MAXIMUM EXTENT PERMITTED BY LAW, WE DISCLAIM ALL WARRANTIES, EXPRESS OR IMPLIED, INCLUDING MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT. WE DO NOT WARRANT THAT CALCULATIONS OR FILE CONVERSIONS ARE ERROR-FREE OR UNINTERRUPTED.
+            </p>
+          </div>
+
+          {/* Section 6 */}
+          <h2 style={{ fontSize: '1.35rem', fontWeight: 800, marginTop: '2.5rem', marginBottom: '0.85rem', letterSpacing: '-0.02em' }}>
+            🛡️ 6. Limitation of Liability
+          </h2>
+          <p style={{ color: 'var(--text-muted)', fontSize: '0.95rem', marginBottom: '2rem' }}>
+            IN NO EVENT SHALL UTILIFY, ITS FOUNDER RUSHIKESH WAGH, CO-DESIGNER SUYASH SINGH, OR AFFILIATES BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, CONSEQUENTIAL, OR PUNITIVE DAMAGES ARISING FROM THE USE OF OR INABILITY TO USE THE SITE, INCLUDING LOSS OF DATA, DECRYPTION ISSUES, OR BUSINESS INTERRUPTION.
+          </p>
+
+          {/* Section 7 */}
+          <h2 style={{ fontSize: '1.35rem', fontWeight: 800, marginTop: '2.5rem', marginBottom: '0.85rem', letterSpacing: '-0.02em' }}>
+            🏛️ 7. Governing Law &amp; Jurisdiction
+          </h2>
+          <p style={{ color: 'var(--text-muted)', fontSize: '0.95rem', marginBottom: '2rem' }}>
+            These Terms shall be governed by and construed in accordance with the laws of India, applicable within the State of Maharashtra, without regard to conflict of law principles. Any legal disputes shall be submitted exclusively to the competent courts of Pune, Maharashtra, India.
+          </p>
+
+          {/* Contact */}
+          <div className="glass-card" style={{ padding: '1.5rem', borderRadius: '14px', marginTop: '2rem' }}>
+            <h3 style={{ fontSize: '1.1rem', fontWeight: 700, margin: '0 0 0.5rem 0', color: 'var(--text-color)' }}>
+              Questions Regarding Terms?
+            </h3>
+            <p style={{ margin: 0, fontSize: '0.92rem', color: 'var(--text-muted)' }}>
+              For formal legal notices or inquiries, contact our legal desk at <a href="mailto:support@utilify.co.in" style={{ color: 'var(--primary-color)', fontWeight: 600 }}>support@utilify.co.in</a>.
+            </p>
+          </div>
+        </div>
+      </article>
     </div>
   );
 }

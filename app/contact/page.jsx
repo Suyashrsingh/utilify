@@ -1,3 +1,5 @@
+import BrandLogo from '../components/BrandLogo';
+
 export const metadata = {
   title: "Contact Us - Utilify Support & Developer Inquiries",
   description: "Get in touch with the Utilify team for feedback, bug reports, feature requests, or partnership inquiries. We typically respond within 24-48 hours.",
@@ -34,56 +36,62 @@ export default function ContactPage() {
   };
 
   return (
-    <div className="view-container" style={{ padding: '2rem 0 4rem 0' }}>
+    <div className="view-container" style={{ padding: '1rem 0 4.5rem 0' }}>
       {/* Header */}
-      <section className="about-hero" style={{ textAlign: 'center', padding: '3.5rem 1.5rem', background: 'var(--bg-hover)', borderRadius: '12px', marginBottom: '2.5rem', border: '1px solid var(--border-color)' }}>
-        <h1 style={{ fontFamily: 'var(--font-heading)', fontSize: '2.4rem', fontWeight: 800, color: 'var(--text-color)', marginBottom: '0.75rem' }}>
+      <section className="about-hero glass-panel" style={{ textAlign: 'center', padding: '4rem 1.75rem', borderRadius: '20px', marginBottom: '3rem' }}>
+        <div style={{ display: 'inline-flex', alignItems: 'center', gap: '0.5rem', marginBottom: '1rem' }}>
+          <span className="glass-pill" style={{ color: 'var(--indigo)', borderColor: 'rgba(99, 102, 241, 0.3)', padding: '0.4rem 1rem' }}>
+            <BrandLogo size={16} showText={false} />
+            <span>DIRECT SUPPORT CHANNELS</span>
+          </span>
+        </div>
+        <h1 style={{ fontFamily: 'var(--font-heading)', fontSize: 'clamp(2rem, 4vw, 2.8rem)', fontWeight: 800, color: 'var(--text-color)', marginBottom: '0.85rem', letterSpacing: '-0.025em' }}>
           Contact Utilify Support &amp; Engineering
         </h1>
-        <p style={{ fontSize: '1.05rem', color: 'var(--text-muted)', maxWidth: '680px', margin: '0 auto', lineHeight: 1.6 }}>
-          Have a question about our zero-upload privacy architecture, found a bug, or want to suggest a new tool? We are here to help.
+        <p style={{ fontSize: '1.05rem', color: 'var(--text-muted)', maxWidth: '700px', margin: '0 auto', lineHeight: 1.65 }}>
+          Have a question regarding our client-side zero-storage architecture, want to report a bug, or suggest a new tool? Our core engineering team is here to assist.
         </p>
-        <div style={{ fontSize: '0.85rem', color: 'var(--text-muted)', marginTop: '1rem' }}>
-          Direct Channel: <a href="mailto:support@utilify.co.in" style={{ color: 'var(--primary-color)', fontWeight: 600 }}>support@utilify.co.in</a> • SLA: 24–48 Business Hours
+        <div style={{ fontSize: '0.88rem', color: 'var(--text-muted)', marginTop: '1.25rem' }}>
+          Official Channel: <a href="mailto:support@utilify.co.in" style={{ color: 'var(--primary-color)', fontWeight: 600, textDecoration: 'none' }}>support@utilify.co.in</a> • SLA: 24–48 Business Hours
         </div>
       </section>
 
       {/* Main Split Grid */}
-      <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(320px, 1fr))', gap: '2rem', marginBottom: '3rem' }}>
+      <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(320px, 1fr))', gap: '2rem', marginBottom: '3.5rem' }}>
         {/* Left Column: Contact & Team Information */}
         <div style={{ display: 'flex', flexDirection: 'column', gap: '1.25rem' }}>
-          <div className="card" style={{ padding: '1.5rem', borderRadius: '12px', border: '1px solid var(--border-color)' }}>
-            <div style={{ fontSize: '1.75rem', marginBottom: '0.5rem' }}>📧</div>
-            <h3 style={{ fontSize: '1.15rem', fontWeight: 700, margin: '0 0 0.35rem 0', color: 'var(--text-color)' }}>
+          <div className="glass-card" style={{ padding: '1.75rem', borderRadius: '16px' }}>
+            <div style={{ fontSize: '1.85rem', marginBottom: '0.5rem' }}>📧</div>
+            <h3 style={{ fontSize: '1.18rem', fontWeight: 700, margin: '0 0 0.35rem 0', color: 'var(--text-color)' }}>
               Direct Email Support
             </h3>
-            <p style={{ margin: '0 0 0.75rem 0', fontSize: '0.9rem', color: 'var(--text-muted)', lineHeight: 1.55 }}>
+            <p style={{ margin: '0 0 0.85rem 0', fontSize: '0.92rem', color: 'var(--text-muted)', lineHeight: 1.6 }}>
               For general inquiries, enterprise licensing questions, or partnership opportunities:
             </p>
-            <a href="mailto:support@utilify.co.in" style={{ fontSize: '1rem', fontWeight: 600, color: 'var(--primary-color)', textDecoration: 'none' }}>
+            <a href="mailto:support@utilify.co.in" style={{ fontSize: '1.05rem', fontWeight: 700, color: 'var(--primary-color)', textDecoration: 'none' }}>
               support@utilify.co.in ↗
             </a>
-            <div style={{ fontSize: '0.8rem', color: 'var(--text-muted)', marginTop: '0.5rem' }}>
+            <div style={{ fontSize: '0.82rem', color: 'var(--text-muted)', marginTop: '0.5rem' }}>
               Typical response time: Under 24 hours (Monday to Friday)
             </div>
           </div>
 
-          <div className="card" style={{ padding: '1.5rem', borderRadius: '12px', border: '1px solid var(--border-color)' }}>
-            <div style={{ fontSize: '1.75rem', marginBottom: '0.5rem' }}>🔒</div>
-            <h3 style={{ fontSize: '1.15rem', fontWeight: 700, margin: '0 0 0.35rem 0', color: 'var(--text-color)' }}>
+          <div className="glass-card" style={{ padding: '1.75rem', borderRadius: '16px' }}>
+            <div style={{ fontSize: '1.85rem', marginBottom: '0.5rem' }}>🔒</div>
+            <h3 style={{ fontSize: '1.18rem', fontWeight: 700, margin: '0 0 0.35rem 0', color: 'var(--text-color)' }}>
               Security &amp; Vulnerability Disclosures
             </h3>
-            <p style={{ margin: 0, fontSize: '0.9rem', color: 'var(--text-muted)', lineHeight: 1.6 }}>
-              We take browser sandboxing and client privacy with utmost seriousness. If you believe you have identified an algorithmic bug or security concern, please email our lead systems architect directly at <a href="mailto:security@utilify.co.in" style={{ color: 'var(--primary-color)' }}>security@utilify.co.in</a> with technical reproduction steps.
+            <p style={{ margin: 0, fontSize: '0.92rem', color: 'var(--text-muted)', lineHeight: 1.65 }}>
+              We take browser sandboxing and client privacy with utmost seriousness. If you believe you have identified an algorithmic bug or security concern, please email our lead systems architect directly at <a href="mailto:security@utilify.co.in" style={{ color: 'var(--primary-color)', textDecoration: 'none', fontWeight: 600 }}>security@utilify.co.in</a> with technical reproduction steps.
             </p>
           </div>
 
-          <div className="card" style={{ padding: '1.5rem', borderRadius: '12px', border: '1px solid var(--border-color)' }}>
-            <div style={{ fontSize: '1.75rem', marginBottom: '0.5rem' }}>🏢</div>
-            <h3 style={{ fontSize: '1.15rem', fontWeight: 700, margin: '0 0 0.35rem 0', color: 'var(--text-color)' }}>
+          <div className="glass-card" style={{ padding: '1.75rem', borderRadius: '16px' }}>
+            <div style={{ fontSize: '1.85rem', marginBottom: '0.5rem' }}>🏢</div>
+            <h3 style={{ fontSize: '1.18rem', fontWeight: 700, margin: '0 0 0.35rem 0', color: 'var(--text-color)' }}>
               Development &amp; Core Maintainers
             </h3>
-            <p style={{ margin: '0 0 0.5rem 0', fontSize: '0.9rem', color: 'var(--text-muted)', lineHeight: 1.6 }}>
+            <p style={{ margin: '0 0 0.5rem 0', fontSize: '0.92rem', color: 'var(--text-muted)', lineHeight: 1.65 }}>
               <strong>Rushikesh Wagh</strong> — Founder &amp; Lead Systems Architect<br />
               <strong>Suyash Singh</strong> — Co-Designer &amp; UI/UX Director
             </p>
@@ -94,17 +102,17 @@ export default function ContactPage() {
         </div>
 
         {/* Right Column: Interactive Contact Form */}
-        <div className="card" style={{ padding: '2rem', borderRadius: '12px', border: '1px solid var(--border-color)', display: 'flex', flexDirection: 'column' }}>
-          <h3 style={{ fontSize: '1.3rem', fontWeight: 700, margin: '0 0 0.5rem 0', color: 'var(--text-color)' }}>
+        <div className="glass-panel" style={{ padding: '2.25rem', borderRadius: '18px', display: 'flex', flexDirection: 'column' }}>
+          <h3 style={{ fontSize: '1.35rem', fontWeight: 800, margin: '0 0 0.45rem 0', color: 'var(--text-color)', letterSpacing: '-0.02em' }}>
             Send Us a Message
           </h3>
-          <p style={{ fontSize: '0.88rem', color: 'var(--text-muted)', margin: '0 0 1.5rem 0', lineHeight: 1.5 }}>
+          <p style={{ fontSize: '0.9rem', color: 'var(--text-muted)', margin: '0 0 1.75rem 0', lineHeight: 1.55 }}>
             Fill out the form below and our team will get back to you directly via email.
           </p>
 
-          <form action="mailto:support@utilify.co.in" method="GET" style={{ display: 'flex', flexDirection: 'column', gap: '1rem', flex: 1 }}>
+          <form action="mailto:support@utilify.co.in" method="GET" style={{ display: 'flex', flexDirection: 'column', gap: '1.15rem', flex: 1 }}>
             <div>
-              <label htmlFor="contact-name" style={{ display: 'block', fontSize: '0.85rem', fontWeight: 600, color: 'var(--text-color)', marginBottom: '0.35rem' }}>
+              <label htmlFor="contact-name" style={{ display: 'block', fontSize: '0.86rem', fontWeight: 700, color: 'var(--text-color)', marginBottom: '0.4rem' }}>
                 Your Name *
               </label>
               <input
@@ -113,12 +121,12 @@ export default function ContactPage() {
                 type="text"
                 required
                 placeholder="e.g. Alex Johnson"
-                style={{ width: '100%', padding: '0.75rem 1rem', borderRadius: '8px', border: '1px solid var(--border-color)', background: 'var(--bg-hover)', color: 'var(--text-color)', fontSize: '0.9rem' }}
+                style={{ width: '100%', padding: '0.85rem 1.15rem', borderRadius: '10px', border: '1px solid rgba(255, 255, 255, 0.12)', background: 'rgba(255, 255, 255, 0.04)', color: 'var(--text-color)', fontSize: '0.95rem', outline: 'none' }}
               />
             </div>
 
             <div>
-              <label htmlFor="contact-email" style={{ display: 'block', fontSize: '0.85rem', fontWeight: 600, color: 'var(--text-color)', marginBottom: '0.35rem' }}>
+              <label htmlFor="contact-email" style={{ display: 'block', fontSize: '0.86rem', fontWeight: 700, color: 'var(--text-color)', marginBottom: '0.4rem' }}>
                 Email Address *
               </label>
               <input
@@ -127,19 +135,19 @@ export default function ContactPage() {
                 type="email"
                 required
                 placeholder="alex@example.com"
-                style={{ width: '100%', padding: '0.75rem 1rem', borderRadius: '8px', border: '1px solid var(--border-color)', background: 'var(--bg-hover)', color: 'var(--text-color)', fontSize: '0.9rem' }}
+                style={{ width: '100%', padding: '0.85rem 1.15rem', borderRadius: '10px', border: '1px solid rgba(255, 255, 255, 0.12)', background: 'rgba(255, 255, 255, 0.04)', color: 'var(--text-color)', fontSize: '0.95rem', outline: 'none' }}
               />
             </div>
 
             <div>
-              <label htmlFor="contact-subject" style={{ display: 'block', fontSize: '0.85rem', fontWeight: 600, color: 'var(--text-color)', marginBottom: '0.35rem' }}>
+              <label htmlFor="contact-subject" style={{ display: 'block', fontSize: '0.86rem', fontWeight: 700, color: 'var(--text-color)', marginBottom: '0.4rem' }}>
                 Subject / Inquiry Category *
               </label>
               <select
                 id="contact-subject"
                 name="subject"
                 required
-                style={{ width: '100%', padding: '0.75rem 1rem', borderRadius: '8px', border: '1px solid var(--border-color)', background: 'var(--bg-hover)', color: 'var(--text-color)', fontSize: '0.9rem' }}
+                style={{ width: '100%', padding: '0.85rem 1.15rem', borderRadius: '10px', border: '1px solid rgba(255, 255, 255, 0.12)', background: 'var(--bg-dark)', color: 'var(--text-color)', fontSize: '0.95rem', outline: 'none' }}
               >
                 <option value="General Question">General Question</option>
                 <option value="Feature Suggestion">Feature Suggestion / Tool Request</option>
@@ -150,7 +158,7 @@ export default function ContactPage() {
             </div>
 
             <div>
-              <label htmlFor="contact-message" style={{ display: 'block', fontSize: '0.85rem', fontWeight: 600, color: 'var(--text-color)', marginBottom: '0.35rem' }}>
+              <label htmlFor="contact-message" style={{ display: 'block', fontSize: '0.86rem', fontWeight: 700, color: 'var(--text-color)', marginBottom: '0.4rem' }}>
                 Message *
               </label>
               <textarea
@@ -159,18 +167,18 @@ export default function ContactPage() {
                 required
                 rows={4}
                 placeholder="Describe your inquiry, bug, or feature request in detail..."
-                style={{ width: '100%', padding: '0.75rem 1rem', borderRadius: '8px', border: '1px solid var(--border-color)', background: 'var(--bg-hover)', color: 'var(--text-color)', fontSize: '0.9rem', resize: 'vertical' }}
+                style={{ width: '100%', padding: '0.85rem 1.15rem', borderRadius: '10px', border: '1px solid rgba(255, 255, 255, 0.12)', background: 'rgba(255, 255, 255, 0.04)', color: 'var(--text-color)', fontSize: '0.95rem', resize: 'vertical', outline: 'none' }}
               />
             </div>
 
             <button
               type="submit"
               className="primary-btn"
-              style={{ marginTop: '0.5rem', padding: '0.85rem 1.5rem', fontSize: '0.95rem', fontWeight: 600, cursor: 'pointer', borderRadius: '8px' }}
+              style={{ marginTop: '0.5rem', padding: '0.9rem 1.75rem', fontSize: '1rem', fontWeight: 700, cursor: 'pointer', borderRadius: '10px' }}
             >
               Send Message ✉️
             </button>
-            <div style={{ fontSize: '0.78rem', color: 'var(--text-muted)', textAlign: 'center' }}>
+            <div style={{ fontSize: '0.8rem', color: 'var(--text-muted)', textAlign: 'center' }}>
               We strictly respect your privacy. We never share your email with third parties.
             </div>
           </form>
@@ -178,32 +186,32 @@ export default function ContactPage() {
       </div>
 
       {/* Support FAQs */}
-      <section className="card" style={{ padding: '2rem', borderRadius: '12px', border: '1px solid var(--border-color)' }}>
-        <h3 style={{ fontSize: '1.25rem', fontWeight: 700, margin: '0 0 1rem 0', color: 'var(--text-color)' }}>
+      <section className="glass-panel" style={{ padding: '2.5rem', borderRadius: '18px' }}>
+        <h3 style={{ fontSize: '1.35rem', fontWeight: 800, margin: '0 0 1.25rem 0', color: 'var(--text-color)', letterSpacing: '-0.02em' }}>
           Frequently Asked Support Questions
         </h3>
-        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: '1.5rem' }}>
+        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: '1.75rem' }}>
           <div>
-            <h4 style={{ fontSize: '0.98rem', fontWeight: 600, margin: '0 0 0.35rem 0', color: 'var(--text-color)' }}>
+            <h4 style={{ fontSize: '1.02rem', fontWeight: 700, margin: '0 0 0.4rem 0', color: 'var(--text-color)' }}>
               How fast do you respond to messages?
             </h4>
-            <p style={{ margin: 0, fontSize: '0.88rem', color: 'var(--text-muted)', lineHeight: 1.55 }}>
+            <p style={{ margin: 0, fontSize: '0.9rem', color: 'var(--text-muted)', lineHeight: 1.6 }}>
               Our engineering team responds to all legitimate inquiries within 24–48 business hours. For urgent security or privacy disclosures, we prioritize review within 12 hours.
             </p>
           </div>
           <div>
-            <h4 style={{ fontSize: '0.98rem', fontWeight: 600, margin: '0 0 0.35rem 0', color: 'var(--text-color)' }}>
+            <h4 style={{ fontSize: '1.02rem', fontWeight: 700, margin: '0 0 0.4rem 0', color: 'var(--text-color)' }}>
               Can I request a custom client-side utility?
             </h4>
-            <p style={{ margin: 0, fontSize: '0.88rem', color: 'var(--text-muted)', lineHeight: 1.55 }}>
+            <p style={{ margin: 0, fontSize: '0.9rem', color: 'var(--text-muted)', lineHeight: 1.6 }}>
               Yes! We actively build and expand tools based on user demand. Send us your requirements and use case, and our architects will evaluate adding it to the public suite.
             </p>
           </div>
           <div>
-            <h4 style={{ fontSize: '0.98rem', fontWeight: 600, margin: '0 0 0.35rem 0', color: 'var(--text-color)' }}>
+            <h4 style={{ fontSize: '1.02rem', fontWeight: 700, margin: '0 0 0.4rem 0', color: 'var(--text-color)' }}>
               How is Utilify funded if it is 100% free?
             </h4>
-            <p style={{ margin: 0, fontSize: '0.88rem', color: 'var(--text-muted)', lineHeight: 1.55 }}>
+            <p style={{ margin: 0, fontSize: '0.9rem', color: 'var(--text-muted)', lineHeight: 1.6 }}>
               Utilify is supported through non-intrusive banner advertisements served via certified partners such as Google AdSense. We do not sell user data, offer premium tiers, or gate features behind paywalls.
             </p>
           </div>

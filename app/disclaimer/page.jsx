@@ -1,6 +1,8 @@
+import BrandLogo from '../components/BrandLogo';
+
 export const metadata = {
-  title: "Disclaimer - Utilify Web Platform",
-  description: "Disclaimer regarding the accuracy, legal utility, and client-side processing of tools on Utilify.",
+  title: "Disclaimer & Cookie Audit - Utilify Web Platform",
+  description: "Transparency disclosures regarding calculation accuracy, client-side cryptographic safety, advertising partners, and cookie management on Utilify.",
   alternates: {
     canonical: "https://utilify.co.in/disclaimer/"
   }
@@ -8,8 +10,130 @@ export const metadata = {
 
 export default function DisclaimerPage() {
   return (
-    <div className="view-container" style={{ padding: '2rem 0' }}>
-      <div dangerouslySetInnerHTML={{ __html: "<section class=\"about-hero\" style=\"text-align: center; padding: 4rem 2rem; background: var(--bg-hover); border-radius: 12px; margin-bottom: 2rem;\">\n                <h2 style=\"font-family: var(--font-heading); font-size: 2.5rem; font-weight: 800; color: var(--text-color); margin-bottom: 1rem;\">General Disclaimer &amp; Cookie Policy</h2>\n                <p style=\"font-size: 1.1rem; color: var(--text-muted); max-width: 700px; margin: 0 auto;\">Transparency disclosures regarding tool calculation accuracy, client-side cryptographic safety, advertising partners, and cookie management.</p>\n                <div style=\"font-size:0.85rem; color:var(--text-muted); margin-top:1rem;\">Last Updated: November 19, 2026</div>\n            </section>\n            <article class=\"blog-card\" style=\"margin-top: 0;\">\n                <div class=\"blog-content\">\n                    <h3>1. Informational &amp; Technical Utility Disclaimer</h3>\n                    <p>The information, calculations, and software algorithms provided on <strong>Utilify</strong> (<a href=\"https://utilify.co.in/\">https://utilify.co.in/</a>) are provided for general educational, productivity, and developer utility purposes only. While we make every reasonable effort to ensure algorithmic precision across all 70+ tools, we make no representations or warranties of any kind regarding completeness, accuracy, reliability, or suitability.</p>\n\n                    <h3>2. Financial, Tax &amp; Academic Calculators Disclaimer</h3>\n                    <p>The calculators hosted on Utilify—including the <strong>GST Tax Calculator</strong>, <strong>EMI Loan Calculator</strong>, <strong>Simple Loan Calculator</strong>, and <strong>CGPA Calculator</strong>—produce mathematical estimates based on user-supplied variables. These tools do NOT constitute licensed financial, tax, legal, or investment advice. Always consult a certified financial advisor or official statutory guidelines before making monetary commitments.</p>\n\n                    <h3>3. Cryptographic Safety &amp; Password Management</h3>\n                    <p>Utilify provides client-side cryptographic utilities including AES-GCM encryption, cryptographic hash generators (SHA-256/512), and secure password generators relying on the W3C Web Cryptography API. Because Utilify operates on a zero-storage principle, <strong>we cannot recover forgotten passwords, decryption keys, or lost files under any circumstances</strong>. Users are solely responsible for securely storing their credentials.</p>\n\n                    <h3>4. Third-Party Advertising &amp; Google AdSense Transparency</h3>\n                    <p>To fund ongoing infrastructure, domain registration, edge hosting, and maintenance of our 70+ utilities, Utilify displays advertisements provided by Google AdSense. Google AdSense uses cookies to serve ads based on user browsing history. We are committed to transparency and adhere strictly to Google's Advertising Policies and Spam Policies for web search.</p>\n\n                    <h3>5. Comprehensive Cookie Breakdown &amp; Management Table</h3>\n                    <p>Below is a transparent audit of all cookies and storage mechanisms associated with Utilify:</p>\n                    <div style=\"overflow-x: auto; margin: 1.5rem 0;\">\n                        <table style=\"width: 100%; border-collapse: collapse; font-size: 0.88rem; text-align: left;\">\n                            <thead>\n                                <tr style=\"border-bottom: 2px solid var(--border-color); background: rgba(99,102,241,0.06);\">\n                                    <th style=\"padding: 0.75rem 0.6rem;\">Storage / Cookie</th>\n                                    <th style=\"padding: 0.75rem 0.6rem;\">Provider</th>\n                                    <th style=\"padding: 0.75rem 0.6rem;\">Purpose &amp; Description</th>\n                                    <th style=\"padding: 0.75rem 0.6rem;\">Expiry</th>\n                                </tr>\n                            </thead>\n                            <tbody>\n                                <tr style=\"border-bottom: 1px solid var(--border-color);\">\n                                    <td style=\"padding: 0.65rem 0.6rem; font-weight: 600;\">theme</td>\n                                    <td style=\"padding: 0.65rem 0.6rem;\">Utilify (localStorage)</td>\n                                    <td style=\"padding: 0.65rem 0.6rem;\">Stores your preferred Dark/Light UI theme mode.</td>\n                                    <td style=\"padding: 0.65rem 0.6rem;\">Persistent</td>\n                                </tr>\n                                <tr style=\"border-bottom: 1px solid var(--border-color);\">\n                                    <td style=\"padding: 0.65rem 0.6rem; font-weight: 600;\">utilify_cookie_consent</td>\n                                    <td style=\"padding: 0.65rem 0.6rem;\">Utilify (localStorage)</td>\n                                    <td style=\"padding: 0.65rem 0.6rem;\">Records whether the user acknowledged the cookie banner.</td>\n                                    <td style=\"padding: 0.65rem 0.6rem;\">Persistent</td>\n                                </tr>\n                                <tr style=\"border-bottom: 1px solid var(--border-color);\">\n                                    <td style=\"padding: 0.65rem 0.6rem; font-weight: 600;\">_gads, __gpi</td>\n                                    <td style=\"padding: 0.65rem 0.6rem;\">Google AdSense</td>\n                                    <td style=\"padding: 0.65rem 0.6rem;\">Serves non-intrusive contextual/personalized advertisements.</td>\n                                    <td style=\"padding: 0.65rem 0.6rem;\">13 months</td>\n                                </tr>\n                                <tr>\n                                    <td style=\"padding: 0.65rem 0.6rem; font-weight: 600;\">IDE (doubleclick.net)</td>\n                                    <td style=\"padding: 0.65rem 0.6rem;\">Google DoubleClick</td>\n                                    <td style=\"padding: 0.65rem 0.6rem;\">Measures ad performance and prevents ad repetition.</td>\n                                    <td style=\"padding: 0.65rem 0.6rem;\">1 year</td>\n                                </tr>\n                            </tbody>\n                        </table>\n                    </div>\n                </div>\n            </article>" }} />
+    <div className="view-container" style={{ padding: '1rem 0 4.5rem 0' }}>
+      {/* Hero Header */}
+      <section className="about-hero glass-panel" style={{ textAlign: 'center', padding: '4rem 1.75rem', borderRadius: '20px', marginBottom: '3rem' }}>
+        <div style={{ display: 'inline-flex', alignItems: 'center', gap: '0.5rem', marginBottom: '1rem' }}>
+          <span className="glass-pill" style={{ color: '#f59e0b', borderColor: 'rgba(245, 158, 11, 0.3)', padding: '0.4rem 1rem' }}>
+            <BrandLogo size={16} showText={false} />
+            <span>TRANSPARENCY &amp; COMPLIANCE</span>
+          </span>
+        </div>
+        <h1 style={{ fontFamily: 'var(--font-heading)', fontSize: 'clamp(2.1rem, 4.2vw, 3rem)', fontWeight: 800, color: 'var(--text-color)', marginBottom: '0.85rem', letterSpacing: '-0.025em' }}>
+          Platform Disclaimer &amp; Cookie Audit
+        </h1>
+        <p style={{ fontSize: '1.05rem', color: 'var(--text-muted)', maxWidth: '750px', margin: '0 auto', lineHeight: 1.65 }}>
+          Transparency disclosures regarding calculation precision, client-side cryptographic safety, Google AdSense, and comprehensive cookie audits.
+        </p>
+        <div style={{ fontSize: '0.85rem', color: 'var(--text-muted)', marginTop: '1.25rem' }}>
+          Last Updated: November 2026 • Verified for AdSense Compliance
+        </div>
+      </section>
+
+      {/* Main Content Article */}
+      <article className="glass-panel" style={{ padding: '3rem 2.25rem', borderRadius: '20px' }}>
+        <div className="blog-content" style={{ lineHeight: 1.75, color: 'var(--text-color)' }}>
+          {/* Section 1 */}
+          <div className="glass-card" style={{ padding: '1.75rem', borderRadius: '16px', marginBottom: '2.5rem' }}>
+            <h2 style={{ fontSize: '1.35rem', fontWeight: 800, margin: '0 0 0.75rem 0', color: 'var(--text-color)', letterSpacing: '-0.02em' }}>
+              📊 1. Informational &amp; Technical Utility Disclaimer
+            </h2>
+            <p style={{ color: 'var(--text-muted)', fontSize: '0.95rem', margin: 0 }}>
+              The computational formulas, converters, and algorithms hosted on <strong>Utilify</strong> (<a href="https://utilify.co.in/" style={{ color: 'var(--primary-color)' }}>https://utilify.co.in/</a>) are provided for general educational, productivity, and developer utility purposes only. While our engineering team rigorously tests each tool for algorithmic accuracy across major browsers, we make no express guarantees regarding absolute perfection or fitness for specific legal filings.
+            </p>
+          </div>
+
+          {/* Section 2 */}
+          <h2 style={{ fontSize: '1.35rem', fontWeight: 800, marginTop: '2.5rem', marginBottom: '0.85rem', letterSpacing: '-0.02em' }}>
+            💰 2. Financial, Tax &amp; Academic Calculators Disclaimer
+          </h2>
+          <p style={{ color: 'var(--text-muted)', fontSize: '0.95rem', marginBottom: '1.5rem' }}>
+            Financial utilities on Utilify—including the <strong>GST Tax Calculator</strong>, <strong>EMI Loan Calculator</strong>, <strong>Simple Loan Calculator</strong>, and <strong>CGPA Calculator</strong>—produce mathematical estimates based on user-supplied variables.
+          </p>
+          <div className="glass-card" style={{ padding: '1.25rem', borderRadius: '12px', borderLeft: '4px solid #f59e0b', marginBottom: '2.5rem' }}>
+            <p style={{ margin: 0, fontSize: '0.92rem', color: 'var(--text-color)', fontWeight: 600 }}>
+              ⚠️ Not Certified Financial Advice: These calculators are intended as planning aids. They do not substitute for certified chartered accountancy, formal banking loan appraisals, or institutional academic transcripts.
+            </p>
+          </div>
+
+          {/* Section 3 */}
+          <h2 style={{ fontSize: '1.35rem', fontWeight: 800, marginTop: '2.5rem', marginBottom: '0.85rem', letterSpacing: '-0.02em' }}>
+            🔐 3. Cryptographic Safety &amp; Zero-Knowledge Keys
+          </h2>
+          <p style={{ color: 'var(--text-muted)', fontSize: '0.95rem', marginBottom: '1.5rem' }}>
+            Utilify offers client-side cryptographic functions including AES-GCM file encryption, SHA-256 / SHA-512 cryptographic hashing, and secure password generation powered by the browser&apos;s native W3C Web Cryptography API.
+          </p>
+          <div className="glass-card" style={{ padding: '1.25rem', borderRadius: '12px', borderLeft: '4px solid #ef4444', marginBottom: '2.5rem' }}>
+            <p style={{ margin: 0, fontSize: '0.92rem', color: 'var(--text-color)', fontWeight: 600 }}>
+              🛑 Irreversible Encryption Notice: Because Utilify retains zero server logs or secret keys, <strong>we cannot recover lost passwords or decrypt lost files under any circumstances</strong>. Always store your decryption keys securely.
+            </p>
+          </div>
+
+          {/* Section 4 */}
+          <h2 style={{ fontSize: '1.35rem', fontWeight: 800, marginTop: '2.5rem', marginBottom: '0.85rem', letterSpacing: '-0.02em' }}>
+            📢 4. Google AdSense Advertising Transparency
+          </h2>
+          <p style={{ color: 'var(--text-muted)', fontSize: '0.95rem', marginBottom: '2rem' }}>
+            Utilify is funded through non-intrusive advertisements served by <strong>Google AdSense</strong>. Google uses cookies to display ads relevant to previous web visits. Utilify strictly adheres to Google Publisher Policies, AdSense Terms, and Search Essentials guidelines.
+          </p>
+
+          {/* Section 5: Cookie Breakdown Table */}
+          <h2 style={{ fontSize: '1.35rem', fontWeight: 800, marginTop: '2.5rem', marginBottom: '0.85rem', letterSpacing: '-0.02em' }}>
+            🍪 5. Comprehensive Cookie &amp; Storage Audit
+          </h2>
+          <p style={{ color: 'var(--text-muted)', fontSize: '0.95rem', marginBottom: '1.5rem' }}>
+            Below is a complete, transparent audit of all cookies and browser storage keys utilized across Utilify:
+          </p>
+          <div style={{ overflowX: 'auto', marginBottom: '2.5rem' }}>
+            <table style={{ width: '100%', borderCollapse: 'collapse', fontSize: '0.88rem', textAlign: 'left' }}>
+              <thead>
+                <tr style={{ borderBottom: '2px solid var(--border-color)', background: 'rgba(99, 102, 241, 0.08)' }}>
+                  <th style={{ padding: '0.85rem 0.75rem', fontWeight: 700, color: 'var(--text-color)' }}>Storage Key / Cookie</th>
+                  <th style={{ padding: '0.85rem 0.75rem', fontWeight: 700, color: 'var(--text-color)' }}>Provider</th>
+                  <th style={{ padding: '0.85rem 0.75rem', fontWeight: 700, color: 'var(--text-color)' }}>Purpose</th>
+                  <th style={{ padding: '0.85rem 0.75rem', fontWeight: 700, color: 'var(--text-color)' }}>Retention</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr style={{ borderBottom: '1px solid var(--border-color)' }}>
+                  <td style={{ padding: '0.75rem', fontWeight: 600 }}><code>theme</code></td>
+                  <td style={{ padding: '0.75rem', color: 'var(--text-muted)' }}>Utilify (localStorage)</td>
+                  <td style={{ padding: '0.75rem', color: 'var(--text-muted)' }}>Stores Dark / Light UI theme selection</td>
+                  <td style={{ padding: '0.75rem', color: 'var(--text-muted)' }}>Persistent</td>
+                </tr>
+                <tr style={{ borderBottom: '1px solid var(--border-color)' }}>
+                  <td style={{ padding: '0.75rem', fontWeight: 600 }}><code>utilify_cookie_consent</code></td>
+                  <td style={{ padding: '0.75rem', color: 'var(--text-muted)' }}>Utilify (localStorage)</td>
+                  <td style={{ padding: '0.75rem', color: 'var(--text-muted)' }}>Tracks user acknowledgment of cookie consent</td>
+                  <td style={{ padding: '0.75rem', color: 'var(--text-muted)' }}>Persistent</td>
+                </tr>
+                <tr style={{ borderBottom: '1px solid var(--border-color)' }}>
+                  <td style={{ padding: '0.75rem', fontWeight: 600 }}><code>_gads, __gpi</code></td>
+                  <td style={{ padding: '0.75rem', color: 'var(--text-muted)' }}>Google AdSense</td>
+                  <td style={{ padding: '0.75rem', color: 'var(--text-muted)' }}>Serves non-intrusive contextual / personalized ads</td>
+                  <td style={{ padding: '0.75rem', color: 'var(--text-muted)' }}>13 Months</td>
+                </tr>
+                <tr>
+                  <td style={{ padding: '0.75rem', fontWeight: 600 }}><code>IDE</code> (doubleclick.net)</td>
+                  <td style={{ padding: '0.75rem', color: 'var(--text-muted)' }}>Google DoubleClick</td>
+                  <td style={{ padding: '0.75rem', color: 'var(--text-muted)' }}>Prevents ad fatigue and measures click performance</td>
+                  <td style={{ padding: '0.75rem', color: 'var(--text-muted)' }}>1 Year</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          {/* Contact */}
+          <div className="glass-card" style={{ padding: '1.5rem', borderRadius: '14px' }}>
+            <h3 style={{ fontSize: '1.1rem', fontWeight: 700, margin: '0 0 0.5rem 0', color: 'var(--text-color)' }}>
+              Need Clarification?
+            </h3>
+            <p style={{ margin: 0, fontSize: '0.92rem', color: 'var(--text-muted)' }}>
+              If you have any questions or require an algorithmic audit for your organization, reach out to <a href="mailto:support@utilify.co.in" style={{ color: 'var(--primary-color)', fontWeight: 600 }}>support@utilify.co.in</a>.
+            </p>
+          </div>
+        </div>
+      </article>
     </div>
   );
 }

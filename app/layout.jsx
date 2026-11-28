@@ -1,5 +1,6 @@
 import './globals.css';
 import Script from 'next/script';
+import BrandLogo from './components/BrandLogo';
 
 export const metadata = {
   metadataBase: new URL('https://utilify.co.in'),
@@ -50,16 +51,33 @@ export default function RootLayout({ children }) {
         />
       </head>
       <body>
+        {/* Ambient Morphic Glow Mesh (Hardware Accelerated) */}
+        <div className="background-effects" aria-hidden="true">
+          <div className="blob-1"></div>
+          <div className="blob-2"></div>
+          <div className="blob-3"></div>
+        </div>
+
         <div className="app-container">
-          {/* Global Header / Navbar */}
+          {/* Global Frosted Glass Header / Navbar */}
           <header className="global-navbar">
             <div className="nav-container">
-              <div className="nav-brand-group">
-                <a href="/" className="nav-logo" id="nav-logo">
-                  <span className="logo-spark">⚡</span>
-                  <span className="logo-text">Utilify</span>
+              <div className="nav-brand-group" style={{ display: 'flex', alignItems: 'center', gap: '0.85rem' }}>
+                <a href="/" className="nav-logo" id="nav-logo" style={{ textDecoration: 'none' }}>
+                  <BrandLogo size={32} showText={true} />
                 </a>
-                <span className="creator-badge">by Suyash Singh</span>
+                <span
+                  className="creator-badge glass-pill"
+                  style={{
+                    fontSize: '0.72rem',
+                    padding: '0.2rem 0.6rem',
+                    color: 'var(--text-muted)',
+                    letterSpacing: '0.02em',
+                    fontWeight: 600
+                  }}
+                >
+                  by Suyash Singh
+                </span>
               </div>
 
               <nav className="desktop-nav" aria-label="Main Navigation">
@@ -72,12 +90,13 @@ export default function RootLayout({ children }) {
                 <a href="/contact/" className="nav-link">Contact</a>
               </nav>
 
-              <div className="nav-actions">
+              <div className="nav-actions" style={{ display: 'flex', alignItems: 'center', gap: '0.65rem' }}>
                 <button
                   id="theme-toggle"
-                  className="theme-toggle-btn"
+                  className="theme-toggle-btn glass-pill"
                   aria-label="Toggle Dark and Light Theme"
                   title="Toggle Theme"
+                  style={{ padding: '0.45rem', width: '38px', height: '38px', justifyContent: 'center' }}
                 >
                   <span className="theme-icon light-icon" aria-hidden="true">☀️</span>
                   <span className="theme-icon dark-icon" aria-hidden="true">🌙</span>
@@ -85,13 +104,14 @@ export default function RootLayout({ children }) {
 
                 {/* Mobile Menu Button */}
                 <button
-                  className="mobile-nav-toggle"
+                  className="mobile-nav-toggle glass-pill"
                   id="mobile-nav-toggle"
                   aria-label="Toggle mobile menu"
                   aria-controls="mobile-nav-menu"
                   aria-expanded="false"
+                  style={{ padding: '0.45rem', width: '38px', height: '38px', justifyContent: 'center' }}
                 >
-                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                     <line x1="3" y1="12" x2="21" y2="12"></line>
                     <line x1="3" y1="6" x2="21" y2="6"></line>
                     <line x1="3" y1="18" x2="21" y2="18"></line>
@@ -121,68 +141,88 @@ export default function RootLayout({ children }) {
             {children}
           </main>
 
-          {/* Global Footer */}
-          <footer className="global-footer">
-            <div className="footer-container">
+          {/* Global Frosted Glass Footer */}
+          <footer className="global-footer glass-panel" style={{ marginTop: '5rem', borderRadius: '24px 24px 0 0', borderBottom: 'none' }}>
+            <div className="footer-container" style={{ padding: '3.5rem 2rem 2.5rem' }}>
               <div className="footer-col brand-col">
-                <div className="footer-brand">
-                  <span className="logo-spark">⚡</span>
-                  <span className="logo-text">Utilify</span>
+                <div className="footer-brand" style={{ marginBottom: '1rem' }}>
+                  <BrandLogo size={36} showText={true} />
                 </div>
-                <p className="footer-desc">
-                  The privacy-first client-side web utility suite. Over 70+ tools for PDF, images, developers, and creators—running 100% in your local browser memory with zero server uploads.
+                <p className="footer-desc" style={{ fontSize: '0.9rem', lineHeight: 1.6, color: 'var(--text-muted)' }}>
+                  The privacy-first client-side computing suite. Over 70+ professional tools executing 100% locally in browser memory with zero server uploads and zero data logging.
                 </p>
-                <div className="footer-badges">
-                  <span className="footer-badge">🔒 100% In-Memory RAM</span>
-                  <span className="footer-badge">⚡ Zero Cloud Uploads</span>
-                  <span className="footer-badge">🛡️ Client-Side WASM</span>
+                <div className="footer-badges" style={{ display: 'flex', flexWrap: 'wrap', gap: '0.5rem', marginTop: '1.25rem' }}>
+                  <span className="glass-pill" style={{ fontSize: '0.76rem', color: '#10b981' }}>🔒 In-Memory RAM</span>
+                  <span className="glass-pill" style={{ fontSize: '0.76rem', color: '#0ea5e9' }}>⚡ Zero Cloud Storage</span>
+                  <span className="glass-pill" style={{ fontSize: '0.76rem', color: '#a855f7' }}>🛡️ Wasm Accelerated</span>
                 </div>
               </div>
 
               <div className="footer-col">
-                <h4 className="footer-heading">Top PDF Tools</h4>
-                <ul className="footer-links">
-                  <li><a href="/tools/sign-pdf/">Sign PDF Online Free</a></li>
-                  <li><a href="/tools/jpg-to-pdf/">JPG to PDF Converter</a></li>
-                  <li><a href="/tools/pdf-to-jpg/">PDF to JPG Converter</a></li>
-                  <li><a href="/tools/pdf-to-text/">PDF to Text Extractor</a></li>
-                  <li><a href="/tools/merge-pdf/">Merge PDF Documents</a></li>
-                  <li><a href="/tools/compress-pdf/">Compress PDF File Size</a></li>
-                  <li><a href="/tools/watermark-pdf/">Watermark PDF Online</a></li>
+                <h4 className="footer-heading" style={{ fontSize: '1rem', fontWeight: 700, letterSpacing: '0.02em', color: 'var(--text-color)', marginBottom: '1.25rem' }}>
+                  Top PDF Tools
+                </h4>
+                <ul className="footer-links" style={{ listStyle: 'none', padding: 0, margin: 0, display: 'flex', flexDirection: 'column', gap: '0.65rem' }}>
+                  <li><a href="/tools/sign-pdf/" style={{ textDecoration: 'none', color: 'var(--text-muted)', fontSize: '0.9rem' }}>Sign PDF Online Free</a></li>
+                  <li><a href="/tools/jpg-to-pdf/" style={{ textDecoration: 'none', color: 'var(--text-muted)', fontSize: '0.9rem' }}>JPG to PDF Converter</a></li>
+                  <li><a href="/tools/pdf-to-jpg/" style={{ textDecoration: 'none', color: 'var(--text-muted)', fontSize: '0.9rem' }}>PDF to JPG Converter</a></li>
+                  <li><a href="/tools/pdf-to-text/" style={{ textDecoration: 'none', color: 'var(--text-muted)', fontSize: '0.9rem' }}>PDF to Text Extractor</a></li>
+                  <li><a href="/tools/merge-pdf/" style={{ textDecoration: 'none', color: 'var(--text-muted)', fontSize: '0.9rem' }}>Merge PDF Documents</a></li>
+                  <li><a href="/tools/compress-pdf/" style={{ textDecoration: 'none', color: 'var(--text-muted)', fontSize: '0.9rem' }}>Compress PDF File Size</a></li>
+                  <li><a href="/tools/watermark-pdf/" style={{ textDecoration: 'none', color: 'var(--text-muted)', fontSize: '0.9rem' }}>Watermark PDF Online</a></li>
                 </ul>
               </div>
 
               <div className="footer-col">
-                <h4 className="footer-heading">Creator &amp; Dev Tools</h4>
-                <ul className="footer-links">
-                  <li><a href="/tools/youtube-thumbnail-downloader/">YouTube Thumbnail Downloader</a></li>
-                  <li><a href="/tools/instagram-font-generator/">Instagram Font Generator</a></li>
-                  <li><a href="/tools/youtube-tag-extractor/">YouTube Tag Extractor</a></li>
-                  <li><a href="/tools/custom-qr-code-generator/">Custom QR Code Maker</a></li>
-                  <li><a href="/tools/json-prettifier-validator/">JSON Prettifier &amp; Validator</a></li>
-                  <li><a href="/tools/jwt-debugger-decoder-encoder/">JWT Debugger &amp; Decoder</a></li>
-                  <li><a href="/tools/dockerfile-generator-builder/">Dockerfile Generator</a></li>
+                <h4 className="footer-heading" style={{ fontSize: '1rem', fontWeight: 700, letterSpacing: '0.02em', color: 'var(--text-color)', marginBottom: '1.25rem' }}>
+                  Creator &amp; Dev Tools
+                </h4>
+                <ul className="footer-links" style={{ listStyle: 'none', padding: 0, margin: 0, display: 'flex', flexDirection: 'column', gap: '0.65rem' }}>
+                  <li><a href="/tools/youtube-thumbnail-downloader/" style={{ textDecoration: 'none', color: 'var(--text-muted)', fontSize: '0.9rem' }}>YouTube Thumbnail Downloader</a></li>
+                  <li><a href="/tools/instagram-font-generator/" style={{ textDecoration: 'none', color: 'var(--text-muted)', fontSize: '0.9rem' }}>Instagram Font Generator</a></li>
+                  <li><a href="/tools/youtube-tag-extractor/" style={{ textDecoration: 'none', color: 'var(--text-muted)', fontSize: '0.9rem' }}>YouTube Tag Extractor</a></li>
+                  <li><a href="/tools/custom-qr-code-generator/" style={{ textDecoration: 'none', color: 'var(--text-muted)', fontSize: '0.9rem' }}>Custom QR Code Maker</a></li>
+                  <li><a href="/tools/json-prettifier-validator/" style={{ textDecoration: 'none', color: 'var(--text-muted)', fontSize: '0.9rem' }}>JSON Prettifier &amp; Validator</a></li>
+                  <li><a href="/tools/jwt-debugger-decoder-encoder/" style={{ textDecoration: 'none', color: 'var(--text-muted)', fontSize: '0.9rem' }}>JWT Debugger &amp; Decoder</a></li>
+                  <li><a href="/tools/dockerfile-generator-builder/" style={{ textDecoration: 'none', color: 'var(--text-muted)', fontSize: '0.9rem' }}>Dockerfile Generator</a></li>
                 </ul>
               </div>
 
               <div className="footer-col">
-                <h4 className="footer-heading">Transparency &amp; Legal</h4>
-                <ul className="footer-links">
-                  <li><a href="/about/">About Utilify</a></li>
-                  <li><a href="/privacy/">Privacy Policy</a></li>
-                  <li><a href="/terms/">Terms of Service</a></li>
-                  <li><a href="/disclaimer/">Disclaimer</a></li>
-                  <li><a href="/contact/">Contact Us</a></li>
-                  <li><a href="/sitemap/">Visual Sitemap</a></li>
-                  <li><a href="/.well-known/ard.json">ARD Manifest (AI Discovery)</a></li>
-                  <li><a href="/llms.txt">LLMs Documentation</a></li>
+                <h4 className="footer-heading" style={{ fontSize: '1rem', fontWeight: 700, letterSpacing: '0.02em', color: 'var(--text-color)', marginBottom: '1.25rem' }}>
+                  Transparency &amp; Legal
+                </h4>
+                <ul className="footer-links" style={{ listStyle: 'none', padding: 0, margin: 0, display: 'flex', flexDirection: 'column', gap: '0.65rem' }}>
+                  <li><a href="/about/" style={{ textDecoration: 'none', color: 'var(--text-muted)', fontSize: '0.9rem' }}>About Utilify</a></li>
+                  <li><a href="/privacy/" style={{ textDecoration: 'none', color: 'var(--text-muted)', fontSize: '0.9rem' }}>Privacy Policy</a></li>
+                  <li><a href="/terms/" style={{ textDecoration: 'none', color: 'var(--text-muted)', fontSize: '0.9rem' }}>Terms of Service</a></li>
+                  <li><a href="/disclaimer/" style={{ textDecoration: 'none', color: 'var(--text-muted)', fontSize: '0.9rem' }}>Disclaimer</a></li>
+                  <li><a href="/contact/" style={{ textDecoration: 'none', color: 'var(--text-muted)', fontSize: '0.9rem' }}>Contact Us</a></li>
+                  <li><a href="/sitemap/" style={{ textDecoration: 'none', color: 'var(--text-muted)', fontSize: '0.9rem' }}>Visual Sitemap</a></li>
+                  <li><a href="/.well-known/ard.json" style={{ textDecoration: 'none', color: 'var(--text-muted)', fontSize: '0.9rem' }}>ARD Manifest (AI Discovery)</a></li>
+                  <li><a href="/llms.txt" style={{ textDecoration: 'none', color: 'var(--text-muted)', fontSize: '0.9rem' }}>LLMs Documentation</a></li>
                 </ul>
               </div>
             </div>
 
-            <div className="footer-bottom">
-              <p>© {new Date().getFullYear()} Utilify. All rights reserved. Client-side tools engineered for pure privacy.</p>
-              <p className="footer-attribution">Built by <strong>Rushikesh Wagh</strong> &amp; <strong>Suyash Singh</strong>.</p>
+            <div
+              className="footer-bottom"
+              style={{
+                borderTop: '1px solid rgba(255, 255, 255, 0.08)',
+                padding: '1.75rem 2rem',
+                display: 'flex',
+                alignItems: 'center',
+                justifyContent: 'space-between',
+                flexWrap: 'wrap',
+                gap: '1rem',
+                fontSize: '0.85rem',
+                color: 'var(--text-muted)'
+              }}
+            >
+              <p style={{ margin: 0 }}>© {new Date().getFullYear()} Utilify. All rights reserved. Zero-cloud-upload architecture.</p>
+              <p className="footer-attribution" style={{ margin: 0 }}>
+                Engineered with precision by <strong>Rushikesh Wagh</strong> &amp; <strong>Suyash Singh</strong>.
+              </p>
             </div>
           </footer>
         </div>
@@ -190,22 +230,17 @@ export default function RootLayout({ children }) {
         {/* Global GDPR & Google AdSense Cookie Consent Notice Banner */}
         <div
           id="cookie-consent-banner"
-          className="cookie-consent-banner"
+          className="cookie-consent-banner glass-panel"
           style={{
             display: 'none',
             position: 'fixed',
-            bottom: '20px',
+            bottom: '24px',
             left: '20px',
             right: '20px',
-            maxWidth: '540px',
+            maxWidth: '560px',
             margin: '0 auto',
-            background: 'var(--bg-card)',
-            border: '1px solid var(--border-color)',
-            boxShadow: '0 16px 40px rgba(0,0,0,0.35)',
-            borderRadius: '12px',
-            padding: '1.25rem',
-            zIndex: 99999,
-            backdropFilter: 'blur(10px)'
+            padding: '1.35rem',
+            zIndex: 99999
           }}
         >
           <div style={{ display: 'flex', alignItems: 'flex-start', gap: '0.85rem' }}>
@@ -214,36 +249,32 @@ export default function RootLayout({ children }) {
               <h4 style={{ margin: '0 0 0.35rem 0', fontSize: '0.95rem', fontWeight: 700, color: 'var(--text-color)' }}>
                 Cookie &amp; Advertising Notice
               </h4>
-              <p style={{ margin: '0 0 0.85rem 0', fontSize: '0.82rem', color: 'var(--text-muted)', lineHeight: 1.5 }}>
-                Utilify uses cookies and local storage to personalize your experience, remember theme preferences, and deliver non-intrusive advertisements via Google AdSense. All document and file computations remain 100% private in local device RAM. Read our <a href="/privacy/" style={{ color: 'var(--indigo)', textDecoration: 'underline' }}>Privacy Policy</a>.
+              <p style={{ margin: '0 0 0.85rem 0', fontSize: '0.84rem', color: 'var(--text-muted)', lineHeight: 1.55 }}>
+                Utilify uses cookies and local storage to remember theme preferences and serve non-intrusive ads via Google AdSense. All document and file conversions execute 100% locally in device RAM. Read our <a href="/privacy/" style={{ color: 'var(--indigo)', textDecoration: 'underline' }}>Privacy Policy</a>.
               </p>
               <div style={{ display: 'flex', gap: '0.65rem', flexWrap: 'wrap' }}>
                 <button
                   id="cookie-accept-btn"
+                  className="primary-btn"
                   style={{
-                    background: 'var(--indigo)',
-                    color: '#ffffff',
-                    border: 'none',
-                    borderRadius: '6px',
-                    padding: '0.45rem 1rem',
+                    padding: '0.45rem 1.15rem',
                     fontSize: '0.82rem',
                     fontWeight: 600,
-                    cursor: 'pointer'
+                    cursor: 'pointer',
+                    borderRadius: '8px'
                   }}
                 >
                   Accept All Cookies
                 </button>
                 <button
                   id="cookie-essential-btn"
+                  className="secondary-btn"
                   style={{
-                    background: 'transparent',
-                    color: 'var(--text-muted)',
-                    border: '1px solid var(--border-color)',
-                    borderRadius: '6px',
-                    padding: '0.45rem 0.85rem',
+                    padding: '0.45rem 0.95rem',
                     fontSize: '0.82rem',
                     fontWeight: 500,
-                    cursor: 'pointer'
+                    cursor: 'pointer',
+                    borderRadius: '8px'
                   }}
                 >
                   Essential Only

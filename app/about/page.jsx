@@ -1,3 +1,5 @@
+import BrandLogo from '../components/BrandLogo';
+
 export const metadata = {
   title: "About Utilify - Client-Side Privacy-First Web Platform",
   description: "Learn about Utilify, a zero-cloud-storage web utility suite executing 70+ tools 100% locally in your browser memory for pure privacy.",
@@ -8,8 +10,107 @@ export const metadata = {
 
 export default function AboutPage() {
   return (
-    <div className="view-container" style={{ padding: '2rem 0' }}>
-      <div dangerouslySetInnerHTML={{ __html: "<section class=\"about-hero\" style=\"text-align: center; padding: 4rem 2rem; background: var(--bg-hover); border-radius: 12px; margin-bottom: 2rem;\">\n                <h2 style=\"font-family: var(--font-heading); font-size: 2.5rem; font-weight: 800; color: var(--text-color); margin-bottom: 1rem;\">About Utilify (Utilify AI)</h2>\n                <p style=\"font-size: 1.1rem; color: var(--text-muted); max-width: 750px; margin: 0 auto;\">Pioneering offline-first web computing with 63+ professional utilities for creators, developers, and businesses—engineered for speed, algorithmic accuracy, and 100% client-side privacy.</p>\n                <div style=\"font-size:0.85rem; color:var(--text-muted); margin-top:1rem;\">Founded &amp; Maintained by <strong>Rushikesh Wagh</strong> • Co-Designed by <strong>Suyash Singh</strong></div>\n            </section>\n            <article class=\"blog-card\" style=\"margin-top: 0;\">\n                <div class=\"blog-content\">\n                    <h3>🌟 Our Origin &amp; The Privacy Crisis in Web Utilities</h3>\n                    <p>Every single day, millions of creators, software engineers, and remote professionals use online tools to perform everyday tasks: convert an image to a PDF, sign an NDA contract, inspect a JSON payload, format text for social media, or generate a secure password. Tragically, the overwhelming majority of traditional web utilities operate on an antiquated and hazardous model: <strong>they force users to upload their confidential files to remote third-party cloud servers</strong>.</p>\n                    <p>This server-dependent architecture creates massive privacy vulnerabilities: sensitive legal contracts, corporate financial spreadsheets, personal identification photos, and proprietary source code are transmitted across public networks and stored on cloud disks. These databases are vulnerable to data breaches, unauthorized employee access, and corporate data harvesting.</p>\n                    <p><strong>Utilify was founded to permanently solve this problem.</strong> Built on the foundational engineering philosophy of <em>\"Local Execution First, Zero Remote Knowledge\"</em>, Utilify brings desktop-grade computing power straight into your web browser sandbox. Every single operation—whether encrypting a PDF with AES, signing a contract, compressing high-resolution photos, or decoding cryptographic tokens—executes <strong>100% client-side in your device's local memory (RAM)</strong>.</p>\n\n                    <h3>⚡ The Technical Architecture Behind Utilify</h3>\n                    <p>Building high-performance client-side utilities capable of handling large binary files and complex computations without a backend server requires bleeding-edge web technologies:</p>\n                    <ul>\n                        <li><strong>WebAssembly (Wasm) Engine:</strong> By running compiled binary bytecode directly inside modern browser runtimes, our PDF manipulation and image compression algorithms achieve near-native C/C++ execution speeds without hardware throttling.</li>\n                        <li><strong>W3C Web Cryptography API:</strong> Cryptographic hashing (SHA-256, SHA-512) and symmetric encryption (AES-GCM/CBC) utilize your operating system’s hardware-accelerated cryptographic primitives, guaranteeing mathematically verified security without key transmission.</li>\n                        <li><strong>HTML5 Canvas &amp; Vector Rasterization:</strong> Document previewing, digital signature stamping, and image conversion are handled via hardware-accelerated 2D canvas contexts, ensuring pixel-perfect fidelity and instant responsiveness.</li>\n                        <li><strong>Ephemeral In-Memory Lifecycle:</strong> Files and inputs exist exclusively within your browser's transient memory heap. The moment you refresh the page or navigate away, the browser's native garbage collector irreversibly destroys all memory buffers.</li>\n                    </ul>\n\n                    <h3>👥 Engineering &amp; Design Leadership</h3>\n                    <div style=\"display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.5rem; margin: 1.5rem 0 2rem;\">\n                        <div style=\"padding: 1.5rem; background: var(--bg-hover); border-radius: 12px; border: 1px solid var(--border-color);\">\n                            <div style=\"font-size: 2rem; margin-bottom: 0.5rem;\">👨‍💻</div>\n                            <h4 style=\"margin: 0 0 0.35rem 0; font-size: 1.15rem; color: var(--text-color);\">Rushikesh Wagh</h4>\n                            <div style=\"font-size: 0.85rem; color: var(--indigo); font-weight: 600; margin-bottom: 0.75rem;\">Founder, Lead Systems Architect &amp; Software Engineer</div>\n                            <p style=\"font-size: 0.88rem; color: var(--text-muted); line-height: 1.6; margin: 0;\">\n                                Specializing in full-stack architecture, client-side cryptography, and distributed systems. Rushikesh architected Utilify's offline-first execution framework, ensuring that all 70+ tools operate without network dependencies, data storage, or server bottlenecks.\n                            </p>\n                        </div>\n                        <div style=\"padding: 1.5rem; background: var(--bg-hover); border-radius: 12px; border: 1px solid var(--border-color);\">\n                            <div style=\"font-size: 2rem; margin-bottom: 0.5rem;\">🎨</div>\n                            <h4 style=\"margin: 0 0 0.35rem 0; font-size: 1.15rem; color: var(--text-color);\">Suyash Singh</h4>\n                            <div style=\"font-size: 0.85rem; color: var(--indigo); font-weight: 600; margin-bottom: 0.75rem;\">Co-Designer &amp; UI/UX Director</div>\n                            <p style=\"font-size: 0.88rem; color: var(--text-muted); line-height: 1.6; margin: 0;\">\n                                Passionate about ergonomic interface design, design tokens, and digital accessibility. Suyash engineered Utilify's Executive dark-mode aesthetics, responsive typography scales, and WCAG 2.1 AA accessibility standards for effortless multi-device usage.\n                            </p>\n                        </div>\n                    </div>\n\n                    <h3>🛡️ Editorial Standards &amp; Quality Verification</h3>\n                    <p>Maintaining a platform of 70+ utilities requires ongoing curation, rigorous mathematical verification, and structural maintenance. Every tool on Utilify is subject to strict quality assurance:</p>\n                    <ul>\n                        <li><strong>Algorithmic Validation:</strong> Cryptographic tools are verified against official NIST (National Institute of Standards and Technology) test vectors. Calculators (GST, EMI, CGPA, Attendance) are audited against statutory financial formulas.</li>\n                        <li><strong>Multi-Browser Compatibility:</strong> Verified across the latest versions of Chromium (Google Chrome, Microsoft Edge, Brave), Gecko (Mozilla Firefox), and WebKit (Apple Safari on iOS and macOS).</li>\n                        <li><strong>Zero Monetization Paywalls:</strong> We believe essential computing tools should be accessible to everyone worldwide—from students in developing nations to remote engineers—without credit cards, trial expirations, or file watermarks.</li>\n                    </ul>\n\n                    <h3>🏢 Community, Feedback &amp; Contact</h3>\n                    <p>Utilify is continuously evolving. We welcome feature requests, technical bug reports, security disclosures, and suggestions from developers and creators across the world. Reach our core engineering team directly through our <a href=\"/contact/\">Contact Us Page</a> or via email at <a href=\"mailto:support@utilify.co.in\">support@utilify.co.in</a>.</p>\n                </div>\n            </article>" }} />
+    <div className="view-container" style={{ padding: '1rem 0 4.5rem 0' }}>
+      {/* Hero */}
+      <section className="about-hero glass-panel" style={{ textAlign: 'center', padding: '4rem 1.75rem', borderRadius: '20px', marginBottom: '3rem' }}>
+        <div style={{ display: 'inline-flex', alignItems: 'center', gap: '0.5rem', marginBottom: '1rem' }}>
+          <span className="glass-pill" style={{ color: 'var(--indigo)', borderColor: 'rgba(99, 102, 241, 0.3)', padding: '0.4rem 1rem' }}>
+            <BrandLogo size={16} showText={false} />
+            <span>ORIGIN &amp; MISSION</span>
+          </span>
+        </div>
+        <h1 style={{ fontFamily: 'var(--font-heading)', fontSize: 'clamp(2.1rem, 4.2vw, 3rem)', fontWeight: 800, color: 'var(--text-color)', marginBottom: '0.85rem', letterSpacing: '-0.025em' }}>
+          About Utilify
+        </h1>
+        <p style={{ fontSize: '1.05rem', color: 'var(--text-muted)', maxWidth: '750px', margin: '0 auto', lineHeight: 1.65 }}>
+          Pioneering offline-first web computing with 70+ professional utilities for creators, developers, and businesses—engineered for speed, algorithmic accuracy, and 100% client-side privacy.
+        </p>
+        <div style={{ fontSize: '0.88rem', color: 'var(--text-muted)', marginTop: '1.25rem' }}>
+          Founded &amp; Maintained by <strong>Rushikesh Wagh</strong> • Co-Designed by <strong>Suyash Singh</strong>
+        </div>
+      </section>
+
+      {/* Main Content Article */}
+      <article className="glass-panel" style={{ padding: '3rem 2.25rem', borderRadius: '20px' }}>
+        <div className="blog-content" style={{ lineHeight: 1.7, color: 'var(--text-color)' }}>
+          <h2 style={{ fontSize: '1.45rem', fontWeight: 800, marginBottom: '0.85rem', letterSpacing: '-0.02em' }}>
+            🌟 The Privacy Crisis in Web Utilities &amp; Our Origin
+          </h2>
+          <p style={{ color: 'var(--text-muted)', fontSize: '0.96rem', marginBottom: '1.5rem', lineHeight: 1.65 }}>
+            Every single day, millions of creators, software engineers, and remote professionals use online tools to perform everyday tasks: convert an image to a PDF, sign an NDA contract, inspect a JSON payload, format text for social media, or generate a secure password. Tragically, the overwhelming majority of traditional web utilities operate on an antiquated and hazardous model: <strong>they force users to upload their confidential files to remote third-party cloud servers</strong>.
+          </p>
+          <p style={{ color: 'var(--text-muted)', fontSize: '0.96rem', marginBottom: '2rem', lineHeight: 1.65 }}>
+            This server-dependent architecture creates massive privacy vulnerabilities: sensitive legal contracts, corporate financial spreadsheets, personal identification photos, and proprietary source code are transmitted across public networks and stored on cloud disks. These databases are vulnerable to data breaches, unauthorized employee access, and corporate data harvesting.
+          </p>
+          <div className="glass-card" style={{ padding: '1.5rem', borderRadius: '14px', borderLeft: '4px solid var(--primary-color)', marginBottom: '2.5rem' }}>
+            <p style={{ margin: 0, fontSize: '0.95rem', fontWeight: 600, color: 'var(--text-color)' }}>
+              &ldquo;Utilify was founded to permanently solve this problem. Built on the foundational engineering philosophy of &lsquo;Local Execution First, Zero Remote Knowledge&rsquo;, Utilify brings desktop-grade computing power straight into your web browser sandbox. Every single operation executes 100% client-side in your device&apos;s local memory (RAM).&rdquo;
+            </p>
+          </div>
+
+          <h3 style={{ fontSize: '1.35rem', fontWeight: 800, marginTop: '2.5rem', marginBottom: '1rem', letterSpacing: '-0.02em' }}>
+            ⚡ The Technical Architecture Behind Utilify
+          </h3>
+          <p style={{ color: 'var(--text-muted)', fontSize: '0.96rem', marginBottom: '1.5rem', lineHeight: 1.65 }}>
+            Building high-performance client-side utilities capable of handling large binary files and complex computations without a backend server requires bleeding-edge web technologies:
+          </p>
+          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(260px, 1fr))', gap: '1.25rem', marginBottom: '2.5rem' }}>
+            <div className="glass-card" style={{ padding: '1.35rem', borderRadius: '12px' }}>
+              <h4 style={{ margin: '0 0 0.35rem 0', fontSize: '1.02rem', fontWeight: 700 }}>WebAssembly (Wasm) Engine</h4>
+              <p style={{ margin: 0, fontSize: '0.88rem', color: 'var(--text-muted)', lineHeight: 1.55 }}>
+                Running compiled binary bytecode directly inside modern browser runtimes achieves near-native C/C++ execution speeds without hardware throttling.
+              </p>
+            </div>
+            <div className="glass-card" style={{ padding: '1.35rem', borderRadius: '12px' }}>
+              <h4 style={{ margin: '0 0 0.35rem 0', fontSize: '1.02rem', fontWeight: 700 }}>W3C Web Cryptography API</h4>
+              <p style={{ margin: 0, fontSize: '0.88rem', color: 'var(--text-muted)', lineHeight: 1.55 }}>
+                Cryptographic hashing (SHA-256) and AES encryption utilize your OS hardware-accelerated cryptographic primitives, guaranteeing mathematically verified security.
+              </p>
+            </div>
+            <div className="glass-card" style={{ padding: '1.35rem', borderRadius: '12px' }}>
+              <h4 style={{ margin: '0 0 0.35rem 0', fontSize: '1.02rem', fontWeight: 700 }}>HTML5 Canvas Rasterization</h4>
+              <p style={{ margin: 0, fontSize: '0.88rem', color: 'var(--text-muted)', lineHeight: 1.55 }}>
+                Document previewing, signature stamping, and image conversion are handled via 2D canvas contexts, ensuring pixel-perfect fidelity.
+              </p>
+            </div>
+            <div className="glass-card" style={{ padding: '1.35rem', borderRadius: '12px' }}>
+              <h4 style={{ margin: '0 0 0.35rem 0', fontSize: '1.02rem', fontWeight: 700 }}>Ephemeral In-Memory Heap</h4>
+              <p style={{ margin: 0, fontSize: '0.88rem', color: 'var(--text-muted)', lineHeight: 1.55 }}>
+                Files exist exclusively in transient memory. The moment you refresh or close the tab, the browser garbage collector irreversibly destroys all memory buffers.
+              </p>
+            </div>
+          </div>
+
+          <h3 style={{ fontSize: '1.35rem', fontWeight: 800, marginTop: '2.5rem', marginBottom: '1.25rem', letterSpacing: '-0.02em' }}>
+            👥 Engineering &amp; Design Leadership
+          </h3>
+          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: '1.5rem', margin: '1.5rem 0 2.5rem' }}>
+            <div className="glass-card" style={{ padding: '1.75rem', borderRadius: '16px' }}>
+              <div style={{ fontSize: '2.2rem', marginBottom: '0.65rem' }}>👨‍💻</div>
+              <h4 style={{ margin: '0 0 0.25rem 0', fontSize: '1.2rem', fontWeight: 700, color: 'var(--text-color)' }}>Rushikesh Wagh</h4>
+              <div style={{ fontSize: '0.85rem', color: 'var(--indigo)', fontWeight: 700, marginBottom: '0.85rem' }}>Founder, Lead Systems Architect &amp; Software Engineer</div>
+              <p style={{ fontSize: '0.9rem', color: 'var(--text-muted)', lineHeight: 1.6, margin: 0 }}>
+                Specializing in full-stack architecture, client-side cryptography, and distributed systems. Rushikesh architected Utilify&apos;s offline-first execution framework, ensuring that all 70+ tools operate without network dependencies, data storage, or server bottlenecks.
+              </p>
+            </div>
+            <div className="glass-card" style={{ padding: '1.75rem', borderRadius: '16px' }}>
+              <div style={{ fontSize: '2.2rem', marginBottom: '0.65rem' }}>🎨</div>
+              <h4 style={{ margin: '0 0 0.25rem 0', fontSize: '1.2rem', fontWeight: 700, color: 'var(--text-color)' }}>Suyash Singh</h4>
+              <div style={{ fontSize: '0.85rem', color: 'var(--indigo)', fontWeight: 700, marginBottom: '0.85rem' }}>Co-Designer &amp; UI/UX Director</div>
+              <p style={{ fontSize: '0.9rem', color: 'var(--text-muted)', lineHeight: 1.6, margin: 0 }}>
+                Passionate about ergonomic interface design, design tokens, and digital accessibility. Suyash engineered Utilify&apos;s Executive dark-mode aesthetics, responsive typography scales, and WCAG 2.1 AA accessibility standards for effortless multi-device usage.
+              </p>
+            </div>
+          </div>
+
+          <h3 style={{ fontSize: '1.35rem', fontWeight: 800, marginTop: '2.5rem', marginBottom: '1rem', letterSpacing: '-0.02em' }}>
+            🛡️ Editorial Standards &amp; Quality Verification
+          </h3>
+          <p style={{ color: 'var(--text-muted)', fontSize: '0.96rem', lineHeight: 1.65 }}>
+            Every tool on Utilify is subject to strict mathematical verification and ongoing structural maintenance. Cryptographic tools are verified against official NIST test vectors; financial calculators are audited against statutory formulas; and all tools are tested across Chromium, Gecko, and WebKit browser engines.
+          </p>
+        </div>
+      </article>
     </div>
   );
 }
