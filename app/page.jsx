@@ -60,42 +60,73 @@ export default function HomePage() {
 
   const trendingSpotlight = [
     {
-      icon: '💻',
+      icon: (
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--indigo)" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+          <polyline points="16 18 22 12 16 6"></polyline>
+          <polyline points="8 6 2 12 8 18"></polyline>
+        </svg>
+      ),
       name: 'Code to Image Converter',
       slug: 'code-to-image-converter',
       category: 'Code & DevOps',
       desc: 'Turn code into clean syntax screenshot images with macOS window dots and gradients.'
     },
     {
-      icon: '🐦',
+      icon: (
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--indigo)" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+          <path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"></path>
+        </svg>
+      ),
       name: 'Tweet to Image Converter',
       slug: 'tweet-to-image-converter',
       category: 'Social Creator',
       desc: 'Create realistic Twitter / X post mockups with custom avatar, verified badge, and likes.'
     },
     {
-      icon: '✍️',
+      icon: (
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--indigo)" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+          <path d="M12 20h9"></path>
+          <path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"></path>
+        </svg>
+      ),
       name: 'Sign PDF Online Free',
       slug: 'sign-pdf',
       category: 'PDF & Docs',
       desc: 'Draw, type, or upload digital signatures and place them anywhere on PDF contracts.'
     },
     {
-      icon: '📖',
+      icon: (
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--indigo)" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+          <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path>
+          <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path>
+        </svg>
+      ),
       name: 'Bionic Reading Converter',
       slug: 'bionic-reading-converter',
       category: 'Text & Content',
       desc: 'Convert plain text into bionic reading format by bolding fixation letters to speed up reading.'
     },
     {
-      icon: '🪟',
+      icon: (
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--indigo)" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+          <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+          <polyline points="2 17 12 22 22 17"></polyline>
+          <polyline points="2 12 12 17 22 12"></polyline>
+        </svg>
+      ),
       name: 'CSS Glassmorphism Generator',
       slug: 'css-glassmorphism-generator',
       category: 'CSS & Design',
       desc: 'Design frosted glass UI cards with real-time blur, opacity, border, and CSS export.'
     },
     {
-      icon: '🖨️',
+      icon: (
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--indigo)" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+          <polyline points="6 9 6 2 18 2 18 9"></polyline>
+          <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path>
+          <rect x="6" y="14" width="12" height="8"></rect>
+        </svg>
+      ),
       name: 'Make PDF Look Scanned',
       slug: 'make-pdf-look-scanned',
       category: 'PDF & Docs',
@@ -205,11 +236,11 @@ export default function HomePage() {
                 textDecoration: 'none'
               }}
             >
-              💻 Code to Image
+              Code to Image
             </a>
           </div>
 
-          {/* Clean 4-Item Feature Grid */}
+          {/* Clean 4-Item Feature Grid (Pure SVG Vector Icons) */}
           <div
             style={{
               display: 'grid',
@@ -221,19 +252,31 @@ export default function HomePage() {
             }}
           >
             <div>
-              <div style={{ fontWeight: 700, fontSize: '0.98rem', color: 'var(--text-color)' }}>🔒 Zero Uploads</div>
+              <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '0.45rem', fontWeight: 700, fontSize: '0.98rem', color: 'var(--text-color)', marginBottom: '0.2rem' }}>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--indigo)" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
+                <span>Zero Uploads</span>
+              </div>
               <div style={{ fontSize: '0.8rem', color: 'var(--text-muted)' }}>Executes in browser RAM</div>
             </div>
             <div>
-              <div style={{ fontWeight: 700, fontSize: '0.98rem', color: 'var(--text-color)' }}>⚡ Instant Processing</div>
+              <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '0.45rem', fontWeight: 700, fontSize: '0.98rem', color: 'var(--text-color)', marginBottom: '0.2rem' }}>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--indigo)" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon></svg>
+                <span>Instant Speed</span>
+              </div>
               <div style={{ fontSize: '0.8rem', color: 'var(--text-muted)' }}>Near-native Wasm speed</div>
             </div>
             <div>
-              <div style={{ fontWeight: 700, fontSize: '0.98rem', color: 'var(--text-color)' }}>✨ 100% Free Forever</div>
+              <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '0.45rem', fontWeight: 700, fontSize: '0.98rem', color: 'var(--text-color)', marginBottom: '0.2rem' }}>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--indigo)" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="9 11 12 14 22 4"></polyline></svg>
+                <span>100% Free Forever</span>
+              </div>
               <div style={{ fontSize: '0.8rem', color: 'var(--text-muted)' }}>No credit card or paywalls</div>
             </div>
             <div>
-              <div style={{ fontWeight: 700, fontSize: '0.98rem', color: 'var(--text-color)' }}>🛡️ Zero Registration</div>
+              <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '0.45rem', fontWeight: 700, fontSize: '0.98rem', color: 'var(--text-color)', marginBottom: '0.2rem' }}>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--indigo)" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+                <span>Zero Registration</span>
+              </div>
               <div style={{ fontSize: '0.8rem', color: 'var(--text-muted)' }}>No tracking or sign-up</div>
             </div>
           </div>

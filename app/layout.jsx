@@ -41,7 +41,7 @@ export const metadata = {
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en" className="dark-theme">
+    <html lang="en">
       <head>
         {/* Google AdSense */}
         <script
@@ -87,26 +87,40 @@ export default function RootLayout({ children }) {
                   <kbd>⌘K</kbd>
                 </a>
 
-                {/* Theme Mode Toggle */}
+                {/* Theme Mode Toggle (Clean Vector SVGs) */}
                 <button
                   id="theme-toggle"
-                  className="theme-toggle-btn glass-pill"
+                  className="theme-toggle-btn"
                   aria-label="Toggle Dark and Light Theme"
                   title="Toggle Theme"
-                  style={{ padding: '0.45rem', width: '38px', height: '38px', justifyContent: 'center' }}
                 >
-                  <span className="theme-icon light-icon" aria-hidden="true">☀️</span>
-                  <span className="theme-icon dark-icon" aria-hidden="true">🌙</span>
+                  <span className="theme-icon light-icon" aria-hidden="true">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                      <circle cx="12" cy="12" r="5"></circle>
+                      <line x1="12" y1="1" x2="12" y2="3"></line>
+                      <line x1="12" y1="21" x2="12" y2="23"></line>
+                      <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                      <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                      <line x1="1" y1="12" x2="3" y2="12"></line>
+                      <line x1="21" y1="12" x2="23" y2="12"></line>
+                      <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                      <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                    </svg>
+                  </span>
+                  <span className="theme-icon dark-icon" aria-hidden="true">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                      <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                    </svg>
+                  </span>
                 </button>
 
-                {/* Mobile Menu Button */}
+                {/* Mobile Menu Button - STRICTLY HIDDEN ON DESKTOP */}
                 <button
-                  className="mobile-nav-toggle glass-pill"
+                  className="mobile-nav-toggle"
                   id="mobile-nav-toggle"
                   aria-label="Toggle mobile menu"
                   aria-controls="mobile-nav-menu"
                   aria-expanded="false"
-                  style={{ padding: '0.45rem', width: '38px', height: '38px', justifyContent: 'center' }}
                 >
                   <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                     <line x1="3" y1="12" x2="21" y2="12"></line>
@@ -121,14 +135,14 @@ export default function RootLayout({ children }) {
             <nav className="mobile-nav-menu" id="mobile-nav-menu" aria-label="Mobile Navigation">
               <a href="/" className="mobile-nav-link">Home</a>
               <a href="/#tools" className="mobile-nav-link">All 80+ Tools (Full Hub)</a>
-              <a href="/tools/code-to-image-converter/" className="mobile-nav-link">💻 Code to Image Converter</a>
-              <a href="/tools/tweet-to-image-converter/" className="mobile-nav-link">🐦 Tweet to Image Converter</a>
-              <a href="/tools/sign-pdf/" className="mobile-nav-link">✍️ Sign PDF Online</a>
-              <a href="/tools/bionic-reading-converter/" className="mobile-nav-link">📖 Bionic Reading Speed</a>
-              <a href="/tools/css-glassmorphism-generator/" className="mobile-nav-link">🪟 CSS Glassmorphism Generator</a>
-              <a href="/tools/make-pdf-look-scanned/" className="mobile-nav-link">🖨️ Make PDF Look Scanned</a>
-              <a href="/tools/keyboard-tester/" className="mobile-nav-link">⌨️ Keyboard Tester Online</a>
-              <a href="/tools/cps-test/" className="mobile-nav-link">⚡ CPS Click Speed Test</a>
+              <a href="/tools/code-to-image-converter/" className="mobile-nav-link">Code to Image Converter</a>
+              <a href="/tools/tweet-to-image-converter/" className="mobile-nav-link">Tweet to Image Converter</a>
+              <a href="/tools/sign-pdf/" className="mobile-nav-link">Sign PDF Online</a>
+              <a href="/tools/bionic-reading-converter/" className="mobile-nav-link">Bionic Reading Speed</a>
+              <a href="/tools/css-glassmorphism-generator/" className="mobile-nav-link">CSS Glassmorphism Generator</a>
+              <a href="/tools/make-pdf-look-scanned/" className="mobile-nav-link">Make PDF Look Scanned</a>
+              <a href="/tools/keyboard-tester/" className="mobile-nav-link">Keyboard Tester Online</a>
+              <a href="/tools/cps-test/" className="mobile-nav-link">CPS Click Speed Test</a>
               <a href="/about/" className="mobile-nav-link">About Utilify</a>
               <a href="/privacy/" className="mobile-nav-link">Privacy Policy</a>
               <a href="/terms/" className="mobile-nav-link">Terms of Service</a>

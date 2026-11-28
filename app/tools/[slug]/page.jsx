@@ -36,6 +36,86 @@ export async function generateMetadata({ params }) {
   };
 }
 
+function getCategoryIcon(catId) {
+  switch (catId) {
+    case 'pdf':
+      return (
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--indigo)" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+          <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+          <polyline points="14 2 14 8 20 8"></polyline>
+          <line x1="16" y1="13" x2="8" y2="13"></line>
+          <line x1="16" y1="17" x2="8" y2="17"></line>
+        </svg>
+      );
+    case 'developer':
+      return (
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--indigo)" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+          <polyline points="16 18 22 12 16 6"></polyline>
+          <polyline points="8 6 2 12 8 18"></polyline>
+        </svg>
+      );
+    case 'image':
+      return (
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--indigo)" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+          <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+          <circle cx="8.5" cy="8.5" r="1.5"></circle>
+          <polyline points="21 15 16 10 5 21"></polyline>
+        </svg>
+      );
+    case 'text':
+      return (
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--indigo)" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+          <line x1="21" y1="10" x2="7" y2="10"></line>
+          <line x1="21" y1="6" x2="3" y2="6"></line>
+          <line x1="21" y1="14" x2="3" y2="14"></line>
+          <line x1="21" y1="18" x2="7" y2="18"></line>
+        </svg>
+      );
+    case 'creator':
+      return (
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--indigo)" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+          <path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"></path>
+        </svg>
+      );
+    case 'css':
+      return (
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--indigo)" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+          <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+          <polyline points="2 17 12 22 22 17"></polyline>
+          <polyline points="2 12 12 17 22 12"></polyline>
+        </svg>
+      );
+    case 'security':
+      return (
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--indigo)" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+          <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+          <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+        </svg>
+      );
+    case 'calculator':
+      return (
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--indigo)" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+          <rect x="4" y="2" width="16" height="20" rx="2"></rect>
+          <line x1="8" y1="6" x2="16" y2="6"></line>
+          <line x1="16" y1="14" x2="16" y2="18"></line>
+          <path d="M16 10h.01"></path>
+          <path d="M12 10h.01"></path>
+          <path d="M8 10h.01"></path>
+          <path d="M12 14h.01"></path>
+          <path d="M8 14h.01"></path>
+          <path d="M12 18h.01"></path>
+          <path d="M8 18h.01"></path>
+        </svg>
+      );
+    default:
+      return (
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--indigo)" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+          <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+        </svg>
+      );
+  }
+}
+
 export default async function ToolPage({ params }) {
   const { slug } = await params;
   const config = getToolConfig(slug);
@@ -163,7 +243,6 @@ export default async function ToolPage({ params }) {
               textTransform: 'uppercase'
             }}
           >
-            <span>{config.icon}</span>
             <span>{config.categoryName}</span>
           </span>
           <span
@@ -180,7 +259,7 @@ export default async function ToolPage({ params }) {
             }}
           >
             <span style={{ width: '6px', height: '6px', borderRadius: '50%', background: '#10b981' }}></span>
-            <span>100% In-Browser RAM</span>
+            <span>Client-Side RAM</span>
           </span>
         </div>
 
@@ -310,7 +389,14 @@ export default async function ToolPage({ params }) {
                 borderRadius: '12px'
               }}
             >
-              <div style={{ fontSize: '1.65rem', marginBottom: '0.5rem' }}>{f.icon}</div>
+              <div style={{ marginBottom: '0.65rem' }}>
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--indigo)" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
+                  {idx === 0 && <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>}
+                  {idx === 1 && <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>}
+                  {idx === 2 && <polyline points="20 6 9 17 4 12"></polyline>}
+                  {idx === 3 && <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>}
+                </svg>
+              </div>
               <h4 style={{ fontSize: '1.02rem', fontWeight: 700, margin: '0 0 0.35rem 0', color: 'var(--text-color)' }}>
                 {f.title}
               </h4>
@@ -370,7 +456,7 @@ export default async function ToolPage({ params }) {
                 <div>
                   <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '0.85rem' }}>
                     <div className="tool-card-icon-box">
-                      {r.icon}
+                      {getCategoryIcon(r.category || 'developer')}
                     </div>
                     <span className="tool-card-cat-badge">
                       {config.categoryName}

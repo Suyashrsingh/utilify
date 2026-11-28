@@ -1,4 +1,4 @@
-/* CSS Custom Properties & Core Themes - Clean 2-Color Palette */
+/* CSS Custom Properties & Core Themes - Clean 2-Color Palette (No Harsh Black) */
 :root,
 html,
 body,
@@ -14,7 +14,7 @@ body.light-theme {
     --amber: #f59e0b;
     --rose: #ef4444;
     
-    /* Light Theme (Clean Crisp Soft Slate Canvas + Pure White Cards) */
+    /* Clean Crisp Soft Slate Canvas + Pure White Surfaces (No Black) */
     --bg-dark: #f8fafc;
     --bg-navbar: #ffffff;
     --bg-sidebar: #ffffff;
@@ -33,19 +33,19 @@ body.light-theme {
     --transition-smooth: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
-/* Dark Theme (Crisp Midnight Navy + Slate 900 Cards) */
+/* Soft Slate Mode (No Pitch Black) */
 html.dark-theme,
 body.dark-theme {
-    --bg-dark: #0b0f19;
-    --bg-navbar: #0b0f19;
+    --bg-dark: #0f172a;
+    --bg-navbar: #1e293b;
     --bg-sidebar: #0f172a;
-    --bg-card: #111827;
+    --bg-card: #1e293b;
     --text-color: #f8fafc;
     --text-muted: #94a3b8;
-    --border-color: #1e293b;
+    --border-color: #334155;
     --border-hover: #4f46e5;
-    --bg-hover: #1f2937;
-    --card-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.4);
+    --bg-hover: #334155;
+    --card-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.25);
     --card-shadow-hover: 0 10px 25px -5px rgba(79, 70, 229, 0.25);
 }
 
@@ -258,15 +258,23 @@ body.light-theme .moon-icon {
 }
 
 .mobile-nav-toggle {
-    display: none;
-    background: transparent;
-    border: none;
+    display: none !important;
+    background: var(--bg-hover);
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
     color: var(--text-color);
-    width: 40px;
-    height: 40px;
+    width: 38px;
+    height: 38px;
     cursor: pointer;
     align-items: center;
     justify-content: center;
+    padding: 0;
+    transition: all 0.15s ease;
+}
+
+.mobile-nav-toggle:hover {
+    border-color: var(--indigo);
+    color: var(--indigo);
 }
 
 /* Mobile Dropdown Nav Menu */
@@ -2403,18 +2411,18 @@ body.light-theme .platform-select {
     }
 }
 
-@media (max-width: 768px) {
-    /* Show mobile menu toggle instead of inline link lists */
+@media (max-width: 900px) {
+    /* Show mobile menu toggle only on mobile/tablet view */
     .desktop-nav {
-        display: none;
+        display: none !important;
     }
     
     .mobile-nav-toggle {
-        display: flex;
+        display: flex !important;
     }
     
     .mobile-nav-menu.show {
-        display: flex;
+        display: flex !important;
     }
     
     .hero-title {
