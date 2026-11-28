@@ -5,10 +5,10 @@ import BrandLogo from './components/BrandLogo';
 export const metadata = {
   metadataBase: new URL('https://utilify.co.in'),
   title: {
-    default: 'Utilify | 70+ Free Client-Side Web Tools & Converters',
+    default: 'Utilify | 80+ Free Client-Side Web Tools & Converters',
     template: '%s | Utilify'
   },
-  description: 'Utilify features 70+ free, client-side tools: sign PDF online, convert JPG to PDF, download YouTube thumbnails, format text, and encrypt files. 100% private in browser memory with zero server uploads.',
+  description: 'Utilify features 80+ free, client-side tools: code to image, tweet to image, sign PDF online, bionic reading, CSS glassmorphism, make PDF look scanned, keyboard tester, and image converters. 100% private in browser memory with zero server uploads.',
   applicationName: 'Utilify',
   authors: [{ name: 'Suyash Singh' }, { name: 'Rushikesh Wagh' }],
   creator: 'Suyash Singh',
@@ -27,14 +27,14 @@ export const metadata = {
     locale: 'en_US',
     url: 'https://utilify.co.in/',
     siteName: 'Utilify',
-    title: 'Utilify | 70+ Free Client-Side Web Tools & Converters',
-    description: '70+ professional utility web tools built for speed, privacy, and zero file uploads. 100% in-browser RAM execution.',
-    images: [{ url: '/og-image.png', width: 1200, height: 630, alt: 'Utilify - 70+ Free Client-Side Tools' }]
+    title: 'Utilify | 80+ Free Client-Side Web Tools & Converters',
+    description: '80+ professional utility web tools built for speed, privacy, and zero file uploads. 100% in-browser RAM execution.',
+    images: [{ url: '/og-image.png', width: 1200, height: 630, alt: 'Utilify - 80+ Free Client-Side Tools' }]
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Utilify | 70+ Free Client-Side Web Tools & Converters',
-    description: '70+ professional utility web tools. Zero server uploads. 100% private in browser memory.',
+    title: 'Utilify | 80+ Free Client-Side Web Tools & Converters',
+    description: '80+ professional utility web tools. Zero server uploads. 100% private in browser memory.',
     images: ['/og-image.png']
   }
 };
@@ -83,14 +83,38 @@ export default function RootLayout({ children }) {
               <nav className="desktop-nav" aria-label="Main Navigation">
                 <a href="/" className="nav-link">Home</a>
                 <a href="/#tools" className="nav-link">Tools Hub</a>
+                <a href="/tools/code-to-image-converter/" className="nav-link">Code to Img</a>
+                <a href="/tools/tweet-to-image-converter/" className="nav-link">Tweet to Img</a>
                 <a href="/tools/sign-pdf/" className="nav-link">Sign PDF</a>
-                <a href="/tools/jpg-to-pdf/" className="nav-link">JPG to PDF</a>
-                <a href="/tools/youtube-thumbnail-downloader/" className="nav-link">YT Thumbnails</a>
+                <a href="/tools/bionic-reading-converter/" className="nav-link">Bionic Read</a>
                 <a href="/about/" className="nav-link">About</a>
                 <a href="/contact/" className="nav-link">Contact</a>
               </nav>
 
               <div className="nav-actions" style={{ display: 'flex', alignItems: 'center', gap: '0.65rem' }}>
+                {/* 10015-Style Fast Search Pill Button */}
+                <a
+                  href="/#tools"
+                  className="glass-pill hidden-mobile"
+                  style={{
+                    display: 'inline-flex',
+                    alignItems: 'center',
+                    gap: '0.45rem',
+                    padding: '0.45rem 0.85rem',
+                    fontSize: '0.82rem',
+                    color: 'var(--text-muted)',
+                    textDecoration: 'none',
+                    cursor: 'pointer'
+                  }}
+                  title="Press Ctrl+K to search"
+                >
+                  <span>🔍 Search</span>
+                  <kbd style={{ fontSize: '0.72rem', padding: '0.1rem 0.4rem', borderRadius: '4px', background: 'var(--bg-hover)', border: '1px solid var(--border-color)', fontFamily: 'monospace' }}>
+                    ⌘K
+                  </kbd>
+                </a>
+
+                {/* Theme Mode Toggle */}
                 <button
                   id="theme-toggle"
                   className="theme-toggle-btn glass-pill"
@@ -123,11 +147,15 @@ export default function RootLayout({ children }) {
             {/* Mobile Navigation Menu Dropdown */}
             <nav className="mobile-nav-menu" id="mobile-nav-menu" aria-label="Mobile Navigation">
               <a href="/" className="mobile-nav-link">Home</a>
-              <a href="/#tools" className="mobile-nav-link">All 70+ Tools</a>
+              <a href="/#tools" className="mobile-nav-link">All 80+ Tools (Full Hub)</a>
+              <a href="/tools/code-to-image-converter/" className="mobile-nav-link">💻 Code to Image Converter</a>
+              <a href="/tools/tweet-to-image-converter/" className="mobile-nav-link">🐦 Tweet to Image Converter</a>
               <a href="/tools/sign-pdf/" className="mobile-nav-link">✍️ Sign PDF Online</a>
-              <a href="/tools/jpg-to-pdf/" className="mobile-nav-link">🖼️ JPG to PDF</a>
-              <a href="/tools/pdf-to-jpg/" className="mobile-nav-link">📄 PDF to JPG</a>
-              <a href="/tools/youtube-thumbnail-downloader/" className="mobile-nav-link">📹 YouTube Thumbnail Downloader</a>
+              <a href="/tools/bionic-reading-converter/" className="mobile-nav-link">📖 Bionic Reading Speed</a>
+              <a href="/tools/css-glassmorphism-generator/" className="mobile-nav-link">🪟 CSS Glassmorphism Generator</a>
+              <a href="/tools/make-pdf-look-scanned/" className="mobile-nav-link">🖨️ Make PDF Look Scanned</a>
+              <a href="/tools/keyboard-tester/" className="mobile-nav-link">⌨️ Keyboard Tester Online</a>
+              <a href="/tools/cps-test/" className="mobile-nav-link">⚡ CPS Click Speed Test</a>
               <a href="/about/" className="mobile-nav-link">About Utilify</a>
               <a href="/privacy/" className="mobile-nav-link">Privacy Policy</a>
               <a href="/terms/" className="mobile-nav-link">Terms of Service</a>
@@ -149,7 +177,7 @@ export default function RootLayout({ children }) {
                   <BrandLogo size={36} showText={true} />
                 </div>
                 <p className="footer-desc" style={{ fontSize: '0.9rem', lineHeight: 1.6, color: 'var(--text-muted)' }}>
-                  The privacy-first client-side computing suite. Over 70+ professional tools executing 100% locally in browser memory with zero server uploads and zero data logging.
+                  The all-in-one privacy-first client-side computing suite. Over 80+ professional tools executing 100% locally in browser memory with zero server uploads and zero data logging.
                 </p>
                 <div className="footer-badges" style={{ display: 'flex', flexWrap: 'wrap', gap: '0.5rem', marginTop: '1.25rem' }}>
                   <span className="glass-pill" style={{ fontSize: '0.76rem', color: '#10b981' }}>🔒 In-Memory RAM</span>
@@ -164,12 +192,12 @@ export default function RootLayout({ children }) {
                 </h4>
                 <ul className="footer-links" style={{ listStyle: 'none', padding: 0, margin: 0, display: 'flex', flexDirection: 'column', gap: '0.65rem' }}>
                   <li><a href="/tools/sign-pdf/" style={{ textDecoration: 'none', color: 'var(--text-muted)', fontSize: '0.9rem' }}>Sign PDF Online Free</a></li>
+                  <li><a href="/tools/make-pdf-look-scanned/" style={{ textDecoration: 'none', color: 'var(--text-muted)', fontSize: '0.9rem' }}>Make PDF Look Scanned</a></li>
                   <li><a href="/tools/jpg-to-pdf/" style={{ textDecoration: 'none', color: 'var(--text-muted)', fontSize: '0.9rem' }}>JPG to PDF Converter</a></li>
                   <li><a href="/tools/pdf-to-jpg/" style={{ textDecoration: 'none', color: 'var(--text-muted)', fontSize: '0.9rem' }}>PDF to JPG Converter</a></li>
                   <li><a href="/tools/pdf-to-text/" style={{ textDecoration: 'none', color: 'var(--text-muted)', fontSize: '0.9rem' }}>PDF to Text Extractor</a></li>
                   <li><a href="/tools/merge-pdf/" style={{ textDecoration: 'none', color: 'var(--text-muted)', fontSize: '0.9rem' }}>Merge PDF Documents</a></li>
                   <li><a href="/tools/compress-pdf/" style={{ textDecoration: 'none', color: 'var(--text-muted)', fontSize: '0.9rem' }}>Compress PDF File Size</a></li>
-                  <li><a href="/tools/watermark-pdf/" style={{ textDecoration: 'none', color: 'var(--text-muted)', fontSize: '0.9rem' }}>Watermark PDF Online</a></li>
                 </ul>
               </div>
 
@@ -178,13 +206,13 @@ export default function RootLayout({ children }) {
                   Creator &amp; Dev Tools
                 </h4>
                 <ul className="footer-links" style={{ listStyle: 'none', padding: 0, margin: 0, display: 'flex', flexDirection: 'column', gap: '0.65rem' }}>
-                  <li><a href="/tools/youtube-thumbnail-downloader/" style={{ textDecoration: 'none', color: 'var(--text-muted)', fontSize: '0.9rem' }}>YouTube Thumbnail Downloader</a></li>
-                  <li><a href="/tools/instagram-font-generator/" style={{ textDecoration: 'none', color: 'var(--text-muted)', fontSize: '0.9rem' }}>Instagram Font Generator</a></li>
-                  <li><a href="/tools/youtube-tag-extractor/" style={{ textDecoration: 'none', color: 'var(--text-muted)', fontSize: '0.9rem' }}>YouTube Tag Extractor</a></li>
-                  <li><a href="/tools/custom-qr-code-generator/" style={{ textDecoration: 'none', color: 'var(--text-muted)', fontSize: '0.9rem' }}>Custom QR Code Maker</a></li>
-                  <li><a href="/tools/json-prettifier-validator/" style={{ textDecoration: 'none', color: 'var(--text-muted)', fontSize: '0.9rem' }}>JSON Prettifier &amp; Validator</a></li>
-                  <li><a href="/tools/jwt-debugger-decoder-encoder/" style={{ textDecoration: 'none', color: 'var(--text-muted)', fontSize: '0.9rem' }}>JWT Debugger &amp; Decoder</a></li>
-                  <li><a href="/tools/dockerfile-generator-builder/" style={{ textDecoration: 'none', color: 'var(--text-muted)', fontSize: '0.9rem' }}>Dockerfile Generator</a></li>
+                  <li><a href="/tools/code-to-image-converter/" style={{ textDecoration: 'none', color: 'var(--text-muted)', fontSize: '0.9rem' }}>Code to Image Converter</a></li>
+                  <li><a href="/tools/tweet-to-image-converter/" style={{ textDecoration: 'none', color: 'var(--text-muted)', fontSize: '0.9rem' }}>Tweet to Image Converter</a></li>
+                  <li><a href="/tools/bionic-reading-converter/" style={{ textDecoration: 'none', color: 'var(--text-muted)', fontSize: '0.9rem' }}>Bionic Reading Converter</a></li>
+                  <li><a href="/tools/css-glassmorphism-generator/" style={{ textDecoration: 'none', color: 'var(--text-muted)', fontSize: '0.9rem' }}>CSS Glassmorphism Generator</a></li>
+                  <li><a href="/tools/keyboard-tester/" style={{ textDecoration: 'none', color: 'var(--text-muted)', fontSize: '0.9rem' }}>Keyboard Tester Online</a></li>
+                  <li><a href="/tools/cps-test/" style={{ textDecoration: 'none', color: 'var(--text-muted)', fontSize: '0.9rem' }}>CPS Click Speed Test</a></li>
+                  <li><a href="/tools/image-to-ascii-art/" style={{ textDecoration: 'none', color: 'var(--text-muted)', fontSize: '0.9rem' }}>Image to ASCII Art Converter</a></li>
                 </ul>
               </div>
 
@@ -196,10 +224,9 @@ export default function RootLayout({ children }) {
                   <li><a href="/about/" style={{ textDecoration: 'none', color: 'var(--text-muted)', fontSize: '0.9rem' }}>About Utilify</a></li>
                   <li><a href="/privacy/" style={{ textDecoration: 'none', color: 'var(--text-muted)', fontSize: '0.9rem' }}>Privacy Policy</a></li>
                   <li><a href="/terms/" style={{ textDecoration: 'none', color: 'var(--text-muted)', fontSize: '0.9rem' }}>Terms of Service</a></li>
-                  <li><a href="/disclaimer/" style={{ textDecoration: 'none', color: 'var(--text-muted)', fontSize: '0.9rem' }}>Disclaimer</a></li>
+                  <li><a href="/disclaimer/" style={{ textDecoration: 'none', color: 'var(--text-muted)', fontSize: '0.9rem' }}>Disclaimer &amp; Audit</a></li>
                   <li><a href="/contact/" style={{ textDecoration: 'none', color: 'var(--text-muted)', fontSize: '0.9rem' }}>Contact Us</a></li>
-                  <li><a href="/sitemap/" style={{ textDecoration: 'none', color: 'var(--text-muted)', fontSize: '0.9rem' }}>Visual Sitemap</a></li>
-                  <li><a href="/.well-known/ard.json" style={{ textDecoration: 'none', color: 'var(--text-muted)', fontSize: '0.9rem' }}>ARD Manifest (AI Discovery)</a></li>
+                  <li><a href="/sitemap/" style={{ textDecoration: 'none', color: 'var(--text-muted)', fontSize: '0.9rem' }}>Visual Sitemap ({80}+)</a></li>
                   <li><a href="/llms.txt" style={{ textDecoration: 'none', color: 'var(--text-muted)', fontSize: '0.9rem' }}>LLMs Documentation</a></li>
                 </ul>
               </div>
