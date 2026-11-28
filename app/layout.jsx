@@ -7,7 +7,7 @@ export const metadata = {
     default: 'Utilify | 70+ Free Client-Side Web Tools & Converters',
     template: '%s | Utilify'
   },
-  description: 'Utilify (Utilify AI) features 70+ free, client-side tools: sign PDF online, convert JPG to PDF, download YouTube thumbnails, format text, and encrypt files. 100% private in browser memory with zero server uploads.',
+  description: 'Utilify features 70+ free, client-side tools: sign PDF online, convert JPG to PDF, download YouTube thumbnails, format text, and encrypt files. 100% private in browser memory with zero server uploads.',
   applicationName: 'Utilify',
   authors: [{ name: 'Suyash Singh' }, { name: 'Rushikesh Wagh' }],
   creator: 'Suyash Singh',
@@ -82,8 +82,38 @@ export default function RootLayout({ children }) {
                   <span className="theme-icon light-icon" aria-hidden="true">☀️</span>
                   <span className="theme-icon dark-icon" aria-hidden="true">🌙</span>
                 </button>
+
+                {/* Mobile Menu Button */}
+                <button
+                  className="mobile-nav-toggle"
+                  id="mobile-nav-toggle"
+                  aria-label="Toggle mobile menu"
+                  aria-controls="mobile-nav-menu"
+                  aria-expanded="false"
+                >
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                    <line x1="3" y1="12" x2="21" y2="12"></line>
+                    <line x1="3" y1="6" x2="21" y2="6"></line>
+                    <line x1="3" y1="18" x2="21" y2="18"></line>
+                  </svg>
+                </button>
               </div>
             </div>
+
+            {/* Mobile Navigation Menu Dropdown */}
+            <nav className="mobile-nav-menu" id="mobile-nav-menu" aria-label="Mobile Navigation">
+              <a href="/" className="mobile-nav-link">Home</a>
+              <a href="/#tools" className="mobile-nav-link">All 70+ Tools</a>
+              <a href="/tools/sign-pdf/" className="mobile-nav-link">✍️ Sign PDF Online</a>
+              <a href="/tools/jpg-to-pdf/" className="mobile-nav-link">🖼️ JPG to PDF</a>
+              <a href="/tools/pdf-to-jpg/" className="mobile-nav-link">📄 PDF to JPG</a>
+              <a href="/tools/youtube-thumbnail-downloader/" className="mobile-nav-link">📹 YouTube Thumbnail Downloader</a>
+              <a href="/about/" className="mobile-nav-link">About Utilify</a>
+              <a href="/privacy/" className="mobile-nav-link">Privacy Policy</a>
+              <a href="/terms/" className="mobile-nav-link">Terms of Service</a>
+              <a href="/disclaimer/" className="mobile-nav-link">Disclaimer</a>
+              <a href="/contact/" className="mobile-nav-link">Contact Us</a>
+            </nav>
           </header>
 
           {/* Main Page Content */}
@@ -123,7 +153,7 @@ export default function RootLayout({ children }) {
               </div>
 
               <div className="footer-col">
-                <h4 className="footer-heading">Creator & Dev Tools</h4>
+                <h4 className="footer-heading">Creator &amp; Dev Tools</h4>
                 <ul className="footer-links">
                   <li><a href="/tools/youtube-thumbnail-downloader/">YouTube Thumbnail Downloader</a></li>
                   <li><a href="/tools/instagram-font-generator/">Instagram Font Generator</a></li>
@@ -155,6 +185,72 @@ export default function RootLayout({ children }) {
               <p className="footer-attribution">Built by <strong>Rushikesh Wagh</strong> &amp; <strong>Suyash Singh</strong>.</p>
             </div>
           </footer>
+        </div>
+
+        {/* Global GDPR & Google AdSense Cookie Consent Notice Banner */}
+        <div
+          id="cookie-consent-banner"
+          className="cookie-consent-banner"
+          style={{
+            display: 'none',
+            position: 'fixed',
+            bottom: '20px',
+            left: '20px',
+            right: '20px',
+            maxWidth: '540px',
+            margin: '0 auto',
+            background: 'var(--bg-card)',
+            border: '1px solid var(--border-color)',
+            boxShadow: '0 16px 40px rgba(0,0,0,0.35)',
+            borderRadius: '12px',
+            padding: '1.25rem',
+            zIndex: 99999,
+            backdropFilter: 'blur(10px)'
+          }}
+        >
+          <div style={{ display: 'flex', alignItems: 'flex-start', gap: '0.85rem' }}>
+            <span style={{ fontSize: '1.6rem', lineHeight: 1 }} aria-hidden="true">🍪</span>
+            <div style={{ flex: 1 }}>
+              <h4 style={{ margin: '0 0 0.35rem 0', fontSize: '0.95rem', fontWeight: 700, color: 'var(--text-color)' }}>
+                Cookie &amp; Advertising Notice
+              </h4>
+              <p style={{ margin: '0 0 0.85rem 0', fontSize: '0.82rem', color: 'var(--text-muted)', lineHeight: 1.5 }}>
+                Utilify uses cookies and local storage to personalize your experience, remember theme preferences, and deliver non-intrusive advertisements via Google AdSense. All document and file computations remain 100% private in local device RAM. Read our <a href="/privacy/" style={{ color: 'var(--indigo)', textDecoration: 'underline' }}>Privacy Policy</a>.
+              </p>
+              <div style={{ display: 'flex', gap: '0.65rem', flexWrap: 'wrap' }}>
+                <button
+                  id="cookie-accept-btn"
+                  style={{
+                    background: 'var(--indigo)',
+                    color: '#ffffff',
+                    border: 'none',
+                    borderRadius: '6px',
+                    padding: '0.45rem 1rem',
+                    fontSize: '0.82rem',
+                    fontWeight: 600,
+                    cursor: 'pointer'
+                  }}
+                >
+                  Accept All Cookies
+                </button>
+                <button
+                  id="cookie-essential-btn"
+                  style={{
+                    background: 'transparent',
+                    color: 'var(--text-muted)',
+                    border: '1px solid var(--border-color)',
+                    borderRadius: '6px',
+                    padding: '0.45rem 0.85rem',
+                    fontSize: '0.82rem',
+                    fontWeight: 500,
+                    cursor: 'pointer'
+                  }}
+                >
+                  Essential Only
+                </button>
+              </div>
+            </div>
+          </div>
         </div>
 
         {/* Global Toast Notification */}

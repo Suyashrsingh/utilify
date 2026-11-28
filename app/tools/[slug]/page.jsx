@@ -134,8 +134,8 @@ export default async function ToolPage({ params }) {
   };
 
   return (
-    <div className="tool-landing-page" style={{ padding: '1rem 0 3rem 0' }}>
-      {/* Semantic Breadcrumbs */}
+    <div className="tool-landing-page" style={{ padding: '1rem 0 3.5rem 0' }}>
+      {/* Semantic Breadcrumbs Trail */}
       <nav aria-label="Breadcrumbs" className="breadcrumbs-nav" style={{ marginBottom: '1.25rem' }}>
         <ol style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', listStyle: 'none', padding: 0, margin: 0, fontSize: '0.88rem', color: 'var(--text-muted)' }}>
           <li><a href="/" style={{ color: 'var(--text-muted)', textDecoration: 'none' }}>Home</a></li>
@@ -146,18 +146,46 @@ export default async function ToolPage({ params }) {
         </ol>
       </nav>
 
+      {/* Primary Semantic H1 Header with High-Intent Target Keywords */}
+      <div className="tool-page-header" style={{ marginBottom: '1.5rem' }}>
+        <div style={{ display: 'inline-flex', alignItems: 'center', gap: '0.5rem', fontSize: '0.85rem', fontWeight: 700, color: 'var(--indigo)', marginBottom: '0.5rem', background: 'rgba(99, 102, 241, 0.1)', padding: '0.25rem 0.75rem', borderRadius: '9999px', border: '1px solid rgba(99, 102, 241, 0.2)' }}>
+          <span>{config.icon}</span>
+          <span>{config.categoryName}</span>
+        </div>
+        <h1 style={{
+          fontFamily: 'var(--font-heading)',
+          fontSize: 'clamp(1.75rem, 3.5vw, 2.4rem)',
+          fontWeight: 800,
+          color: 'var(--text-color)',
+          letterSpacing: '-0.02em',
+          lineHeight: 1.2,
+          margin: '0 0 0.5rem 0'
+        }}>
+          {config.name}
+        </h1>
+        <p style={{
+          fontSize: '1rem',
+          color: 'var(--text-muted)',
+          maxWidth: '780px',
+          margin: 0,
+          lineHeight: 1.6
+        }}>
+          {config.description}
+        </p>
+      </div>
+
       {/* Trust & Privacy Badges Bar */}
-      <div className="tool-trust-bar" style={{ display: 'flex', flexWrap: 'wrap', gap: '0.6rem', marginBottom: '1.5rem' }}>
-        <span className="badge" style={{ background: 'rgba(16, 185, 129, 0.15)', color: '#10b981', border: '1px solid rgba(16, 185, 129, 0.3)' }}>
+      <div className="tool-trust-bar" style={{ display: 'flex', flexWrap: 'wrap', gap: '0.6rem', marginBottom: '1.75rem' }}>
+        <span className="badge" style={{ background: 'rgba(16, 185, 129, 0.15)', color: '#10b981', border: '1px solid rgba(16, 185, 129, 0.3)', padding: '0.35rem 0.75rem', borderRadius: '6px', fontSize: '0.84rem', fontWeight: 600 }}>
           🔒 100% In-Browser RAM
         </span>
-        <span className="badge" style={{ background: 'rgba(14, 165, 233, 0.15)', color: '#0ea5e9', border: '1px solid rgba(14, 165, 233, 0.3)' }}>
+        <span className="badge" style={{ background: 'rgba(14, 165, 233, 0.15)', color: '#0ea5e9', border: '1px solid rgba(14, 165, 233, 0.3)', padding: '0.35rem 0.75rem', borderRadius: '6px', fontSize: '0.84rem', fontWeight: 600 }}>
           ⚡ Zero Cloud Uploads
         </span>
-        <span className="badge" style={{ background: 'rgba(99, 102, 241, 0.15)', color: '#6366f1', border: '1px solid rgba(99, 102, 241, 0.3)' }}>
+        <span className="badge" style={{ background: 'rgba(99, 102, 241, 0.15)', color: '#6366f1', border: '1px solid rgba(99, 102, 241, 0.3)', padding: '0.35rem 0.75rem', borderRadius: '6px', fontSize: '0.84rem', fontWeight: 600 }}>
           ✨ Free &amp; Unlimited
         </span>
-        <span className="badge" style={{ background: 'rgba(245, 158, 11, 0.15)', color: '#f59e0b', border: '1px solid rgba(245, 158, 11, 0.3)' }}>
+        <span className="badge" style={{ background: 'rgba(245, 158, 11, 0.15)', color: '#f59e0b', border: '1px solid rgba(245, 158, 11, 0.3)', padding: '0.35rem 0.75rem', borderRadius: '6px', fontSize: '0.84rem', fontWeight: 600 }}>
           🛡️ No Registration Required
         </span>
       </div>
@@ -170,14 +198,14 @@ export default async function ToolPage({ params }) {
 
       {/* Visual Step-by-Step How-To Guide */}
       {config.howTo && config.howTo.steps && (
-        <section className="tool-guide-section card" style={{ marginTop: '3rem', padding: '2rem', borderRadius: '12px', border: '1px solid var(--border-color)' }}>
+        <section className="tool-guide-section card" style={{ marginTop: '3.5rem', padding: '2rem', borderRadius: '14px', border: '1px solid var(--border-color)' }}>
           <div style={{ display: 'flex', alignItems: 'center', gap: '0.75rem', marginBottom: '0.5rem' }}>
-            <span style={{ fontSize: '1.5rem' }}>📖</span>
+            <span style={{ fontSize: '1.6rem' }}>📖</span>
             <h2 style={{ fontSize: '1.4rem', margin: 0, fontWeight: 700, color: 'var(--text-color)' }}>
               {config.howTo.name}
             </h2>
           </div>
-          <p style={{ color: 'var(--text-muted)', fontSize: '0.95rem', marginBottom: '1.5rem', lineHeight: 1.6 }}>
+          <p style={{ color: 'var(--text-muted)', fontSize: '0.95rem', marginBottom: '1.75rem', lineHeight: 1.6 }}>
             {config.howTo.description}
           </p>
 
@@ -202,8 +230,8 @@ export default async function ToolPage({ params }) {
       )}
 
       {/* Key Architectural & Enterprise Highlights */}
-      <section className="tool-features-section" style={{ marginTop: '3rem' }}>
-        <h3 style={{ fontSize: '1.35rem', fontWeight: 700, marginBottom: '0.5rem', color: 'var(--text-color)' }}>
+      <section className="tool-features-section" style={{ marginTop: '3.5rem' }}>
+        <h3 style={{ fontSize: '1.4rem', fontWeight: 700, marginBottom: '0.5rem', color: 'var(--text-color)' }}>
           Why Millions Trust Utilify for {config.categoryName}
         </h3>
         <p style={{ color: 'var(--text-muted)', fontSize: '0.95rem', marginBottom: '1.5rem' }}>
@@ -226,12 +254,12 @@ export default async function ToolPage({ params }) {
       </section>
 
       {/* Technical Architecture: Client-Side vs Cloud Upload Comparison */}
-      <section className="tool-tech-section card" style={{ marginTop: '3rem', padding: '2rem', borderRadius: '12px', border: '1px solid var(--border-color)' }}>
-        <h3 style={{ fontSize: '1.35rem', fontWeight: 700, marginBottom: '0.5rem', color: 'var(--text-color)' }}>
+      <section className="tool-tech-section card" style={{ marginTop: '3.5rem', padding: '2rem', borderRadius: '14px', border: '1px solid var(--border-color)' }}>
+        <h3 style={{ fontSize: '1.4rem', fontWeight: 700, marginBottom: '0.5rem', color: 'var(--text-color)' }}>
           Client-Side Processing vs. Traditional Cloud Converters
         </h3>
         <p style={{ color: 'var(--text-muted)', fontSize: '0.95rem', marginBottom: '1.5rem', lineHeight: 1.6 }}>
-          Most online utilities force you to transmit sensitive personal or corporate documents to remote servers. Here is how Utilify's local WebAssembly engine provides a superior, 100% private computing environment:
+          Most online utilities force you to transmit sensitive personal or corporate documents to remote servers. Here is how Utilify&apos;s local WebAssembly engine provides a superior, 100% private computing environment:
         </p>
 
         <div style={{ overflowX: 'auto' }}>
@@ -275,8 +303,8 @@ export default async function ToolPage({ params }) {
       </section>
 
       {/* Comprehensive Frequently Asked Questions (FAQ) */}
-      <section className="tool-faq-section" style={{ marginTop: '3rem' }}>
-        <h3 style={{ fontSize: '1.35rem', fontWeight: 700, marginBottom: '0.5rem', color: 'var(--text-color)' }}>
+      <section className="tool-faq-section" style={{ marginTop: '3.5rem' }}>
+        <h3 style={{ fontSize: '1.4rem', fontWeight: 700, marginBottom: '0.5rem', color: 'var(--text-color)' }}>
           Frequently Asked Questions
         </h3>
         <p style={{ color: 'var(--text-muted)', fontSize: '0.95rem', marginBottom: '1.5rem' }}>
@@ -299,8 +327,8 @@ export default async function ToolPage({ params }) {
 
       {/* Related Converters & Utilities */}
       {relatedTools.length > 0 && (
-        <section className="related-tools-section" style={{ marginTop: '3rem', borderTop: '1px solid var(--border-color)', paddingTop: '2.5rem' }}>
-          <h3 style={{ fontSize: '1.25rem', fontWeight: 700, marginBottom: '1rem', color: 'var(--text-color)' }}>
+        <section className="related-tools-section" style={{ marginTop: '3.5rem', borderTop: '1px solid var(--border-color)', paddingTop: '2.5rem' }}>
+          <h3 style={{ fontSize: '1.3rem', fontWeight: 700, marginBottom: '1rem', color: 'var(--text-color)' }}>
             Related {config.categoryName} Utilities
           </h3>
           <div className="showcase-grid" style={{ gridTemplateColumns: 'repeat(auto-fit, minmax(240px, 1fr))' }}>

@@ -1,7 +1,7 @@
 'use client';
 
 import { useState, useMemo } from 'react';
-import { tools, categoryNames } from '../../lib/tools-metadata';
+import { tools } from '../../lib/tools-metadata';
 
 export default function ToolsShowcase() {
   const [searchQuery, setSearchQuery] = useState('');
@@ -13,15 +13,15 @@ export default function ToolsShowcase() {
       counts[t.category] = (counts[t.category] || 0) + 1;
     });
     return [
-      { id: 'all', label: 'All Tools', count: counts.all },
-      { id: 'pdf', label: 'PDF & Documents', count: counts.pdf || 0 },
-      { id: 'image', label: 'Image Converters', count: counts.image || 0 },
-      { id: 'creator', label: 'Social & Creator', count: counts.creator || 0 },
-      { id: 'developer', label: 'Developer & DevOps', count: counts.developer || 0 },
-      { id: 'calculator', label: 'Calculators & Math', count: counts.calculator || 0 },
-      { id: 'security', label: 'Cyber Security', count: counts.security || 0 },
-      { id: 'text', label: 'Text & Content', count: counts.text || 0 },
-      { id: 'css', label: 'CSS & Design', count: counts.css || 0 }
+      { id: 'all', label: 'All Utilities', icon: '⚡', count: counts.all },
+      { id: 'pdf', label: 'PDF & Docs', icon: '📄', count: counts.pdf || 0 },
+      { id: 'image', label: 'Image Converters', icon: '🖼️', count: counts.image || 0 },
+      { id: 'creator', label: 'Social & Creator', icon: '📹', count: counts.creator || 0 },
+      { id: 'developer', label: 'Dev & DevOps', icon: '💻', count: counts.developer || 0 },
+      { id: 'calculator', label: 'Calculators & Math', icon: '🧮', count: counts.calculator || 0 },
+      { id: 'security', label: 'Cyber Security', icon: '🔒', count: counts.security || 0 },
+      { id: 'text', label: 'Text & Formatting', icon: '✍️', count: counts.text || 0 },
+      { id: 'css', label: 'Design & CSS', icon: '🎨', count: counts.css || 0 }
     ];
   }, []);
 
@@ -50,53 +50,61 @@ export default function ToolsShowcase() {
 
   return (
     <section className="tools-showcase" id="tools">
-      <div className="showcase-header-row">
+      <div className="showcase-header-row" style={{ marginBottom: '1.25rem' }}>
         <div>
-          <h2 className="section-title">
-            🎛️ Platform Tools Directory ({tools.length} Active Utilities)
+          <h2 className="section-title" style={{ fontSize: '1.5rem', fontWeight: 800, color: 'var(--text-color)', margin: '0 0 0.35rem 0' }}>
+            🎛️ Complete Platform Directory ({tools.length} In-Browser Tools)
           </h2>
-          <p className="section-subtitle">
-            All utilities execute 100% locally in your browser memory via WebAssembly and JavaScript. Zero files are uploaded to any server.
+          <p className="section-subtitle" style={{ margin: 0, fontSize: '0.92rem', color: 'var(--text-muted)' }}>
+            Search, filter, and launch any utility instantly. Fast client-side execution with zero server uploads.
           </p>
         </div>
       </div>
 
       {/* Real-time Search Engine Input */}
-      <div className="search-box-wrapper" style={{ margin: '1.5rem 0' }}>
-        <div style={{ position: 'relative', width: '100%', maxWidth: '720px' }}>
-          <span style={{ position: 'absolute', left: '1rem', top: '50%', transform: 'translateY(-50%)', fontSize: '1.2rem', pointerEvents: 'none' }}>
+      <div className="search-box-wrapper" style={{ margin: '1.25rem 0 1.5rem 0' }}>
+        <div style={{ position: 'relative', width: '100%', maxWidth: '760px' }}>
+          <span style={{ position: 'absolute', left: '1.15rem', top: '50%', transform: 'translateY(-50%)', fontSize: '1.25rem', pointerEvents: 'none' }}>
             🔍
           </span>
           <input
             type="search"
             value={searchQuery}
             onChange={(e) => setSearchQuery(e.target.value)}
-            placeholder="Search any tool or converter (e.g. sign pdf, jpg to pdf, thumbnail, compress, qr, json)..."
+            placeholder="Search any tool or keyword (e.g. sign pdf, jpg to pdf, thumbnail, compress, json)..."
             style={{
               width: '100%',
-              padding: '0.9rem 1rem 0.9rem 3rem',
+              padding: '0.95rem 1.15rem 0.95rem 3.25rem',
               borderRadius: '12px',
               border: '1px solid var(--border-color)',
               background: 'var(--bg-card)',
               color: 'var(--text-color)',
-              fontSize: '1rem',
-              boxShadow: '0 4px 20px rgba(0,0,0,0.08)',
-              outline: 'none'
+              fontSize: '0.98rem',
+              boxShadow: '0 4px 20px rgba(0,0,0,0.06)',
+              outline: 'none',
+              transition: 'border-color 0.2s ease, box-shadow 0.2s ease'
             }}
           />
           {searchQuery && (
             <button
               onClick={() => setSearchQuery('')}
+              aria-label="Clear search query"
               style={{
                 position: 'absolute',
                 right: '1rem',
                 top: '50%',
                 transform: 'translateY(-50%)',
-                background: 'transparent',
+                background: 'var(--bg-hover)',
                 border: 'none',
                 color: 'var(--text-muted)',
                 cursor: 'pointer',
-                fontSize: '1rem'
+                borderRadius: '50%',
+                width: '26px',
+                height: '26px',
+                display: 'flex',
+                alignItems: 'center',
+                justifyContent: 'center',
+                fontSize: '0.85rem'
               }}
             >
               ✕
@@ -105,46 +113,86 @@ export default function ToolsShowcase() {
         </div>
       </div>
 
-      {/* Category Filter Pills */}
-      <div className="showcase-filters-tray" style={{ display: 'flex', flexWrap: 'wrap', gap: '0.5rem', marginBottom: '1.75rem' }}>
-        {categories.map(cat => (
-          <button
-            key={cat.id}
-            onClick={() => setActiveCategory(cat.id)}
-            className={`filter-pill ${activeCategory === cat.id ? 'active' : ''}`}
-            style={{
-              padding: '0.45rem 0.9rem',
-              borderRadius: '20px',
-              fontSize: '0.85rem',
-              fontWeight: 600,
-              cursor: 'pointer',
-              border: activeCategory === cat.id ? '1px solid var(--primary-color)' : '1px solid var(--border-color)',
-              background: activeCategory === cat.id ? 'var(--primary-color)' : 'var(--bg-card)',
-              color: activeCategory === cat.id ? '#ffffff' : 'var(--text-color)',
-              transition: 'all 0.15s ease'
-            }}
-          >
-            {cat.label} ({cat.count})
-          </button>
-        ))}
+      {/* Category Filter Pills Tray */}
+      <div
+        className="showcase-filters-tray"
+        style={{
+          display: 'flex',
+          flexWrap: 'wrap',
+          gap: '0.5rem',
+          marginBottom: '1.5rem'
+        }}
+      >
+        {categories.map(cat => {
+          const isActive = activeCategory === cat.id;
+          return (
+            <button
+              key={cat.id}
+              onClick={() => setActiveCategory(cat.id)}
+              className={`filter-pill ${isActive ? 'active' : ''}`}
+              style={{
+                display: 'inline-flex',
+                alignItems: 'center',
+                gap: '0.45rem',
+                padding: '0.5rem 0.95rem',
+                borderRadius: '9999px',
+                fontSize: '0.84rem',
+                fontWeight: 600,
+                cursor: 'pointer',
+                border: isActive ? '1px solid var(--primary-color)' : '1px solid var(--border-color)',
+                background: isActive ? 'var(--primary-color)' : 'var(--bg-card)',
+                color: isActive ? '#ffffff' : 'var(--text-color)',
+                transition: 'all 0.18s ease'
+              }}
+            >
+              <span>{cat.icon}</span>
+              <span>{cat.label}</span>
+              <span
+                style={{
+                  fontSize: '0.75rem',
+                  padding: '0.1rem 0.45rem',
+                  borderRadius: '10px',
+                  background: isActive ? 'rgba(255,255,255,0.25)' : 'var(--bg-hover)',
+                  color: isActive ? '#ffffff' : 'var(--text-muted)'
+                }}
+              >
+                {cat.count}
+              </span>
+            </button>
+          );
+        })}
       </div>
 
-      {/* Results Count */}
-      <div style={{ marginBottom: '1.25rem', fontSize: '0.88rem', color: 'var(--text-muted)' }}>
-        Showing <strong>{filteredTools.length}</strong> of {tools.length} utilities
-        {searchQuery && <span> matching &ldquo;<strong>{searchQuery}</strong>&rdquo;</span>}
+      {/* Results Count & Status */}
+      <div style={{ marginBottom: '1.25rem', fontSize: '0.88rem', color: 'var(--text-muted)', display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
+        <div>
+          Showing <strong>{filteredTools.length}</strong> of {tools.length} utilities
+          {searchQuery && <span> matching &ldquo;<strong>{searchQuery}</strong>&rdquo;</span>}
+        </div>
+        {searchQuery && (
+          <button
+            onClick={() => setSearchQuery('')}
+            style={{ background: 'none', border: 'none', color: 'var(--primary-color)', fontSize: '0.84rem', cursor: 'pointer', fontWeight: 600 }}
+          >
+            Clear Search
+          </button>
+        )}
       </div>
 
       {/* Tool Cards Grid */}
       {filteredTools.length === 0 ? (
-        <div style={{ padding: '3rem 1rem', textAlign: 'center', background: 'var(--bg-card)', borderRadius: '12px', border: '1px solid var(--border-color)' }}>
+        <div style={{ padding: '3.5rem 1.5rem', textAlign: 'center', background: 'var(--bg-card)', borderRadius: '14px', border: '1px solid var(--border-color)' }}>
           <span style={{ fontSize: '2.5rem', display: 'block', marginBottom: '0.5rem' }}>🔍</span>
-          <h3 style={{ fontSize: '1.2rem', marginBottom: '0.5rem' }}>No matching tools found</h3>
-          <p style={{ color: 'var(--text-muted)', fontSize: '0.9rem' }}>Try searching for a different keyword like &ldquo;pdf&rdquo;, &ldquo;image&rdquo;, &ldquo;calculator&rdquo;, or &ldquo;converter&rdquo;.</p>
+          <h3 style={{ fontSize: '1.25rem', fontWeight: 700, marginBottom: '0.5rem', color: 'var(--text-color)' }}>
+            No matching tools found
+          </h3>
+          <p style={{ color: 'var(--text-muted)', fontSize: '0.9rem', maxWidth: '480px', margin: '0 auto 1.25rem' }}>
+            We could not find any utilities matching &ldquo;{searchQuery}&rdquo;. Try searching for &ldquo;pdf&rdquo;, &ldquo;image&rdquo;, &ldquo;calculator&rdquo;, or &ldquo;compress&rdquo;.
+          </p>
           <button
             onClick={() => { setSearchQuery(''); setActiveCategory('all'); }}
             className="secondary-btn"
-            style={{ marginTop: '1rem', padding: '0.5rem 1rem' }}
+            style={{ padding: '0.6rem 1.25rem', fontSize: '0.9rem', fontWeight: 600, borderRadius: '8px' }}
           >
             Reset Filters
           </button>
@@ -154,10 +202,10 @@ export default function ToolsShowcase() {
           {filteredTools.map(tool => (
             <div key={tool.slug} className="showcase-card active-card card" data-card-category={tool.category}>
               <div className="card-glow"></div>
-              <div className="card-icon-wrapper">{tool.icon}</div>
+              <div className="card-icon-wrapper" style={{ fontSize: '1.75rem' }}>{tool.icon}</div>
               <div className="card-info">
                 <div className="card-status-row">
-                  <span className="status-badge live">Live</span>
+                  <span className="status-badge live">Client RAM</span>
                   <span className="card-tag">{tool.categoryName}</span>
                 </div>
                 <h3>{tool.name}</h3>
