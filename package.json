@@ -1,20 +1,19 @@
 {
   "name": "utilify",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "type": "module",
-  "description": "Premium text formatter for social media (Unicode) and rich text editors (HTML).",
-  "main": "index.html",
+  "description": "Utilify - 70+ client-side web tools, converters & utilities built with Next.js.",
   "scripts": {
-    "dev": "vite",
-    "build": "node scripts/update-links-helper.cjs && node scripts/generate-sitemap-helper.cjs && node scripts/generate-og-image.cjs && node scripts/generate-ard.cjs && vite build && node scripts/minify-html.cjs && node scripts/prerender.cjs",
-    "preview": "vite preview",
-    "update-links": "node scripts/update-links-helper.cjs",
+    "dev": "next dev",
+    "build": "node scripts/generate-ard.cjs && node scripts/generate-sitemap-helper.cjs && node scripts/generate-og-image.cjs && node scripts/build-engine.cjs && next build && node scripts/post-build.cjs",
+    "start": "next start",
+    "generate-ard": "node scripts/generate-ard.cjs",
     "generate-sitemap": "node scripts/generate-sitemap-helper.cjs"
   },
-  "devDependencies": {
-    "vite": "^6.0.0"
-  },
   "dependencies": {
-    "jsdom": "^28.1.0"
+    "jsdom": "^28.1.0",
+    "next": "^16.4.6",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
   }
 }
