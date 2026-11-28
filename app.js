@@ -108,21 +108,29 @@ function initUtilifyApp() {
     if (savedTheme === "dark") {
         document.body.classList.remove("light-theme");
         document.body.classList.add("dark-theme");
+        document.documentElement.classList.remove("light-theme");
+        document.documentElement.classList.add("dark-theme");
     } else {
         document.body.classList.remove("dark-theme");
         document.body.classList.add("light-theme");
+        document.documentElement.classList.remove("dark-theme");
+        document.documentElement.classList.add("light-theme");
     }
 
     if (themeToggleBtn) {
         themeToggleBtn.addEventListener("click", () => {
-            if (document.body.classList.contains("dark-theme")) {
+            if (document.body.classList.contains("dark-theme") || document.documentElement.classList.contains("dark-theme")) {
                 document.body.classList.remove("dark-theme");
                 document.body.classList.add("light-theme");
+                document.documentElement.classList.remove("dark-theme");
+                document.documentElement.classList.add("light-theme");
                 localStorage.setItem("utilify-theme", "light");
                 showToast("Switched to Light Theme");
             } else {
                 document.body.classList.remove("light-theme");
                 document.body.classList.add("dark-theme");
+                document.documentElement.classList.remove("light-theme");
+                document.documentElement.classList.add("dark-theme");
                 localStorage.setItem("utilify-theme", "dark");
                 showToast("Switched to Dark Theme");
             }

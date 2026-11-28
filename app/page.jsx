@@ -2,10 +2,46 @@ import ToolsShowcase from './components/ToolsShowcase';
 import BrandLogo from './components/BrandLogo';
 
 export const metadata = {
-  title: 'Utilify | 80+ Free Client-Side Web Tools, PDF & Image Converters',
-  description: 'Utilify features 80+ free, client-side tools: code to image, tweet to image, sign PDF online, bionic reading, CSS glassmorphism, make PDF look scanned, keyboard tester, and image converters offline with zero uploads.',
+  title: 'Utilify | 80+ Free Online Web Tools, PDF & Image Converters',
+  description: 'Free, fast, client-side web utility tools for PDF conversion, image editing, code screenshots, social media mockups, and text formatting. 100% private in browser memory with zero server uploads.',
+  keywords: [
+    'online web tools',
+    'free developer tools',
+    'sign pdf online free',
+    'code to image converter',
+    'tweet to image converter',
+    'bionic reading converter',
+    'css glassmorphism generator',
+    'make pdf look scanned',
+    'keyboard tester online',
+    'cps click speed test',
+    'image compressor',
+    'jpg to pdf converter',
+    'pdf to jpg converter',
+    'merge pdf online free',
+    'compress pdf online',
+    'json prettifier validator',
+    'client-side browser tools',
+    'privacy first web tools',
+    'zero upload tools',
+    'utilify'
+  ],
   alternates: {
     canonical: 'https://utilify.co.in/'
+  },
+  openGraph: {
+    title: 'Utilify | 80+ Free Client-Side Web Tools & Converters',
+    description: 'All-in-one free browser toolbox: Sign PDF, code screenshots, image converters, and developer utilities running 100% locally in your browser memory.',
+    url: 'https://utilify.co.in/',
+    siteName: 'Utilify',
+    images: [{ url: '/og-image.png', width: 1200, height: 630, alt: 'Utilify - 80+ Free Web Tools' }],
+    type: 'website'
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Utilify | 80+ Free Client-Side Web Tools',
+    description: '80+ fast, client-side utilities: Sign PDF, Code to Img, Tweet Mockup, Bionic Reading, and Image Tools with 0 server uploads.',
+    images: ['/og-image.png']
   }
 };
 
@@ -23,6 +59,11 @@ export default function HomePage() {
           '@type': 'Organization',
           name: 'Utilify',
           url: 'https://utilify.co.in/'
+        },
+        potentialAction: {
+          '@type': 'SearchAction',
+          target: 'https://utilify.co.in/#tools?q={search_term_string}',
+          'query-input': 'required name=search_term_string'
         }
       },
       {

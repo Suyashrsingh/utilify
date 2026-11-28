@@ -9,10 +9,48 @@ export const metadata = {
     template: '%s | Utilify'
   },
   description: 'Utilify features 80+ free, client-side tools: code to image, tweet to image, sign PDF online, bionic reading, CSS glassmorphism, make PDF look scanned, keyboard tester, and image converters. 100% private in browser memory with zero server uploads.',
+  keywords: [
+    'online web tools',
+    'free developer tools',
+    'sign pdf online free',
+    'code to image converter',
+    'tweet to image converter',
+    'bionic reading converter',
+    'css glassmorphism generator',
+    'make pdf look scanned',
+    'keyboard tester online',
+    'cps click speed test',
+    'image compressor',
+    'jpg to pdf converter',
+    'pdf to jpg converter',
+    'merge pdf online free',
+    'compress pdf online',
+    'json prettifier validator',
+    'client-side browser tools',
+    'privacy first web tools',
+    'zero upload tools',
+    'utilify',
+    'utilify tools'
+  ],
   applicationName: 'Utilify',
   authors: [{ name: 'Suyash Singh' }, { name: 'Rushikesh Wagh' }],
   creator: 'Suyash Singh',
   publisher: 'Rushikesh Wagh',
+  category: 'technology',
+  alternates: {
+    canonical: 'https://utilify.co.in/'
+  },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      'max-video-preview': -1,
+      'max-image-preview': 'large',
+      'max-snippet': -1
+    }
+  },
   icons: {
     icon: [
       { url: '/favicon.svg', type: 'image/svg+xml' },
@@ -43,6 +81,12 @@ export default function RootLayout({ children }) {
   return (
     <html lang="en">
       <head>
+        {/* Anti-Flicker Local Theme Pre-Loader */}
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `(function(){try{var t=localStorage.getItem('utilify-theme')||'light';if(t==='dark'){document.documentElement.classList.add('dark-theme');}else{document.documentElement.classList.add('light-theme');}}catch(e){}})();`
+          }}
+        />
         {/* Google AdSense */}
         <script
           async
@@ -73,28 +117,19 @@ export default function RootLayout({ children }) {
               </nav>
 
               <div className="nav-actions" style={{ display: 'flex', alignItems: 'center', gap: '0.65rem' }}>
-                {/* 10015-Style Fast Search Command Pill */}
-                <a
-                  href="/#tools"
-                  className="nav-search-trigger hidden-mobile"
-                  title="Press Ctrl+K to search all 80+ tools"
-                >
-                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-                    <circle cx="11" cy="11" r="8"></circle>
-                    <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
-                  </svg>
-                  <span>Search tools...</span>
-                  <kbd>⌘K</kbd>
-                </a>
-
-                {/* Theme Mode Toggle (Clean Vector SVGs) */}
+                {/* Refined Dark & Light Theme Mode Toggle */}
                 <button
                   id="theme-toggle"
                   className="theme-toggle-btn"
-                  aria-label="Toggle Dark and Light Theme"
-                  title="Toggle Theme"
+                  aria-label="Toggle Dark and Light Mode"
+                  title="Toggle Theme (Light / Dark)"
                 >
-                  <span className="theme-icon light-icon" aria-hidden="true">
+                  <span className="moon-icon" aria-hidden="true">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                      <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                    </svg>
+                  </span>
+                  <span className="sun-icon" aria-hidden="true">
                     <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
                       <circle cx="12" cy="12" r="5"></circle>
                       <line x1="12" y1="1" x2="12" y2="3"></line>
@@ -105,11 +140,6 @@ export default function RootLayout({ children }) {
                       <line x1="21" y1="12" x2="23" y2="12"></line>
                       <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
                       <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
-                    </svg>
-                  </span>
-                  <span className="theme-icon dark-icon" aria-hidden="true">
-                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-                      <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
                     </svg>
                   </span>
                 </button>
