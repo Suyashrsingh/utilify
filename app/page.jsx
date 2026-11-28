@@ -2,7 +2,7 @@ import ToolsShowcase from './components/ToolsShowcase';
 import BrandLogo from './components/BrandLogo';
 
 export const metadata = {
-  title: 'Utilify | 80+ Free Online Web Tools, PDF & Image Converters',
+  title: 'Utilify | 80+ Free Web Tools, PDF and Image Converters',
   description: 'Free, fast client-side web tools for PDF signing, image conversion, code screenshots, and mockups. 100% private in browser memory with zero uploads.',
   keywords: [
     'free online tools',
@@ -13,7 +13,12 @@ export const metadata = {
     'utilify'
   ],
   alternates: {
-    canonical: 'https://utilify.co.in/'
+    canonical: 'https://utilify.co.in/',
+    languages: {
+      'en-US': 'https://utilify.co.in/',
+      'en': 'https://utilify.co.in/',
+      'x-default': 'https://utilify.co.in/'
+    }
   },
   openGraph: {
     title: 'Utilify | 80+ Free Client-Side Web Tools & Converters',

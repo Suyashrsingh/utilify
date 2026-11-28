@@ -225,11 +225,11 @@ function initUtilifyApp() {
     const routes = {
         home: { title: "Utilify | 80+ Free Online Web Tools, PDF & Image Converters", description: "Free, fast client-side web tools for PDF signing, image conversion, code screenshots, and mockups. 100% private in browser memory with zero uploads." },
         about: { title: "About Us - Architecture, Team & Mission | Utilify", description: "Learn about Utilify (Utilify AI), our offline-first client-side computing architecture, and our engineering team led by Rushikesh Wagh and Suyash Singh." },
-        privacy: { title: "Privacy Policy & Cookie Disclosure - AdSense & GDPR Compliant | Utilify", description: "Comprehensive privacy policy and cookie disclosure. Learn about our zero-upload RAM sandboxing, Google AdSense ad cookies, and GDPR/CCPA data rights." },
-        terms: { title: "Terms of Service Agreement - Legal & Fair Use Guidelines | Utilify", description: "Review our terms of service, acceptable use policies, intellectual property rights, and platform terms governing your use of Utilify's 80+ web utilities." },
-        disclaimer: { title: "General Disclaimer & Cookie Policy - Transparency Disclosures | Utilify", description: "Transparency disclosures regarding calculation accuracy, client-side cryptographic safety, Google AdSense advertising partners, and cookie management." },
-        sitemap: { title: "HTML Sitemap Directory - All 80+ Online Utilities | Utilify", description: "Crawlable index of all active online utilities, compliance views, and platform details hosted on Utilify." },
-        contact: { title: "Contact Us - Technical Support & Inquiries | Utilify", description: "Get in touch with the Utilify engineering and design team for technical inquiries, bug reports, feature requests, and partnership opportunities." }
+        privacy: { title: "Privacy Policy - Data Guarantee | Utilify", description: "Read Utilify's privacy policy. All document parsing, text formatting, and file conversions occur exclusively in your local device RAM with zero uploads." },
+        terms: { title: "Terms of Service - Platform Agreement | Utilify", description: "Terms of Service governing your use of Utilify's 80+ client-side browser utilities and developer tools. Fast, private, and free." },
+        disclaimer: { title: "Disclaimer & Cookie Audit | Utilify", description: "Transparency disclosures regarding calculation accuracy, client-side cryptographic safety, advertising partners, and cookie management on Utilify." },
+        sitemap: { title: "Visual Sitemap - All 80+ Tools Directory | Utilify", description: "Browse our complete directory of 80+ client-side utilities across PDF, image conversion, developer tools, and text utilities." },
+        contact: { title: "Contact Us - Support & Inquiries | Utilify", description: "Get in touch with the Utilify team for feedback, bug reports, feature requests, or partnership inquiries. We typically respond within 24-48 hours." }
     };
 
     const toolRoutes = {

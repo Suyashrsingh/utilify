@@ -1,10 +1,21 @@
 import BrandLogo from '../components/BrandLogo';
 
 export const metadata = {
-  title: "Contact Us - Utilify Support & Developer Inquiries",
+  title: "Contact Us - Support & Inquiries",
   description: "Get in touch with the Utilify team for feedback, bug reports, feature requests, or partnership inquiries. We typically respond within 24-48 hours.",
+  keywords: [
+    'contact utilify',
+    'support',
+    'developer feedback',
+    'bug reports'
+  ],
   alternates: {
-    canonical: "https://utilify.co.in/contact/"
+    canonical: "https://utilify.co.in/contact/",
+    languages: {
+      'en-US': "https://utilify.co.in/contact/",
+      'en': "https://utilify.co.in/contact/",
+      'x-default': "https://utilify.co.in/contact/"
+    }
   }
 };
 

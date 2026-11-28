@@ -1,10 +1,21 @@
 import BrandLogo from '../components/BrandLogo';
 
 export const metadata = {
-  title: "Privacy Policy - Utilify Client-Side Data Guarantee",
-  description: "Read Utilify's comprehensive privacy policy. All document parsing, text formatting, and file conversions occur exclusively in your local device RAM.",
+  title: "Privacy Policy - Data Guarantee",
+  description: "Read Utilify's privacy policy. All document parsing, text formatting, and file conversions occur exclusively in your local device RAM with zero uploads.",
+  keywords: [
+    'privacy policy',
+    'client side privacy',
+    'zero upload tools',
+    'data security'
+  ],
   alternates: {
-    canonical: "https://utilify.co.in/privacy/"
+    canonical: "https://utilify.co.in/privacy/",
+    languages: {
+      'en-US': "https://utilify.co.in/privacy/",
+      'en': "https://utilify.co.in/privacy/",
+      'x-default': "https://utilify.co.in/privacy/"
+    }
   }
 };
 

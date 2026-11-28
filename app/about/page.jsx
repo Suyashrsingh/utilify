@@ -1,10 +1,21 @@
 import BrandLogo from '../components/BrandLogo';
 
 export const metadata = {
-  title: "About Utilify - Client-Side Privacy-First Web Platform",
-  description: "Learn about Utilify, a zero-cloud-storage web utility suite executing 70+ tools 100% locally in your browser memory for pure privacy.",
+  title: "About Utilify - Privacy Web Platform",
+  description: "Learn about Utilify, a zero-cloud-storage web utility suite executing 80+ tools 100% locally in your browser memory for pure privacy.",
+  keywords: [
+    'about utilify',
+    'client-side tools',
+    'privacy web tools',
+    'offline utilities'
+  ],
   alternates: {
-    canonical: "https://utilify.co.in/about/"
+    canonical: "https://utilify.co.in/about/",
+    languages: {
+      'en-US': "https://utilify.co.in/about/",
+      'en': "https://utilify.co.in/about/",
+      'x-default': "https://utilify.co.in/about/"
+    }
   }
 };
 
@@ -23,7 +34,7 @@ export default function AboutPage() {
           About Utilify
         </h1>
         <p style={{ fontSize: '1.05rem', color: 'var(--text-muted)', maxWidth: '750px', margin: '0 auto', lineHeight: 1.65 }}>
-          Pioneering offline-first web computing with 70+ professional utilities for creators, developers, and businesses—engineered for speed, algorithmic accuracy, and 100% client-side privacy.
+          Pioneering offline-first web computing with 80+ professional utilities for creators, developers, and businesses—engineered for speed, algorithmic accuracy, and 100% client-side privacy.
         </p>
         <div style={{ fontSize: '0.88rem', color: 'var(--text-muted)', marginTop: '1.25rem' }}>
           Founded &amp; Maintained by <strong>Rushikesh Wagh</strong> • Co-Designed by <strong>Suyash Singh</strong>

@@ -2,10 +2,21 @@ import BrandLogo from '../components/BrandLogo';
 import { tools, categoryNames } from '../../lib/tools-metadata';
 
 export const metadata = {
-  title: "Visual Sitemap - All 70+ Tools on Utilify",
-  description: "Browse our complete directory of 70+ client-side utilities across PDF, image conversion, developer tools, and text utilities.",
+  title: "Visual Sitemap - All 80+ Tools Directory",
+  description: "Browse our complete directory of 80+ client-side utilities across PDF, image conversion, developer tools, and text utilities.",
+  keywords: [
+    'visual sitemap',
+    'all online tools',
+    'pdf converter list',
+    'utilify tools'
+  ],
   alternates: {
-    canonical: "https://utilify.co.in/sitemap/"
+    canonical: "https://utilify.co.in/sitemap/",
+    languages: {
+      'en-US': "https://utilify.co.in/sitemap/",
+      'en': "https://utilify.co.in/sitemap/",
+      'x-default': "https://utilify.co.in/sitemap/"
+    }
   }
 };
 

@@ -13,7 +13,7 @@ export const viewport = {
 export const metadata = {
   metadataBase: new URL('https://utilify.co.in'),
   title: {
-    default: 'Utilify | 80+ Free Client-Side Web Tools & Converters',
+    default: 'Utilify | 80+ Free Web Tools, PDF and Image Converters',
     template: '%s | Utilify'
   },
   description: 'Free, fast client-side web tools for PDF signing, image conversion, code screenshots, and mockups. 100% private in browser memory with zero uploads.',
@@ -31,7 +31,12 @@ export const metadata = {
   publisher: 'Rushikesh Wagh',
   category: 'technology',
   alternates: {
-    canonical: 'https://utilify.co.in/'
+    canonical: 'https://utilify.co.in/',
+    languages: {
+      'en-US': 'https://utilify.co.in/',
+      'en': 'https://utilify.co.in/',
+      'x-default': 'https://utilify.co.in/'
+    }
   },
   robots: {
     index: true,

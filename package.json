@@ -2,7 +2,7 @@
   "name": "utilify",
   "version": "2.0.0",
   "type": "module",
-  "description": "Utilify - 70+ client-side web tools, converters & utilities built with Next.js.",
+  "description": "Utilify - 80+ client-side web tools, converters & utilities built with Next.js.",
   "scripts": {
     "dev": "next dev",
     "build": "node scripts/generate-ard.cjs && node scripts/generate-sitemap-helper.cjs && node scripts/generate-og-image.cjs && node scripts/build-engine.cjs && next build && node scripts/post-build.cjs",

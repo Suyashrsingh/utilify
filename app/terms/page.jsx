@@ -1,10 +1,21 @@
 import BrandLogo from '../components/BrandLogo';
 
 export const metadata = {
-  title: "Terms of Service - Utilify Web Platform",
-  description: "Terms of Service governing your use of Utilify's 70+ client-side browser utilities and developer tools.",
+  title: "Terms of Service - Platform Agreement",
+  description: "Terms of Service governing your use of Utilify's 80+ client-side browser utilities and developer tools. Fast, private, and free.",
+  keywords: [
+    'terms of service',
+    'platform agreement',
+    'acceptable use',
+    'utilify terms'
+  ],
   alternates: {
-    canonical: "https://utilify.co.in/terms/"
+    canonical: "https://utilify.co.in/terms/",
+    languages: {
+      'en-US': "https://utilify.co.in/terms/",
+      'en': "https://utilify.co.in/terms/",
+      'x-default': "https://utilify.co.in/terms/"
+    }
   }
 };
 

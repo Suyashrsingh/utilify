@@ -1,10 +1,21 @@
 import BrandLogo from '../components/BrandLogo';
 
 export const metadata = {
-  title: "Disclaimer & Cookie Audit - Utilify Web Platform",
+  title: "Disclaimer & Cookie Audit",
   description: "Transparency disclosures regarding calculation accuracy, client-side cryptographic safety, advertising partners, and cookie management on Utilify.",
+  keywords: [
+    'utilify disclaimer',
+    'cookie audit',
+    'adsense disclosures',
+    'terms'
+  ],
   alternates: {
-    canonical: "https://utilify.co.in/disclaimer/"
+    canonical: "https://utilify.co.in/disclaimer/",
+    languages: {
+      'en-US': "https://utilify.co.in/disclaimer/",
+      'en': "https://utilify.co.in/disclaimer/",
+      'x-default': "https://utilify.co.in/disclaimer/"
+    }
   }
 };
 
