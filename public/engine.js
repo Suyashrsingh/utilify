@@ -223,12 +223,12 @@ function initUtilifyApp() {
     // ================= SPA VIEWS NAVIGATION & HASH ROUTER =================
     
     const routes = {
-        home: { title: "Utilify (Utilify AI) | 63+ Client-Side Online Web Tools", description: "Utilify has 63+ client-side browser tools: sign PDF online free, convert image to PDF, extract PDF to image, format text & encrypt files offline with zero uploads." },
+        home: { title: "Utilify | 80+ Free Online Web Tools, PDF & Image Converters", description: "Free, fast, client-side web utility tools for PDF conversion, image editing, code screenshots, social media mockups, and text formatting. 100% private in browser memory with zero server uploads." },
         about: { title: "About Us - Architecture, Team & Mission | Utilify", description: "Learn about Utilify (Utilify AI), our offline-first client-side computing architecture, and our engineering team led by Rushikesh Wagh and Suyash Singh." },
         privacy: { title: "Privacy Policy & Cookie Disclosure - AdSense & GDPR Compliant | Utilify", description: "Comprehensive privacy policy and cookie disclosure. Learn about our zero-upload RAM sandboxing, Google AdSense ad cookies, and GDPR/CCPA data rights." },
-        terms: { title: "Terms of Service Agreement - Legal & Fair Use Guidelines | Utilify", description: "Review our terms of service, acceptable use policies, intellectual property rights, and platform terms governing your use of Utilify's 63+ web utilities." },
+        terms: { title: "Terms of Service Agreement - Legal & Fair Use Guidelines | Utilify", description: "Review our terms of service, acceptable use policies, intellectual property rights, and platform terms governing your use of Utilify's 80+ web utilities." },
         disclaimer: { title: "General Disclaimer & Cookie Policy - Transparency Disclosures | Utilify", description: "Transparency disclosures regarding calculation accuracy, client-side cryptographic safety, Google AdSense advertising partners, and cookie management." },
-        sitemap: { title: "HTML Sitemap Directory - All 63+ Online Utilities | Utilify", description: "Crawlable index of all active online utilities, compliance views, and platform details hosted on Utilify." },
+        sitemap: { title: "HTML Sitemap Directory - All 80+ Online Utilities | Utilify", description: "Crawlable index of all active online utilities, compliance views, and platform details hosted on Utilify." },
         contact: { title: "Contact Us - Technical Support & Inquiries | Utilify", description: "Get in touch with the Utilify engineering and design team for technical inquiries, bug reports, feature requests, and partnership opportunities." }
     };
 
