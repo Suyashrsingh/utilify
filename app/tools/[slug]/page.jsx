@@ -129,6 +129,9 @@ export default async function ToolPage({ params }) {
     rawPanel = rawPanel.replace('class="panel active"', 'class="panel active" style="display:block;"');
   }
 
+  // Clean all toy emojis and residual AI emoji icons from tool workspace HTML
+  rawPanel = rawPanel.replace(/([\u{1F300}-\u{1F9FF}\u{2600}-\u{26FF}\u{2700}-\u{27BF}\u{1FA70}-\u{1FAFF}])\s*/gu, '');
+
   // Related tools in the same category
   const relatedTools = tools
     .filter(t => t.category === config.category && t.slug !== config.slug)
