@@ -2,38 +2,31 @@ import './globals.css';
 import Script from 'next/script';
 import BrandLogo from './components/BrandLogo';
 
+export const viewport = {
+  themeColor: '#4f46e5',
+  width: 'device-width',
+  initialScale: 1,
+  maximumScale: 5,
+  userScalable: true
+};
+
 export const metadata = {
   metadataBase: new URL('https://utilify.co.in'),
   title: {
     default: 'Utilify | 80+ Free Client-Side Web Tools & Converters',
     template: '%s | Utilify'
   },
-  description: 'Utilify features 80+ free, client-side tools: code to image, tweet to image, sign PDF online, bionic reading, CSS glassmorphism, make PDF look scanned, keyboard tester, and image converters. 100% private in browser memory with zero server uploads.',
+  description: 'Free, fast client-side web tools for PDF signing, image conversion, code screenshots, and mockups. 100% private in browser memory with zero uploads.',
   keywords: [
-    'online web tools',
-    'free developer tools',
-    'sign pdf online free',
-    'code to image converter',
-    'tweet to image converter',
-    'bionic reading converter',
-    'css glassmorphism generator',
-    'make pdf look scanned',
-    'keyboard tester online',
-    'cps click speed test',
-    'image compressor',
-    'jpg to pdf converter',
-    'pdf to jpg converter',
-    'merge pdf online free',
-    'compress pdf online',
-    'json prettifier validator',
-    'client-side browser tools',
-    'privacy first web tools',
-    'zero upload tools',
-    'utilify',
-    'utilify tools'
+    'free online tools',
+    'client-side tools',
+    'sign pdf',
+    'image converter',
+    'code to image',
+    'utilify'
   ],
   applicationName: 'Utilify',
-  authors: [{ name: 'Suyash Singh' }, { name: 'Rushikesh Wagh' }],
+  authors: [{ name: 'Suyash Singh', url: 'https://utilify.co.in/about/' }, { name: 'Rushikesh Wagh', url: 'https://utilify.co.in/about/' }],
   creator: 'Suyash Singh',
   publisher: 'Rushikesh Wagh',
   category: 'technology',
@@ -66,13 +59,13 @@ export const metadata = {
     url: 'https://utilify.co.in/',
     siteName: 'Utilify',
     title: 'Utilify | 80+ Free Client-Side Web Tools & Converters',
-    description: '80+ professional utility web tools built for speed, privacy, and zero file uploads. 100% in-browser RAM execution.',
+    description: 'Free, fast client-side web tools for PDF signing, image conversion, code screenshots, and mockups. 100% private in browser memory with zero uploads.',
     images: [{ url: '/og-image.png', width: 1200, height: 630, alt: 'Utilify - 80+ Free Client-Side Tools' }]
   },
   twitter: {
     card: 'summary_large_image',
     title: 'Utilify | 80+ Free Client-Side Web Tools & Converters',
-    description: '80+ professional utility web tools. Zero server uploads. 100% private in browser memory.',
+    description: 'Free, fast client-side web tools for PDF signing, image conversion, code screenshots, and mockups. 100% private in browser memory with zero uploads.',
     images: ['/og-image.png']
   }
 };
@@ -112,9 +105,9 @@ export default function RootLayout({ children }) {
                 <a href="/" className="nav-logo" id="nav-logo" style={{ textDecoration: 'none' }}>
                   <BrandLogo size={32} showText={true} />
                 </a>
-                <span className="creator-badge">
+                <a href="/about/" className="creator-badge" rel="author" title="Learn more about author Suyash Singh" style={{ textDecoration: 'none' }}>
                   by Suyash Singh
-                </span>
+                </a>
               </div>
 
               <nav className="desktop-nav" aria-label="Main Navigation">
@@ -283,7 +276,7 @@ export default function RootLayout({ children }) {
             >
               <p style={{ margin: 0 }}>© {new Date().getFullYear()} Utilify. All rights reserved. Zero-cloud-upload architecture.</p>
               <p className="footer-attribution" style={{ margin: 0 }}>
-                Engineered with precision by <strong>Rushikesh Wagh</strong> &amp; <strong>Suyash Singh</strong>.
+                Engineered with precision by <a href="/about/" rel="author" style={{ color: 'inherit', fontWeight: 600, textDecoration: 'none' }}>Rushikesh Wagh</a> &amp; <a href="/about/" rel="author" style={{ color: 'inherit', fontWeight: 600, textDecoration: 'none' }}>Suyash Singh</a>.
               </p>
             </div>
           </footer>

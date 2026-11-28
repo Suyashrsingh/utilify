@@ -223,7 +223,7 @@ function initUtilifyApp() {
     // ================= SPA VIEWS NAVIGATION & HASH ROUTER =================
     
     const routes = {
-        home: { title: "Utilify | 80+ Free Online Web Tools, PDF & Image Converters", description: "Free, fast, client-side web utility tools for PDF conversion, image editing, code screenshots, social media mockups, and text formatting. 100% private in browser memory with zero server uploads." },
+        home: { title: "Utilify | 80+ Free Online Web Tools, PDF & Image Converters", description: "Free, fast client-side web tools for PDF signing, image conversion, code screenshots, and mockups. 100% private in browser memory with zero uploads." },
         about: { title: "About Us - Architecture, Team & Mission | Utilify", description: "Learn about Utilify (Utilify AI), our offline-first client-side computing architecture, and our engineering team led by Rushikesh Wagh and Suyash Singh." },
         privacy: { title: "Privacy Policy & Cookie Disclosure - AdSense & GDPR Compliant | Utilify", description: "Comprehensive privacy policy and cookie disclosure. Learn about our zero-upload RAM sandboxing, Google AdSense ad cookies, and GDPR/CCPA data rights." },
         terms: { title: "Terms of Service Agreement - Legal & Fair Use Guidelines | Utilify", description: "Review our terms of service, acceptable use policies, intellectual property rights, and platform terms governing your use of Utilify's 80+ web utilities." },
