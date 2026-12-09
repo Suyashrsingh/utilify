@@ -2,6 +2,7 @@ import { notFound } from 'next/navigation';
 import { tools, allSlugs, getToolConfig } from '../../../lib/tools-metadata';
 import { toolPanels } from '../../../lib/tools-panels';
 import { getToolFaqs, getToolFeatures } from '../../../lib/tools-faq';
+import { ResponsiveLeaderboardAd, NativeAdSlot, MediumRectangleAd } from '../../components/AdUnits';
 
 export function generateStaticParams() {
   return allSlugs.map((slug) => ({ slug }));
@@ -367,12 +368,15 @@ export default async function ToolPage({ params }) {
       </div>
 
       {/* Clean Tool Workspace */}
-      <div className="tool-workspace-wrapper" style={{ marginBottom: '3.5rem', width: '100%' }}>
+      <div className="tool-workspace-wrapper" style={{ marginBottom: '2rem', width: '100%' }}>
         <div
           className="isolated-workspace-container workspace"
           dangerouslySetInnerHTML={{ __html: rawPanel }}
         />
       </div>
+
+      {/* Responsive Leaderboard below workspace (728x90 Desktop / 320x50 Mobile) */}
+      <ResponsiveLeaderboardAd eager={true} />
 
       {/* Step-by-Step How-To Guide */}
       {config.howTo && config.howTo.steps && (
@@ -473,6 +477,9 @@ export default async function ToolPage({ params }) {
           ))}
         </div>
       </section>
+
+      {/* Native Sponsored Banner */}
+      <NativeAdSlot />
 
       {/* Technical Specifications & Privacy Verification */}
       <section
@@ -579,6 +586,9 @@ export default async function ToolPage({ params }) {
           ))}
         </div>
       </section>
+
+      {/* 300x250 Medium Rectangle */}
+      <MediumRectangleAd />
 
       {/* Related Converters & Utilities */}
       {relatedTools.length > 0 && (

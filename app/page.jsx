@@ -1,5 +1,6 @@
 import ToolsShowcase from './components/ToolsShowcase';
 import BrandLogo from './components/BrandLogo';
+import { ResponsiveLeaderboardAd, NativeAdSlot, MediumRectangleAd } from './components/AdUnits';
 
 export const metadata = {
   title: 'Utilify | 80+ Free Web Tools, PDF and Image Converters',
@@ -426,6 +427,9 @@ export default function HomePage() {
         </div>
       </section>
 
+      {/* Top Responsive Leaderboard (728x90 Desktop / 320x50 Mobile) */}
+      <ResponsiveLeaderboardAd eager={true} />
+
       {/* Featured Spotlight Grid */}
       <section style={{ marginBottom: '2.75rem' }}>
         <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '1.15rem', flexWrap: 'wrap', gap: '0.5rem' }}>
@@ -474,8 +478,14 @@ export default function HomePage() {
         </div>
       </section>
 
+      {/* Native Sponsored Banner */}
+      <NativeAdSlot />
+
       {/* Main Tools Directory */}
       <ToolsShowcase />
+
+      {/* Bottom 300x250 Medium Rectangle */}
+      <MediumRectangleAd />
 
       {/* Structured Schema */}
       <script

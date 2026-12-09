@@ -1,6 +1,7 @@
 import './globals.css';
 import Script from 'next/script';
 import BrandLogo from './components/BrandLogo';
+import { DesktopSideRailAds, ResponsiveBanner468Ad } from './components/AdUnits';
 
 export const viewport = {
   themeColor: '#4f46e5',
@@ -86,7 +87,9 @@ export default function RootLayout({ children }) {
           }}
         />
 
-        {/* High-Performance DNS Prefetch & Preconnect for Fast Loading & AdSense */}
+        {/* High-Performance DNS Prefetch & Preconnect for Fast Loading & Ads */}
+        <link rel="preconnect" href="https://bellnewyork.org" crossOrigin="anonymous" />
+        <link rel="dns-prefetch" href="https://bellnewyork.org" />
         <link rel="preconnect" href="https://pagead2.googlesyndication.com" crossOrigin="anonymous" />
         <link rel="dns-prefetch" href="https://pagead2.googlesyndication.com" />
         <link rel="dns-prefetch" href="https://googleads.g.doubleclick.net" />
@@ -191,7 +194,11 @@ export default function RootLayout({ children }) {
           {/* Main Page Content */}
           <main className="main-content">
             {children}
+            <ResponsiveBanner468Ad />
           </main>
+
+          {/* Wide Desktop Side Rails (160x300 & 160x600) */}
+          <DesktopSideRailAds />
 
           {/* Global Frosted Glass Footer */}
           <footer className="global-footer glass-panel" style={{ marginTop: '5rem', borderRadius: '24px 24px 0 0', borderBottom: 'none' }}>
