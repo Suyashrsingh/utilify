@@ -79,6 +79,15 @@ export default function RootLayout({ children }) {
   return (
     <html lang="en">
       <head>
+        {/* Adcash Verification & Autotag */}
+        <script id="aclib" type="text/javascript" src="//acscdn.com/script/aclib.js" />
+        <script
+          type="text/javascript"
+          dangerouslySetInnerHTML={{
+            __html: `aclib.runAutoTag({ zoneId: 'nmvvdzwwe' });`
+          }}
+        />
+
         {/* Anti-Flicker Local Theme Pre-Loader */}
         <script
           dangerouslySetInnerHTML={{
