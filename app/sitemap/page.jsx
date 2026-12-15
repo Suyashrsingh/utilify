@@ -1,4 +1,5 @@
 import BrandLogo from '../components/BrandLogo';
+import { NativeAdSlot } from '../components/AdUnits';
 import { tools, categoryNames } from '../../lib/tools-metadata';
 
 export const metadata = {
@@ -41,6 +42,8 @@ export default function SitemapPage() {
           Direct crawlable links to all {tools.length}+ active browser-based utilities, technical specifications, and platform legal disclosures.
         </p>
       </section>
+
+      <NativeAdSlot eager={true} />
 
       {/* Main Grid */}
       <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(320px, 1fr))', gap: '1.5rem' }}>

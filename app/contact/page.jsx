@@ -1,4 +1,5 @@
 import BrandLogo from '../components/BrandLogo';
+import { NativeAdSlot } from '../components/AdUnits';
 
 export const metadata = {
   title: "Contact Us - Support & Inquiries",
@@ -66,6 +67,8 @@ export default function ContactPage() {
           Official Channel: <a href="mailto:support@utilify.co.in" style={{ color: 'var(--primary-color)', fontWeight: 600, textDecoration: 'none' }}>support@utilify.co.in</a> • SLA: 24–48 Business Hours
         </div>
       </section>
+
+      <NativeAdSlot eager={true} />
 
       {/* Main Split Grid */}
       <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(320px, 1fr))', gap: '2rem', marginBottom: '3.5rem' }}>

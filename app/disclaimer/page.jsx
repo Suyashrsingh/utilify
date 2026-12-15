@@ -1,4 +1,5 @@
 import BrandLogo from '../components/BrandLogo';
+import { NativeAdSlot } from '../components/AdUnits';
 
 export const metadata = {
   title: "Disclaimer & Cookie Audit",
@@ -40,6 +41,8 @@ export default function DisclaimerPage() {
           Last Updated: November 2026 • Verified for AdSense Compliance
         </div>
       </section>
+
+      <NativeAdSlot />
 
       {/* Main Content Article */}
       <article className="glass-panel" style={{ padding: '3rem 2.25rem', borderRadius: '20px' }}>

@@ -438,6 +438,9 @@ export default async function ToolPage({ params }) {
         </section>
       )}
 
+      {/* Secondary Native Sponsored Banner (High Visibility after How-To) */}
+      <NativeAdSlot isolated={true} slotId="tool-after-howto-native" />
+
       {/* Key Feature Highlights */}
       <section style={{ marginBottom: '3rem' }}>
         <h3 style={{ fontSize: '1.35rem', fontWeight: 800, marginBottom: '0.35rem', color: 'var(--text-color)' }}>
@@ -626,6 +629,9 @@ export default async function ToolPage({ params }) {
           </div>
         </section>
       )}
+
+      {/* Bottom Native Sponsored Banner */}
+      <NativeAdSlot isolated={true} slotId="tool-bottom-native" />
 
       {/* Structured JSON-LD Script */}
       <script

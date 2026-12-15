@@ -1,4 +1,5 @@
 import BrandLogo from '../components/BrandLogo';
+import { NativeAdSlot } from '../components/AdUnits';
 
 export const metadata = {
   title: "Terms of Service - Platform Agreement",
@@ -40,6 +41,8 @@ export default function TermsPage() {
           Last Updated: November 2026 • Effective Date: January 1, 2026
         </div>
       </section>
+
+      <NativeAdSlot />
 
       {/* Main Content Article */}
       <article className="glass-panel" style={{ padding: '3rem 2.25rem', borderRadius: '20px' }}>

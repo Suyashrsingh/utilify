@@ -479,10 +479,13 @@ export default function HomePage() {
       </section>
 
       {/* Native Sponsored Banner */}
-      <NativeAdSlot />
+      <NativeAdSlot eager={true} />
 
       {/* Main Tools Directory */}
       <ToolsShowcase />
+
+      {/* Secondary Native Sponsored Banner */}
+      <NativeAdSlot isolated={true} slotId="home-bottom-native" />
 
       {/* Bottom 300x250 Medium Rectangle */}
       <MediumRectangleAd />

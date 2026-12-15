@@ -1,4 +1,5 @@
 import BrandLogo from '../components/BrandLogo';
+import { NativeAdSlot } from '../components/AdUnits';
 
 export const metadata = {
   title: "About Utilify - Privacy Web Platform",
@@ -40,6 +41,8 @@ export default function AboutPage() {
           Founded &amp; Maintained by <strong>Rushikesh Wagh</strong> • Co-Designed by <strong>Suyash Singh</strong>
         </div>
       </section>
+
+      <NativeAdSlot eager={true} />
 
       {/* Main Content Article */}
       <article className="glass-panel" style={{ padding: '3rem 2.25rem', borderRadius: '20px' }}>

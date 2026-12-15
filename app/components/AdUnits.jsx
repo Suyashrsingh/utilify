@@ -219,11 +219,40 @@ export function MediumRectangleAd() {
 
 /**
  * Native Banner (e7c21a78db2d3ea1e81582e94a4b4cc5)
+ * - Primary slot (`isolated={false}`): mounts directly in DOM for full native responsiveness.
+ * - Additional slots on the same page (`isolated={true}`): mounts inside an auto-resizing
+ *   isolated iframe so multiple #container-e7c21a78db2d3ea1e81582e94a4b4cc5 instances
+ *   never collide on duplicate IDs.
  */
-export function NativeAdSlot() {
+export function NativeAdSlot({ eager = false, isolated = false, slotId = 'native-primary' }) {
   const wrapperRef = useRef(null);
+  const [shouldLoad, setShouldLoad] = useState(eager);
+  const [iframeHeight, setIframeHeight] = useState(260);
 
   useEffect(() => {
+    if (eager || shouldLoad) return;
+    const el = wrapperRef.current;
+    if (!el || typeof IntersectionObserver === 'undefined') {
+      setShouldLoad(true);
+      return;
+    }
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        if (entries[0]?.isIntersecting) {
+          setShouldLoad(true);
+          observer.disconnect();
+        }
+      },
+      { rootMargin: '300px' }
+    );
+
+    observer.observe(el);
+    return () => observer.disconnect();
+  }, [eager, shouldLoad]);
+
+  useEffect(() => {
+    if (!shouldLoad || isolated) return;
     const container = document.getElementById('container-e7c21a78db2d3ea1e81582e94a4b4cc5');
     if (!container) return;
 
@@ -244,7 +273,59 @@ export function NativeAdSlot() {
         script.parentNode.removeChild(script);
       }
     };
-  }, []);
+  }, [shouldLoad, isolated]);
+
+  useEffect(() => {
+    if (!isolated || !shouldLoad) return;
+    const onMessage = (e) => {
+      if (e.data && e.data.type === 'utilify-native-resize' && e.data.slotId === slotId) {
+        const nextH = Number(e.data.height);
+        if (nextH > 40 && nextH < 1200) {
+          setIframeHeight(nextH);
+        }
+      }
+    };
+    window.addEventListener('message', onMessage);
+    return () => window.removeEventListener('message', onMessage);
+  }, [isolated, shouldLoad, slotId]);
+
+  const isolatedSrcDoc = `<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    background: transparent;
+    overflow-x: hidden;
+    font-family: system-ui, -apple-system, sans-serif;
+  }
+</style>
+</head>
+<body>
+<script async fetchpriority="high" data-cfasync="false" src="https://bellnewyork.org/21/e7c21a78db2d3ea1e81582e94a4b4cc5"></script>
+<div id="container-e7c21a78db2d3ea1e81582e94a4b4cc5"></div>
+<script>
+  (function() {
+    var lastH = 0;
+    function sendHeight() {
+      var h = Math.max(document.body.scrollHeight, document.documentElement.scrollHeight);
+      if (h > 40 && Math.abs(h - lastH) > 4) {
+        lastH = h;
+        window.parent.postMessage({ type: 'utilify-native-resize', slotId: '${slotId}', height: h }, '*');
+      }
+    }
+    if (typeof ResizeObserver !== 'undefined') {
+      new ResizeObserver(sendHeight).observe(document.body);
+    }
+    setInterval(sendHeight, 600);
+  })();
+</script>
+</body>
+</html>`;
 
   return (
     <div
@@ -274,7 +355,27 @@ export function NativeAdSlot() {
       >
         Sponsored
       </div>
-      <div id="container-e7c21a78db2d3ea1e81582e94a4b4cc5" />
+      {isolated ? (
+        shouldLoad ? (
+          <iframe
+            title={`Sponsored Content ${slotId}`}
+            srcDoc={isolatedSrcDoc}
+            scrolling="no"
+            loading="lazy"
+            style={{
+              width: '100%',
+              height: `${iframeHeight}px`,
+              border: 'none',
+              display: 'block',
+              overflow: 'hidden'
+            }}
+          />
+        ) : (
+          <div style={{ minHeight: '220px' }} aria-hidden="true" />
+        )
+      ) : (
+        <div id="container-e7c21a78db2d3ea1e81582e94a4b4cc5" style={{ minHeight: '120px' }} />
+      )}
     </div>
   );
 }
