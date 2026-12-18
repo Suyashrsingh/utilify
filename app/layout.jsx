@@ -103,6 +103,14 @@ export default function RootLayout({ children }) {
           src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7303951708201651"
           crossOrigin="anonymous"
         />
+
+        {/* Agent Widget */}
+        <script
+          src="http://localhost:3000/widget.js"
+          data-agent-id="0f06dbe3-d4f4-4146-8fb7-c1b68c574213"
+          data-position="right"
+          defer
+        />
       </head>
       <body>
         <div className="app-container">
